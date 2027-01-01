@@ -298,3 +298,51 @@ know which one is wrong.
 
 The publisher's registry read-back should prefer the per-version dependencies endpoint over the
 summary. It does not change what was published; it changes what we can honestly say about it.
+
+---
+
+## 4. The three workspace roots — a clean negative result
+
+### CLAIM
+
+The three directories under `~/groksetup` that are not crates — `dianoia`, `qroom` and
+`si-chromium` — contribute **nothing** to the publish queue.
+
+### EVIDENCE
+
+`PROVEN` · *Evidence:* crates.io API with a `User-Agent`, and the workspace manifests.
+
+| Workspace | Members | crates.io state |
+|---|---|---|
+| `dianoia` (v0.3.0) | dianoia, dianoia-core, dianoia-worlds, dianoia-host | **all four already published at 0.3.1** |
+| `qroom` (v0.1.0) | qroom-core, qroom-hal, qroom-net, qroom-forge, qroom-mcp, qroomd | **all six already published at 0.1.0** |
+| `si-chromium` (v0.1.0) | si-page, si-cdp, si-browser, si-cli | **FREE — but `publish = false` in `[workspace.package]`** |
+
+### REASONING
+
+Two of the three are already out, so publishing them again would be an error, not work. The
+third is **deliberately** unpublished: `publish = false` is inherited by every member, so cargo
+refuses all four by design. The correct outcome for `si-chromium` is that it stays private.
+
+Two details worth keeping:
+
+- **The local `dianoia` tree is at 0.3.0 while crates.io serves 0.3.1** — the staged copy is
+  *behind* what was published. `~/groksetup` is not a git repository, so it is a **snapshot**, not
+  a source of truth. Any future work that treats it as authoritative would publish an older
+  version than the one already live.
+- **This settles the D-07 worry about the stale loop.** It was aimed at `~/groksetup/qroom`, and
+  the qroom crates it wanted to publish are **already live at 0.1.0**. The loop was not carrying
+  unpublished qroom crates; it was carrying `axis-echogram`, which is a different crate in a
+  different directory. The D-07 concern about "publishing from a different clone" was real in
+  principle and **moot in fact** for the qroom set.
+
+### COUNTER
+
+A counter-check: the negative result came from the crates.io API, not from the local tree, and
+each name was probed with a `User-Agent`. A probe without one would have reported all thirteen
+as absent and produced a publish run that crates.io would have refused.
+
+### NEXT
+
+Nothing to publish here. If `si-chromium` ever needs to be published, that is a deliberate change
+to `publish = false` and a decision, not a task.
