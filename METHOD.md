@@ -14,6 +14,19 @@ at **recording what happened**. Neither is good at **finding**. A log answers "w
 02:21"; it does not answer "what do we know about the 254-byte cap, and who established it, and
 is it still true?" — and that second question is the one that matters when context is gone.
 
+**A DISAMBIGUATION, because "fleet-handoff" names two different things and confusing them
+wastes an hour.**
+
+- `~/fleet-handoff/` — the **local operational directory**: NOTES.md, ROADMAP.md, the tape,
+  `reports/`, `designs/`, `grok-lanes/`, `fleet-state/`. **It is NOT a git repository**, and its
+  contents are not on GitHub.
+- `SuperInstance/fleet-handoff` on GitHub — a **different project**: the quest/runner repo
+  (`BOOTSTRAP.md`, `QUESTS.md`, `LESSONS.md`, `runner/`, `jobs/`, `releases/`). It has no NOTES.md.
+
+So the log stays local and **this repo is where the publishable reasoning lives** — which is the
+right split anyway: a log full of local paths and operational detail should not be pushed, and
+the reasoning should be.
+
 So the split is:
 
 | | holds | fails at |

@@ -1,3 +1,5 @@
+# generated 2027-01-01 by the evidence collector
+
 repo|workflow|conclusion|created|head_branch|head_sha
 adoption-gate|CI|success|2027-01-01T07:08:52Z|main|69f452b1
 adoption-gate|CI|success|2027-01-01T06:55:57Z|ci/add-workflow|ea23fcce
