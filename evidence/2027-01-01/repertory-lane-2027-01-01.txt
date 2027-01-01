@@ -6,9 +6,11 @@
 
 ## 2. Box: the L1 module names the guide lists under superinstance-thor/repertory/src/
 playbill.rs          ((end)
-scene_thermo.rs      end)
-stage_manager.rs     (end)
-director_loop.rs     (end)
-exocortex.rs         (end)
-mcp_bridge.rs        (end)
+scene_thermo.rs      (end)
+
+## 3. Box: a superinstance-thor tree?
+(end)
+
+## 4. GitHub: repo census for the names the guide needs
+end)
 quorum.rs            

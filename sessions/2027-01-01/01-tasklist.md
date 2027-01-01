@@ -197,6 +197,15 @@ by anything. The lane got through five before it died.
 > `evidence/2027-01-01/family-publish/`, log at `~/fleet-handoff/reports/family-publish.log`.
 > Live so far: `axis-echogram` 0.1.0, `relam-numeric` 0.1.0, `relam-entropy` 0.1.0.
 > Record: `09-family-publish.md`.
+>
+> **AMENDED 2027-01-01T11:56Z — THE THREE WORKSPACE ROOTS ARE A CLEAN NEGATIVE RESULT.**
+> `dianoia` (4 crates) and `qroom` (6 crates) are **already published** — 0.3.1 and 0.1.0 — and
+> `si-chromium` (4 crates) is **deliberately private** (`publish = false` in
+> `[workspace.package]`, inherited by every member). Nothing to publish from any of them.
+> Two details kept: the local `dianoia` tree is at **0.3.0 while crates.io serves 0.3.1**, and
+> `~/groksetup` is **not a git repository** — it is a snapshot, not a source of truth. And this
+> **settles the D-07 worry in fact**: the stale loop was aimed at `~/groksetup/qroom`, and those
+> crates are already live at 0.1.0 — the crate it was actually carrying was `axis-echogram`.
 
 ---
 
