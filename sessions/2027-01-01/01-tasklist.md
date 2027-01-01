@@ -1,0 +1,174 @@
+# 01 — The tasklist: everything on the plate
+
+*Session 2027-01-01 · status: current · this is the product*
+
+Every line has a state and a next action. States:
+
+- **DONE** — merged or published, and independently re-verified on disk.
+- **IN FLIGHT** — work exists, a lane or a PR is live, and the next action is to finish it.
+- **BLOCKED** — waiting on a decision or a credential that only Casey can supply.
+- **QUEUED** — a brief exists and is ready; it needs a slot.
+- **DESIGNED** — the thinking is done and written; the building is not started.
+
+---
+
+## A. qroom — the room kernel and its zoo
+
+| Item | State | Next action |
+|---|---|---|
+| L1 — five sim profiles as pinned data | DONE | — (main `e6270dc`) |
+| L2 — `web/qroom-chain.js` chain walker, 13 goldens | DONE | — (main `bcf909e`) |
+| L3 — `web/sim/` page shell, spreadsheet + room | DONE | — (main `bfd56f3`) |
+| L4 — seven visual tutorials T1–T7 | DONE | — (PR #10 merged, main `2af2d0d3`) |
+| L5 — public Pages deploy + receipts | DONE | — (live at `https://qroom-zoo.pages.dev/`) |
+| L6 — arduino-router bridge client | QUEUED | brief at `/tmp/lane-qroom-bridge.md`; needs a slot |
+| LAN live tier on Thor (qroomd on 127.0.0.1) | QUEUED | `docs/qroomd.service` exists but is **not installed**; no daemon is running |
+| CI action pins → v7 | DONE | — (PR #11 merged, main `aca8215b`) |
+
+**L6 note — why it is not simply "build it":** the router socket `/var/run/arduino-router.sock`
+**does not exist on this box** and `arduino-reset` is not installed. The assignment is therefore
+the fake socket, the 254-byte cap, and the codec — not a compromise, the whole scope. Hardware
+work is Casey-gated.
+
+---
+
+## B. CI repair lanes — four lanes died on a quota, with work on disk
+
+All four lanes died with the same error: `Token Plan usage limit reached ... (2056)`. **A lane dying
+is not a lane finishing.** Their PRs survived; their reports did not.
+
+| Repo | PR | State | Next action |
+|---|---|---|---|
+| synesis | #1 | IN FLIGHT, MERGEABLE, red CI | finish the PR, land a report |
+| quilt-k3s | #14 | IN FLIGHT, MERGEABLE | re-run the chaos job, land a report |
+| quilt-pincher | #43 | IN FLIGHT, MERGEABLE, green | land a report; verify the dependabot-branch reasoning |
+| quilt-core-os | #5 | IN FLIGHT, MERGEABLE, `build-snap` still red | decide: is it a code fix or a signing/toolchain blocker? |
+| AI-Writings | #98 | IN FLIGHT, mergeability UNKNOWN | re-check; the generator may need a secret only Casey has |
+| plato-deploy-policy | #2 | IN FLIGHT, **CONFLICTING** | rebase onto main, then finish |
+| gguf-mmap | — | **no PR** | the lane died before opening one; the diagnosis is known (rustfmt drift) |
+| triplet-miner-rs | — | **no PR** | the lane died before opening one; red since 2026-05-27, log 410-gone |
+
+---
+
+## C. CI inception — ten repos that have never been gated
+
+Root's fleet-wide sweep (all 201 repos, 983 workflow runs) found ten repos with **no
+`.github/workflows` directory at all** — the contents API 404s, so their code has never been gated
+by anything. The lane got through five before it died.
+
+| Repo | State | Next action |
+|---|---|---|
+| fleet-cell | IN FLIGHT, PR #1 open, green | land a report; note this is the tool that verifies the tape |
+| verdict-bind | IN FLIGHT, PR #1 open, green | land a report |
+| kv-tier | IN FLIGHT, PR #1 open | land a report |
+| attempt-complete | IN FLIGHT, PR #2 open | land a report |
+| consensus-watch | IN FLIGHT, PR #1 open | land a report |
+| devils-seat | **not started** | needs a slot |
+| jcs-rb | **not started** | needs a slot (Ruby) |
+| receipt-rail | **not started** | needs a slot (Ruby) |
+| fleet-tape | **not started** | needs a slot (Ruby) |
+| qroom-client-ruby | **not started** | needs a slot (Ruby) |
+
+---
+
+## D. Ruby portfolio
+
+| Gem | State |
+|---|---|
+| flux-asm 0.2.0 | DONE (live) |
+| fleet-tape 0.1.1 | DONE (live) |
+| receipt-rail 0.1.0 | DONE (live) |
+| jcs-rb 0.1.0 | DONE (live) |
+| flux-conformance 0.1.2 | DONE (live) |
+| qroom-client 0.1.0 | DONE (live) — root-verified: registry sha == downloaded sha |
+
+---
+
+## E. crates.io publishing
+
+- 31 crates live. `PROVEN` — see `evidence/2027-01-01/crates-published.txt`.
+- A **stale retry loop** is running: `~/groksetup/tools/crates-publish-retry.sh`, started 2026-12-31
+  20:11Z, still alive after ~3h. It is waiting out a crates.io 429 on `axis-echogram` (next slot
+  2027-01-01T02:30:39Z). It publishes from `~/groksetup/qroom` (a **different clone** than
+  `~/qroom-build`) — check that the tree it publishes from is the tree we want published.
+- **Action:** confirm the loop's target list and whether it should keep running.
+
+---
+
+## F. npm family — blocked on Casey, but the tool is ready
+
+- **BLOCKED** on the npm E403 (2FA disabled + a granular token that cannot bypass it).
+- **READY:** `~/npm-family/publish-npm.py` pre-flights all six staged packages and prints the
+  registry state, the version, and the tarball inventory. `--dry-run` publishes nothing.
+- Six packages: `@superinstance/erised-exocortex` 0.1.0, `@superinstance/exoj` 0.1.3,
+  `@superinstance/jev-garden` 0.1.0, and three unscoped name reservations at 0.0.1.
+- **Next action (Casey):** fix the 2FA. Then one command: `python3 ~/npm-family/publish-npm.py`.
+
+---
+
+## G. The Geometric Turn — designed, not built
+
+- **DESIGNED.** `~/fleet-handoff/designs/geometric-turn-plan.md` (1,089 lines) plus
+  `geometric-turn-review.md`, the review that supersedes it.
+- Proposed: repo `SuperInstance/flux-geometry`, five zero-dep crates
+  (`flux-trace` → `flux-exec-sheaf` → `flux-holonomy` → `flux-obstruction` → `flux-mutate`),
+  published at ~610-second spacing.
+- **Two blocking facts the plan surfaced, both Casey-gated:**
+  - **There are no MiniCPM weights on Thor.** Only llama.cpp *conversion* code and a chat
+    template. The plan substitutes Dory2.0-4B-NVFP4 + Qwen3-0.6B-BF16.
+  - **torch / trl / unsloth / transformers / peft are all absent.** The review's Steps 2 and 3
+    cannot start without an install lane and Casey's word.
+- **Step 1 (pure Rust, zero GPU) is the buildable slice.**
+
+---
+
+## H. `relam-rs` — a Rust port of `SuperInstance/relam`
+
+- **QUEUED.** Brief at `/tmp/lane-relam-rs.md`, 14 KB, written and ready.
+- The hard part is spelled out in the brief: the estimators can match numpy to ~1e-15 or
+  bit-exactly, but **the KS trajectory cannot be bit-exact, because the system is chaotic** — the
+  gate has to be statistical, with the trajectory labelled "same algorithm, different rounding".
+- Proposed crates: `relam-entropy`, `relam-transfer`, `relam-ks`, `relam-capacity`,
+  `relam-control`; repo `SuperInstance/relam-rs`. All names verified FREE on crates.io.
+
+---
+
+## I. Sites
+
+| Site | State |
+|---|---|
+| `superinstance.ai` | DONE — live, remote == local byte-verified, 31 crates + 2 pypi + 5 gems listed |
+| `qroom-zoo` (Pages) | DONE — live, 61 files byte-verified against receipts |
+
+---
+
+## J. Casey-gated — nothing here can be done by an agent
+
+| Item | What is needed |
+|---|---|
+| npm publish | fix 2FA / a token that can bypass it; then one command |
+| `.dev` apex/www DNS flip | wrangler OAuth lacks DNS rights; the token in `/etc/environment` is invalid |
+| P2 apply | the packet at `~/fleet-handoff/reports/p2-decision-packet.md`; needs "SET A, go" |
+| GPU-hours | a word on GPU time — gates Geometric Turn Steps 2 and 3 |
+| video cutscene | a window word |
+| pixel review of the qroom page | the in-app browser is dead on this box; the page needs Casey's eyes |
+| qoder | logged in and credential-fresh, but inference returns 403 with a pricing URL — a plan/entitlement gate |
+| MiniCPM weights | absent; either download them or accept the substitute |
+| hardware | the arduino-router socket is not on this box; `arduino-reset` is not installed |
+
+---
+
+## K. Housekeeping
+
+- `~/session-2027-01-01-task-orchestration-optimization/` — **DISCARDED.** Built from a misreading of
+  a historical task list as if it were this session's work. Its *verification report certifies two
+  scripts that do not exist* and its sample config is invalid JSON. Kept only as evidence of the
+  failure mode; the audit is in `03-findings.md` and the salvageable content is in
+  `casting-call/docs/M3_1_FLASH_CAPABILITIES.md`.
+- ~200 unread background-task records accumulate in the runtime. They are mostly historical
+  failures and are not a work queue; treat `task_query` as the queue, not the transcript.
+
+---
+
+*Maintained as an append-with-notes document. Each row gets an AMENDED note rather than being
+silently rewritten.*
