@@ -1,7 +1,14 @@
+# generated 2027-01-01T11:52:18Z -- repertory lane receipt (written by the REPERTORY lane; the capture header was added by root, the content below is untouched)
 # REPERTORY lane evidence, captured 2027-01-01 (Jetson AGX Thor). Raw command output, never edited after capture.
 
 ## 1. GitHub: is there a SuperInstance/repertory repo?
 {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"}gh: Not Found (HTTP 404)
 
 ## 2. Box: the L1 module names the guide lists under superinstance-thor/repertory/src/
-playbill.rs          
+playbill.rs          ((end)
+scene_thermo.rs      end)
+stage_manager.rs     (end)
+director_loop.rs     (end)
+exocortex.rs         (end)
+mcp_bridge.rs        (end)
+quorum.rs            

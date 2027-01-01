@@ -39,15 +39,30 @@ about X, who established it, and is it still true", read this.
 
 ## State at handoff
 
+*Refreshed 2027-01-01T11:52Z.*
+
 - **Merging is paused.** Root opens PRs and does not merge them (D-08). Do not merge.
-- **13 PRs** from the four quota-dead CI lanes are open and need a report each. The merge-ready queue
-  is in `01-tasklist.md` section B.
-- **Two briefs are written and un-dispatched:** `/tmp/lane-relam-rs.md` (14 KB) and
-  `/tmp/lane-qroom-bridge.md` (12.8 KB).
-- **One lane died mid-deliverable and left no report:** the Geometric Turn design lane's report IS
-  on disk at `~/fleet-handoff/designs/geometric-turn-plan.md` (1,089 lines) plus its review.
+- **82 pull requests are open in the org** — **55 fleet-authored, 27 dependency bumps, 9 of them
+  drafts.** The census, generated from the GitHub search API rather than from anyone's memory,
+  is `evidence/2027-01-01/open-pr-census-root.md`. The queue that matters is in
+  `01-tasklist.md` section B.
+- **Four lanes are hot right now** and one M4 design lane runs off-slot:
+  the CI quintet, the CI trio+quartet, **REPERTORY** (claim map + the `scene-thermo` /
+  `seam-ledger` bridge — its PR is already open), and the **qroom LAN tier** (install and run
+  `qroomd` on loopback, prove the `/health` and `/vitals` receipts, prove the public tier
+  stays replay-only). The off-slot M4 lane is designing the Geometric Turn.
+- **The crates.io publish is running.** `relam-numeric`, `relam-entropy` and `axis-echogram`
+  are **live and registry-verified**; the rest of the relam set and **23 more staged crates**
+  (the `~/groksetup` family, each with a GitHub repo that did not exist a day ago) are queued at
+  one crate per ~610s. The publisher is `~/crates-family/publish-crates.py`.
 - **The npm family is staged and pre-flighted**; it needs one word from Casey (2FA) and then one
   command.
+- **Still Casey-only:** the npm 2FA, the `.dev` DNS flip, "SET A, go" on the P2 packet, the
+  video-cutscene window word, the GPU-hours word, and the pixel review of
+  `https://qroom-zoo.pages.dev/` (byte- and route-verified, 61/61, never seen).
+- **The Geometric Turn** has a plan and a superseding review on disk
+  (`~/fleet-handoff/designs/geometric-turn-{plan,review}.md`); the M4 lane is turning them into
+  a build-ready decision. Step 1 (pure Rust, zero GPU) is the buildable slice.
 
 ---
 
