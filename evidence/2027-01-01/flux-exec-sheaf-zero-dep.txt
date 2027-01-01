@@ -1,0 +1,7 @@
+# captured 2027-01-01
+# $ cargo metadata --format-version 1 --no-deps -q (runtime deps only)
+flux-trace -> []
+flux-exec-sheaf -> []
+# $ cargo metadata (all deps, with kind)
+flux-trace []
+flux-exec-sheaf [('lau-sheaf-cohomology', 'dev'), ('sheaf-cohomology', 'dev')]

@@ -1,0 +1,42 @@
+# captured 2027-01-01
+# $ cargo +1.75.0 test --workspace --all-targets
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/fluxtracer_parse.rs (target/debug/deps/fluxtracer_parse-012a7acffa2aab2d)
+
+running 7 tests
+test fluxtracer_catches_a_mis_tagged_trace ... ok
+test fluxtracer_is_read_under_its_dialect ... ok
+test fluxtracer_mnemonic_check_can_be_turned_off ... ok
+test fluxtracer_registers_are_diffs ... ok
+test fluxtracer_rejects_a_missing_entries_array ... ok
+test fluxtracer_rejects_malformed_json ... ok
+test fluxtracer_reads_a_vector_register ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/manifest_laws.rs (target/debug/deps/manifest_laws-33f44bbfff52d46c)
+
+running 6 tests
+test manifest_laws_accept_a_valid_manifest ... ok
+test manifest_laws_reject_a_duplicate_conserved_register ... ok
+test manifest_laws_reject_a_zero_window ... ok
+test manifest_laws_check_the_dialect_they_are_given ... ok
+test manifest_laws_reject_an_unknown_output_register ... ok
+test manifest_laws ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/roundtrip.rs (target/debug/deps/roundtrip-f4b65b932b967357)
+
+running 6 tests
+test roundtrip_rejects_a_foreign_format ... ok
+test roundtrip ... ok
+test roundtrip_covers_every_dialect ... ok
+test roundtrip_rejects_an_unknown_field ... ok
+test roundtrip_keeps_the_text_stable ... ok
+test roundtrip_survives_the_class_map ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
