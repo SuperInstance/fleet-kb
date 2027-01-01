@@ -120,3 +120,42 @@ determinism, fail-closed.
 
 *Amend rather than rewrite. If the lane finds the scaffold somewhere, that is a major amendment to
 this document and it goes at the top of it.*
+
+---
+
+> AMENDED 2027-01-01T12:10Z — **the REPERTORY lane ran and this page is now
+> out of date in three places.** Kept as a dated note; nothing above was
+> rewritten.
+>
+> 1. **Phase 0 does not exist.** Not unpushed, not renamed, not written: no
+>    `SuperInstance/repertory` repo (GitHub API 404), no `superinstance-thor/`
+>    tree, and none of the eight L1 module filenames (`playbill.rs`,
+>    `wardrobe.rs`, `stage_manager.rs`, `director_loop.rs`,
+>    `exocortex.rs`, `mcp_bridge.rs`, `quorum.rs`, `scene_thermo.rs`)
+>    anywhere on the box, across an owner census of 5742 repositories. The
+>    corrected claim map is at `~/fleet-handoff/reports/repertory-claim-map.md`
+>    (55 claims, every one labelled with a locator).
+> 2. **Two of the five "does not exist" names above are wrong in the other
+>    direction.** The **a2a family exists** (`a2a-r-protocol` plus five
+>    `a2a-*` repositories plus a fleet-side cluster) — the guide was right and
+>    the brief was wrong. **`conservation-law-v2` exists**, as a repository
+>    and as crate 0.1.0 — it is the glossary's "valve". And the "quthe" cells
+>    live in **`qthe` 2.0.0**; the guide's own L1 line already spells it
+>    "qthe", so "quthe" was a transcription slip, and searching crates.io for
+>    it returns a 404 that reads like proof of absence.
+> 3. **The L2 bridge is built**, not missing: `scene-thermo` 0.1.0 and
+>    `seam-ledger` 0.1.0, zero runtime dependencies, acceptance tests
+>    (a)/(b)/(c) green, open as **SuperInstance/repertory-bridge PR #1**
+>    (CI run 53134202900, all five jobs success). Not merged, not published.
+>    The build report, the reuse decision, the crates.io plan and the
+>    corrected Phases 0–5 plan are at
+>    `~/fleet-handoff/reports/repertory-bridge.md`.
+>
+> Two measurements worth keeping: the published `entropy-conservation-rs`
+> 0.1.0 reports harmonic energy **4.242640687119285** for a *perfectly
+> balanced* transfer where 0 is required, and its harmonic mass does not
+> localise to the leaking seam; and `lau-sheaf-cohomology` 0.1.1's
+> **published** artifact depends on `serde` and `serde_json`, so the
+> zero-dependency law forbids it. Raw evidence:
+> `~/fleet-kb/evidence/2027-01-01/repertory-lane-2027-01-01.txt`.
+

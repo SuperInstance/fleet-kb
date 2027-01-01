@@ -22,7 +22,7 @@ Every line has a state and a next action. States:
 | L4 — seven visual tutorials T1–T7 | DONE | — (PR #10 merged, main `2af2d0d3`) |
 | L5 — public Pages deploy + receipts | DONE | — (live at `https://qroom-zoo.pages.dev/`) |
 | L6 — arduino-router bridge client | IN FLIGHT → **BUILT, PR #1 open, CI green** | brief at `/tmp/lane-qroom-bridge.md`; lane `bg_e032ee1b` finished — see the amendment below |
-| LAN live tier on Thor (qroomd on 127.0.0.1) | QUEUED | `docs/qroomd.service` exists but is **not installed**; no daemon is running |
+| LAN live tier on Thor (qroomd on 127.0.0.1) | **BUILT — service installed, running on loopback** | lane `bg_f3c5d107`; **PR #15 OPEN, NOT merged** (CI 53135082171 success); daemon live at `127.0.0.1:8787` |
 | CI action pins → v7 | DONE | — (PR #11 merged, main `aca8215b`) |
 
 > **AMENDED 2027-01-01T11:52Z — L6 IS BUILT. Root verified it independently.**
@@ -46,6 +46,29 @@ Every line has a state and a next action. States:
 > ADB was not used** — the router socket `/var/run/arduino-router.sock` does not exist on this
 > box, so the scope was the fake socket, the 254-byte cap and the codec. That is the whole scope,
 > not a compromise.
+>
+> **AMENDED 2027-01-01T12:05Z — THE LAN TIER IS BUILT AND RUNNING.** Lane bg_f3c5d107 finished;
+> root verified it independently: **PR #15 OPEN, NOT merged** (branch feat/qroom-lan-tier, head
+> 8db7292f, **CI run 53135082171 = success**, all six jobs green); /usr/local/bin/qroomd installed;
+> the daemon is **live as a systemd service** on 127.0.0.1:8787 with --state /var/lib/qroom.
+>
+> **THE UNIT AS WRITTEN DID NOT START, AND THE FIX IS IN THE PR.** The error was
+> "cannot open the room in state: Read-only file system" — ExecStart had no --state, so the
+> daemon's default **relative** state directory resolved to /state, which is read-only under
+> ProtectSystem=strict. The fix pins --state /var/lib/qroom (the directory the unit already
+> declares) and writes the loopback --listen out explicitly, **so a LAN bind stays a visible
+> edit**. The installed unit's md5 equals the repo unit's.
+>
+> **THE TIER SEPARATION WAS PROVEN WITH TEETH, not asserted.** The public-build scan passes on the
+> current tree (61 files, "no write-capable construct: this build cannot write"), and on a temp
+> copy it **fails** on a live/ file in the published tree and on an injected method: "POST".
+> The LAN write path stays outside web/, and the repo's own live smoke drove it end to end on
+> loopback (24 checks, 23 ok — owner grants land, the agent's own grant is refused 403).
+>
+> **Two honest limits the lane recorded:** the install is **workshop-host state** — no packaging,
+> no upgrade path, nothing survives a reimage — and the **public tier was not re-fetched** from
+> https://qroom-zoo.pages.dev/ for a byte comparison. The bind stayed on loopback, because the
+> pairing-code trust root makes that Casey's call, not a lane's.
 
 **L6 note — why it is not simply "build it":** the router socket `/var/run/arduino-router.sock`
 **does not exist on this box** and `arduino-reset` is not installed. The assignment is therefore
@@ -69,6 +92,30 @@ is not a lane finishing.** Their PRs survived; their reports did not.
 | plato-deploy-policy | #2 | IN FLIGHT, **CONFLICTING** | rebase onto main, then finish |
 | gguf-mmap | — | **no PR** | the lane died before opening one; the diagnosis is known (rustfmt drift) |
 | triplet-miner-rs | — | **no PR** | the lane died before opening one; red since 2026-05-27, log 410-gone |
+
+> **AMENDED 2027-01-01T12:08Z — BOTH RESUMED LANES HAVE LANDED, AND THE REPORTS ARE NOW ON DISK.**
+> The **quintet** (lane bg_5a6c5931) finished: **gguf-mmap #1** opened and green on both runs
+> (the failure was **220 rustfmt hunks across 17 files** — a whole-tree reformat, not the
+> one-line diff the old brief blamed); **triplet-miner-rs** needed no PR because the cause was
+> fixed upstream and **main is already green** (run 53062208929, push); **quilt-pincher #43**
+> verified green; **quilt-core-os #5** extended with two real fixes, including the documented
+> **iptables FORWARD policy** that Docker on the runner image sets to DROP, which breaks LXD
+> bridge NAT (the lane pulled the upstream issue rather than guessing); **AI-Writings #98** is
+> **BLOCKED on an Actions permission setting only the owner can flip** — that one is Casey's.
+> Report: `~/fleet-handoff/reports/ci-repair-quintet.md` (20,740 bytes).
+>
+> The **trio and quartet** (lane bg_972d4d43) finished with all eight PRs open and unmerged —
+> synesis #1, quilt-k3s #14, plato-deploy-policy #2, DMLogn8n #1, conservation-action #1,
+> hybrid-lab #1, sunset-ecosystem #38, hermes-construct #4 — **but it left no report file**, so
+> a follow-up lane is writing it from the GitHub evidence. Root verified each PR's head sha.
+>
+> **The substantive finding underneath all eight:** a fleet CI action invoked
+> `npx -y superinstance-mcp`, and the **published npm tarball for `superinstance-mcp` 0.1.2
+> ships NO `dist/` at all** — it ships `src/index.ts`, while `package.json` points `main` and
+> `bin` at `dist/index.js`. So the command dies with **exit code 127**, and the step piped the
+> failure into `/dev/null`, which is why the log said nothing but "exit code 127". Root
+> confirmed this by downloading the registry tarball. A follow-up lane is fixing the source
+> and adding a guard test that fails if the tarball would ship without the file `bin` points at.
 
 > **AMENDED 2027-01-01T09:45Z — the quota returned and all four lanes were RE-DISPATCHED,**
 > resuming from the artifacts on disk rather than from the briefs:
@@ -224,6 +271,36 @@ by anything. The lane got through five before it died.
 
 - **DESIGNED.** `~/fleet-handoff/designs/geometric-turn-plan.md` (1,089 lines) plus
   `geometric-turn-review.md`, the review that supersedes it.
+
+> **AMENDED 2027-01-01T12:10Z — THE M4 DESIGN LANE REWROTE THE PLAN, AND IT IS NOW BUILD-READY.**
+> An off-slot `mcode exec --model minimax/MiniMax-M4` lane (Casey's standing instruction: M4 for
+> planning and the tough parts) produced a **new 1,085-line plan** at
+> `~/fleet-handoff/designs/geometric-turn-plan.md` (81,823 bytes); the previous lane's version is
+> preserved at `/tmp/geometric-turn-plan.prior-lane.md`. Tape cell `lanes.geometric-turn-plan`.
+>
+> **What the plan settles:** one repo `SuperInstance/flux-geometry` with **six crates** (five
+> publishable, one gated), publish order `flux-trace` → `flux-exec-sheaf` → `flux-holonomy` →
+> `flux-obstruction` → `flux-mutate` at 610s windows, `flux-ring` gated. All zero-dep, MSRV 1.75,
+> categories drawn from the verified 58-slug list. It answers the review's four redesigns point by
+> point, and it **rejects three of the documents' own framings**: "zero drift" is rejected (the
+> φ-lattice gets an integer ULP drift audit instead), "cocycle" is rejected (obstruction becomes
+> a 1-minimal violated-invariant cut), and n-gram KL is replaced by behavioural restriction maps.
+>
+> **THE FINDING THAT DECIDES THE ARCHITECTURE:** the Rust and Python FLUX VMs **disagree on what
+> a byte means** — they differ on 0x00/0x01/0x08 and on where HALT lives. So the crates consume
+> **semantic classes, never opcode bytes**, and a trace carries a dialect tag. That is why
+> `flux-trace` goes first: **if its record shape is wrong, the other four are wrong.**
+>
+> **The biggest decorative risk it names, worth keeping:** `R_conservation` — **nothing in this
+> fleet implements γ+η=C** (the only "conservation" crate enforces halt-within-cycle-limit and
+> its own manifest says "Does not inspect the text"), so without a per-program manifest `H_coh`
+> is a rescaled `R_halt`. The `nondegenerate` test is the cheap kill.
+>
+> **0 crates are publishable tonight** — none is written yet, and all five are buildable
+> zero-GPU. **The Rust verifier goes first** (zero gates, produces the five falsification
+> numbers, and decides the bridge's shape); the bridge interface is fixed now as a **64-byte
+> integer record in a file** (no PyO3, no ring buffer) so it needs no rework later. A lane is
+> building the first crate now: `flux-trace`.
 - Proposed: repo `SuperInstance/flux-geometry`, five zero-dep crates
   (`flux-trace` → `flux-exec-sheaf` → `flux-holonomy` → `flux-obstruction` → `flux-mutate`),
   published at ~610-second spacing.
@@ -317,6 +394,39 @@ by anything. The lane got through five before it died.
 > leak reproduced by a fixture). Both crate names verified FREE. The lane is told explicitly:
 > **do not merge, do not publish to crates.io** (root owns the rate law — a concurrent publish
 > would break it), do not install torch/vLLM/rustup, and label anything unverified as unverified.
+>
+> **AMENDED 2027-01-01T12:02Z — THE LANE RAN, AND IT CORRECTED THREE OF ROOT'S OWN CLAIMS.**
+> `SuperInstance/repertory-bridge` created; **PR #1 OPEN, NOT merged**, branch `feat/l2-bridge`,
+> head `f9e22149`, **CI run `53134202900` = success** (fmt, clippy, tests, msrv 1.74, oracle).
+> **19 integration + 2 doc tests**, and all three of the guide's acceptance tests are **asserting**
+> tests, not smoke: (a) the three temperatures are independently settable and logged, and a refused
+> temperature is **neither applied nor logged**; (b) the harmonic energy of a whisper leak is
+> reproduced by a fixture — gradient 3.5029749261639505, curl 0.7144345083117604, harmonic
+> 0.5303300858899106, **bit-exact against an independent oracle**, leak localised to cell
+> **[1][2]**, imbalance 0.75; (c) two judges on one key surface as **\`Disagreement\` with
+> \`is_corruption() == false\`**, both readings kept.
+>
+> **THREE OF ROOT'S CLAIMS WERE WRONG, AND ROOT RE-VERIFIED THE CORRECTIONS INDEPENDENTLY:**
+> the **a2a family exists** (\`a2a-r-protocol\`, id 1206710508 — root had said it did not);
+> **\`conservation-law-v2\` exists** as a repo (id 1254516684) **and** as crate 0.1.0 — it is the
+> glossary's "valve", which root had listed as "no such repo"; and the "quthe" cells live in
+> **\`qthe\` 2.0.0** — the guide's own L1 line spells it "qthe", so "quthe" was a transcription
+> slip whose 404 reads like proof of absence. Also: \`si-renyi-entropy\` 0.1.0 exists, and
+> **\`lau-sheaf-cohomology\` 0.1.1's published artifact depends on \`serde\` + \`serde_json\`**
+> (confirmed against the crates.io per-version dependencies endpoint), so the zero-dep law
+> forbids it.
+>
+> **THE REUSE DECISION CAME WITH A MEASUREMENT:** the published \`entropy-conservation-rs\` 0.1.0
+> reports harmonic energy **4.242640687119285** for a *perfectly balanced* transfer where 0 is
+> required, and its harmonic mass does not localise to the leaking seam — so the Hodge split was
+> **reimplemented** rather than reused, and the reuse decision is recorded with its evidence.
+>
+> **Phase 0 does not exist at all** — not unpushed, not renamed, not written: no
+> \`SuperInstance/repertory\` repo, no \`superinstance-thor/\` tree, and none of the eight L1
+> module filenames anywhere on the box, across an owner census of 5,742 repositories. The
+> corrected claim map is at \`~/fleet-handoff/reports/repertory-claim-map.md\` (55 claims, each
+> labelled with a locator) and the build report at \`~/fleet-handoff/reports/repertory-bridge.md\`.
+> **Neither crate is published** — root owns the crates.io rate law and the window is busy.
 
 ---
 
