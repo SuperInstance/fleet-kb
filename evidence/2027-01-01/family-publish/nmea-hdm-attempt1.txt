@@ -1,0 +1,12 @@
+# generated 2027-01-01T14:51:27Z -- cargo publish -p nmea-hdm attempt 1 (dir /home/caseydigennaro/groksetup/nmea-hdm)
+    Updating crates.io index
+   Packaging nmea-hdm v0.1.0 (/home/caseydigennaro/groksetup/nmea-hdm)
+    Packaged 12 files, 32.3KiB (10.2KiB compressed)
+   Verifying nmea-hdm v0.1.0 (/home/caseydigennaro/groksetup/nmea-hdm)
+   Compiling nmea-hdm v0.1.0 (/home/caseydigennaro/groksetup/nmea-hdm/target/package/nmea-hdm-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.24s
+   Uploading nmea-hdm v0.1.0 (/home/caseydigennaro/groksetup/nmea-hdm)
+    Uploaded nmea-hdm v0.1.0 to registry `crates-io`
+note: waiting for nmea-hdm v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published nmea-hdm v0.1.0 at registry `crates-io`

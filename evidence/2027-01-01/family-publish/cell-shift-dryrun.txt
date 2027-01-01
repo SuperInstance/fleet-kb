@@ -1,0 +1,9 @@
+# generated 2027-01-01T12:58:59Z -- cargo publish -p cell-shift --dry-run (dir /home/caseydigennaro/groksetup/cell-shift)
+    Updating crates.io index
+   Packaging cell-shift v0.1.0 (/home/caseydigennaro/groksetup/cell-shift)
+    Packaged 15 files, 852.5KiB (229.6KiB compressed)
+   Verifying cell-shift v0.1.0 (/home/caseydigennaro/groksetup/cell-shift)
+   Compiling cell-shift v0.1.0 (/home/caseydigennaro/groksetup/cell-shift/target/package/cell-shift-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.47s
+   Uploading cell-shift v0.1.0 (/home/caseydigennaro/groksetup/cell-shift)
+warning: aborting upload due to dry run

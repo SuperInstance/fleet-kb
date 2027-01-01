@@ -1,0 +1,9 @@
+# generated 2027-01-01T15:01:38Z -- cargo publish -p nmea-rot --dry-run (dir /home/caseydigennaro/groksetup/nmea-rot)
+    Updating crates.io index
+   Packaging nmea-rot v0.1.0 (/home/caseydigennaro/groksetup/nmea-rot)
+    Packaged 12 files, 33.3KiB (10.5KiB compressed)
+   Verifying nmea-rot v0.1.0 (/home/caseydigennaro/groksetup/nmea-rot)
+   Compiling nmea-rot v0.1.0 (/home/caseydigennaro/groksetup/nmea-rot/target/package/nmea-rot-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.46s
+   Uploading nmea-rot v0.1.0 (/home/caseydigennaro/groksetup/nmea-rot)
+warning: aborting upload due to dry run

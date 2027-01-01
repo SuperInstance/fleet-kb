@@ -1,0 +1,9 @@
+# generated 2027-01-01T15:52:43Z -- cargo publish -p snap-receipt --dry-run (dir /home/caseydigennaro/groksetup/snap-receipt)
+    Updating crates.io index
+   Packaging snap-receipt v0.1.0 (/home/caseydigennaro/groksetup/snap-receipt)
+    Packaged 13 files, 31.5KiB (10.6KiB compressed)
+   Verifying snap-receipt v0.1.0 (/home/caseydigennaro/groksetup/snap-receipt)
+   Compiling snap-receipt v0.1.0 (/home/caseydigennaro/groksetup/snap-receipt/target/package/snap-receipt-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.45s
+   Uploading snap-receipt v0.1.0 (/home/caseydigennaro/groksetup/snap-receipt)
+warning: aborting upload due to dry run

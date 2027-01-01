@@ -1,0 +1,12 @@
+# generated 2027-01-01T15:01:40Z -- cargo publish -p nmea-rot attempt 1 (dir /home/caseydigennaro/groksetup/nmea-rot)
+    Updating crates.io index
+   Packaging nmea-rot v0.1.0 (/home/caseydigennaro/groksetup/nmea-rot)
+    Packaged 12 files, 33.3KiB (10.5KiB compressed)
+   Verifying nmea-rot v0.1.0 (/home/caseydigennaro/groksetup/nmea-rot)
+   Compiling nmea-rot v0.1.0 (/home/caseydigennaro/groksetup/nmea-rot/target/package/nmea-rot-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.23s
+   Uploading nmea-rot v0.1.0 (/home/caseydigennaro/groksetup/nmea-rot)
+    Uploaded nmea-rot v0.1.0 to registry `crates-io`
+note: waiting for nmea-rot v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published nmea-rot v0.1.0 at registry `crates-io`

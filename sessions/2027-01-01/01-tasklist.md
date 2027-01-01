@@ -266,6 +266,22 @@ by anything. The lane got through five before it died.
 > Live so far: `axis-echogram` 0.1.0, `relam-numeric` 0.1.0, `relam-entropy` 0.1.0.
 > Record: `09-family-publish.md`.
 >
+> **AMENDED 2027-01-01T19:00Z — THE PUBLISH SWEEP IS COMPLETE: 32 CRATES LIVE.** The family run
+> finished at 16:43:49Z and **all 26 family crates are published at 0.1.0**, every one verified by
+> a crates.io API read-back, plus the five `relam-*` crates and **`flux-trace` 0.1.0** (published
+> 18:53:44Z from the `feat/flux-trace` branch, with the crate's PR still open — the tag points at
+> the PR head, and that is recorded rather than glossed). **Total published and
+> registry-verified this session: 32.** Receipt:
+> `evidence/2027-01-01/crates-published-session.txt`.
+>
+> **Root spot-checked the ARTIFACTS, not the summaries** (the F-13 lesson): `axis-sheet`,
+> `call-card` and `nmea-hdm` each ship **two license files, a README, the source and 9 files**
+> with `license = "MIT OR Apache-2.0"` in the normalized Cargo.toml, and `flux-trace` ships
+> `LICENSE-MIT`, `LICENSE-APACHE`, `README.md`, `CHANGELOG.md`, `src/` and `tests/`.
+>
+> **The crates.io rate window is now free** — the last publish was 16:43:49Z. `flux-exec-sheaf`
+> is being built now and publishes next.
+>
 > **AMENDED 2027-01-01T11:56Z — THE THREE WORKSPACE ROOTS ARE A CLEAN NEGATIVE RESULT.**
 > `dianoia` (4 crates) and `qroom` (6 crates) are **already published** — 0.3.1 and 0.1.0 — and
 > `si-chromium` (4 crates) is **deliberately private** (`publish = false` in

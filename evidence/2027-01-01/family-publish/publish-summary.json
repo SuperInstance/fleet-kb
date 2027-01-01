@@ -1,0 +1,212 @@
+# generated 2027-01-01T18:53:25Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+{
+  "generated": "2027-01-01T16:43:49Z",
+  "summary": [
+    {
+      "crate": "axis-echogram",
+      "status": "already_published",
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "axis-sheet",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "act-replay",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "call-card",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "cell-shift",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "claim-kind",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "disagree-keep",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "dual-surprise",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "error-demand",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "gsa-void",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "gsv-group",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "heading-kind",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "key-lines",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "layout-receipt",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "mean-refuse",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "nmea-hdm",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "nmea-rot",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "nmea-rsa",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "nmea-vbw",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "pass-scope",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "scale-sense",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "snap-receipt",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "speed-kind",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "tminus-refine",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "view-axes",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "wire-letter",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    }
+  ]
+}

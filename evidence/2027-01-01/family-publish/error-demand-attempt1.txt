@@ -1,0 +1,12 @@
+# generated 2027-01-01T13:39:55Z -- cargo publish -p error-demand attempt 1 (dir /home/caseydigennaro/groksetup/error-demand)
+    Updating crates.io index
+   Packaging error-demand v0.1.0 (/home/caseydigennaro/groksetup/error-demand)
+    Packaged 15 files, 853.0KiB (230.0KiB compressed)
+   Verifying error-demand v0.1.0 (/home/caseydigennaro/groksetup/error-demand)
+   Compiling error-demand v0.1.0 (/home/caseydigennaro/groksetup/error-demand/target/package/error-demand-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.35s
+   Uploading error-demand v0.1.0 (/home/caseydigennaro/groksetup/error-demand)
+    Uploaded error-demand v0.1.0 to registry `crates-io`
+note: waiting for error-demand v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published error-demand v0.1.0 at registry `crates-io`

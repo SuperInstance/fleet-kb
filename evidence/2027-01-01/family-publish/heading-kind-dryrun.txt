@@ -1,0 +1,9 @@
+# generated 2027-01-01T14:10:32Z -- cargo publish -p heading-kind --dry-run (dir /home/caseydigennaro/groksetup/heading-kind)
+    Updating crates.io index
+   Packaging heading-kind v0.1.0 (/home/caseydigennaro/groksetup/heading-kind)
+    Packaged 12 files, 38.1KiB (11.0KiB compressed)
+   Verifying heading-kind v0.1.0 (/home/caseydigennaro/groksetup/heading-kind)
+   Compiling heading-kind v0.1.0 (/home/caseydigennaro/groksetup/heading-kind/target/package/heading-kind-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.47s
+   Uploading heading-kind v0.1.0 (/home/caseydigennaro/groksetup/heading-kind)
+warning: aborting upload due to dry run

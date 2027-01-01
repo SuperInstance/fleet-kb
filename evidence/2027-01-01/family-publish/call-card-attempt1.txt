@@ -1,0 +1,12 @@
+# generated 2027-01-01T12:48:48Z -- cargo publish -p call-card attempt 1 (dir /home/caseydigennaro/groksetup/call-card)
+    Updating crates.io index
+   Packaging call-card v0.1.0 (/home/caseydigennaro/groksetup/call-card)
+    Packaged 12 files, 31.0KiB (10.0KiB compressed)
+   Verifying call-card v0.1.0 (/home/caseydigennaro/groksetup/call-card)
+   Compiling call-card v0.1.0 (/home/caseydigennaro/groksetup/call-card/target/package/call-card-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.25s
+   Uploading call-card v0.1.0 (/home/caseydigennaro/groksetup/call-card)
+    Uploaded call-card v0.1.0 to registry `crates-io`
+note: waiting for call-card v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published call-card v0.1.0 at registry `crates-io`

@@ -1,0 +1,9 @@
+# generated 2027-01-01T12:48:46Z -- cargo publish -p call-card --dry-run (dir /home/caseydigennaro/groksetup/call-card)
+    Updating crates.io index
+   Packaging call-card v0.1.0 (/home/caseydigennaro/groksetup/call-card)
+    Packaged 12 files, 31.0KiB (10.0KiB compressed)
+   Verifying call-card v0.1.0 (/home/caseydigennaro/groksetup/call-card)
+   Compiling call-card v0.1.0 (/home/caseydigennaro/groksetup/call-card/target/package/call-card-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.48s
+   Uploading call-card v0.1.0 (/home/caseydigennaro/groksetup/call-card)
+warning: aborting upload due to dry run

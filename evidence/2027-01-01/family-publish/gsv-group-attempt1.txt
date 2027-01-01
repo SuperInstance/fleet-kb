@@ -1,0 +1,12 @@
+# generated 2027-01-01T14:00:21Z -- cargo publish -p gsv-group attempt 1 (dir /home/caseydigennaro/groksetup/gsv-group)
+    Updating crates.io index
+   Packaging gsv-group v0.1.0 (/home/caseydigennaro/groksetup/gsv-group)
+    Packaged 12 files, 44.9KiB (12.0KiB compressed)
+   Verifying gsv-group v0.1.0 (/home/caseydigennaro/groksetup/gsv-group)
+   Compiling gsv-group v0.1.0 (/home/caseydigennaro/groksetup/gsv-group/target/package/gsv-group-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.25s
+   Uploading gsv-group v0.1.0 (/home/caseydigennaro/groksetup/gsv-group)
+    Uploaded gsv-group v0.1.0 to registry `crates-io`
+note: waiting for gsv-group v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published gsv-group v0.1.0 at registry `crates-io`

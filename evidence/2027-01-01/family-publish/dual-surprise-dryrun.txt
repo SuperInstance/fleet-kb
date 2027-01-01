@@ -1,0 +1,9 @@
+# generated 2027-01-01T13:29:39Z -- cargo publish -p dual-surprise --dry-run (dir /home/caseydigennaro/groksetup/dual-surprise)
+    Updating crates.io index
+   Packaging dual-surprise v0.1.0 (/home/caseydigennaro/groksetup/dual-surprise)
+    Packaged 11 files, 20.9KiB (7.3KiB compressed)
+   Verifying dual-surprise v0.1.0 (/home/caseydigennaro/groksetup/dual-surprise)
+   Compiling dual-surprise v0.1.0 (/home/caseydigennaro/groksetup/dual-surprise/target/package/dual-surprise-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.41s
+   Uploading dual-surprise v0.1.0 (/home/caseydigennaro/groksetup/dual-surprise)
+warning: aborting upload due to dry run

@@ -1,0 +1,9 @@
+# generated 2027-01-01T18:53:43Z -- cargo publish -p flux-trace --dry-run (dir /tmp/fluxpub/crates/flux-trace)
+    Updating crates.io index
+   Packaging flux-trace v0.1.0 (/tmp/fluxpub/crates/flux-trace)
+    Packaged 20 files, 155.8KiB (38.3KiB compressed)
+   Verifying flux-trace v0.1.0 (/tmp/fluxpub/crates/flux-trace)
+   Compiling flux-trace v0.1.0 (/tmp/fluxpub/target/package/flux-trace-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.83s
+   Uploading flux-trace v0.1.0 (/tmp/fluxpub/crates/flux-trace)
+warning: aborting upload due to dry run

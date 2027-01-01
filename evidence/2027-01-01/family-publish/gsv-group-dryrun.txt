@@ -1,0 +1,9 @@
+# generated 2027-01-01T14:00:19Z -- cargo publish -p gsv-group --dry-run (dir /home/caseydigennaro/groksetup/gsv-group)
+    Updating crates.io index
+   Packaging gsv-group v0.1.0 (/home/caseydigennaro/groksetup/gsv-group)
+    Packaged 12 files, 44.9KiB (12.0KiB compressed)
+   Verifying gsv-group v0.1.0 (/home/caseydigennaro/groksetup/gsv-group)
+   Compiling gsv-group v0.1.0 (/home/caseydigennaro/groksetup/gsv-group/target/package/gsv-group-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.48s
+   Uploading gsv-group v0.1.0 (/home/caseydigennaro/groksetup/gsv-group)
+warning: aborting upload due to dry run

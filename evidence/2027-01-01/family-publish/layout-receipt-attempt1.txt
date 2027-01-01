@@ -1,0 +1,12 @@
+# generated 2027-01-01T14:31:00Z -- cargo publish -p layout-receipt attempt 1 (dir /home/caseydigennaro/groksetup/layout-receipt)
+    Updating crates.io index
+   Packaging layout-receipt v0.1.0 (/home/caseydigennaro/groksetup/layout-receipt)
+    Packaged 13 files, 35.0KiB (10.9KiB compressed)
+   Verifying layout-receipt v0.1.0 (/home/caseydigennaro/groksetup/layout-receipt)
+   Compiling layout-receipt v0.1.0 (/home/caseydigennaro/groksetup/layout-receipt/target/package/layout-receipt-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.24s
+   Uploading layout-receipt v0.1.0 (/home/caseydigennaro/groksetup/layout-receipt)
+    Uploaded layout-receipt v0.1.0 to registry `crates-io`
+note: waiting for layout-receipt v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published layout-receipt v0.1.0 at registry `crates-io`

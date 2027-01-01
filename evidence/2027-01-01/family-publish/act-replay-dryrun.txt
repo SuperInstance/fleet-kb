@@ -1,0 +1,9 @@
+# generated 2027-01-01T12:38:33Z -- cargo publish -p act-replay --dry-run (dir /home/caseydigennaro/groksetup/act-replay)
+    Updating crates.io index
+   Packaging act-replay v0.1.0 (/home/caseydigennaro/groksetup/act-replay)
+    Packaged 12 files, 29.9KiB (9.3KiB compressed)
+   Verifying act-replay v0.1.0 (/home/caseydigennaro/groksetup/act-replay)
+   Compiling act-replay v0.1.0 (/home/caseydigennaro/groksetup/act-replay/target/package/act-replay-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.45s
+   Uploading act-replay v0.1.0 (/home/caseydigennaro/groksetup/act-replay)
+warning: aborting upload due to dry run

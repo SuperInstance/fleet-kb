@@ -1,0 +1,12 @@
+# generated 2027-01-01T14:41:13Z -- cargo publish -p mean-refuse attempt 1 (dir /home/caseydigennaro/groksetup/mean-refuse)
+    Updating crates.io index
+   Packaging mean-refuse v0.1.0 (/home/caseydigennaro/groksetup/mean-refuse)
+    Packaged 11 files, 25.0KiB (8.2KiB compressed)
+   Verifying mean-refuse v0.1.0 (/home/caseydigennaro/groksetup/mean-refuse)
+   Compiling mean-refuse v0.1.0 (/home/caseydigennaro/groksetup/mean-refuse/target/package/mean-refuse-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.21s
+   Uploading mean-refuse v0.1.0 (/home/caseydigennaro/groksetup/mean-refuse)
+    Uploaded mean-refuse v0.1.0 to registry `crates-io`
+note: waiting for mean-refuse v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published mean-refuse v0.1.0 at registry `crates-io`

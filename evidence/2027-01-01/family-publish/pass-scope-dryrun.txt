@@ -1,0 +1,9 @@
+# generated 2027-01-01T15:32:18Z -- cargo publish -p pass-scope --dry-run (dir /home/caseydigennaro/groksetup/pass-scope)
+    Updating crates.io index
+   Packaging pass-scope v0.1.0 (/home/caseydigennaro/groksetup/pass-scope)
+    Packaged 12 files, 25.2KiB (8.2KiB compressed)
+   Verifying pass-scope v0.1.0 (/home/caseydigennaro/groksetup/pass-scope)
+   Compiling pass-scope v0.1.0 (/home/caseydigennaro/groksetup/pass-scope/target/package/pass-scope-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.43s
+   Uploading pass-scope v0.1.0 (/home/caseydigennaro/groksetup/pass-scope)
+warning: aborting upload due to dry run

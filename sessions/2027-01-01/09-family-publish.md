@@ -346,3 +346,39 @@ as absent and produced a publish run that crates.io would have refused.
 
 Nothing to publish here. If `si-chromium` ever needs to be published, that is a deliberate change
 to `publish = false` and a decision, not a task.
+
+---
+
+## 5. The run finished: all 26 are live
+
+### CLAIM
+
+Every crate in this batch is published on crates.io at 0.1.0 and **verified by a crates.io API
+read-back**, not by the publish command's exit code.
+
+### EVIDENCE
+
+`PROVEN` · *Evidence:* `evidence/2027-01-01/crates-published-session.txt` (32 crates, every row
+with its version and `created_at`), the run log `~/fleet-handoff/reports/family-publish.log`
+(last publish 2027-01-01T16:43:49Z), and the per-crate receipts in
+`evidence/2027-01-01/family-publish/`.
+
+### REASONING
+
+The run took the whole window and did it in order, one crate per ~610 s, with the skip logic
+firing exactly once — `axis-echogram` was already live, so it was skipped **without consuming a
+slot**, and `axis-sheet` took that slot instead. That is the rate law working as designed
+rather than as hoped.
+
+### COUNTER
+
+The counter-check that matters: **root spot-checked the artifacts, not the summaries.** The
+crates.io summary leaves the license field empty on freshly published crates (finding F-13), so
+a summary-only check would have reported six crates with no license. Downloading
+`axis-sheet`, `call-card` and `nmea-hdm` and listing them shows **two license files, a README,
+the source, and `license = "MIT OR Apache-2.0"` in each normalized Cargo.toml**.
+
+### NEXT
+
+The window is free. The next crates in order are `flux-exec-sheaf` (being built now), then
+`flux-holonomy`, `flux-obstruction` and `flux-mutate`.

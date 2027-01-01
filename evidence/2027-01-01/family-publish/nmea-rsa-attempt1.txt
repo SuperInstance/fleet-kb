@@ -1,0 +1,12 @@
+# generated 2027-01-01T15:11:53Z -- cargo publish -p nmea-rsa attempt 1 (dir /home/caseydigennaro/groksetup/nmea-rsa)
+    Updating crates.io index
+   Packaging nmea-rsa v0.1.0 (/home/caseydigennaro/groksetup/nmea-rsa)
+    Packaged 12 files, 34.3KiB (10.4KiB compressed)
+   Verifying nmea-rsa v0.1.0 (/home/caseydigennaro/groksetup/nmea-rsa)
+   Compiling nmea-rsa v0.1.0 (/home/caseydigennaro/groksetup/nmea-rsa/target/package/nmea-rsa-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.24s
+   Uploading nmea-rsa v0.1.0 (/home/caseydigennaro/groksetup/nmea-rsa)
+    Uploaded nmea-rsa v0.1.0 to registry `crates-io`
+note: waiting for nmea-rsa v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published nmea-rsa v0.1.0 at registry `crates-io`

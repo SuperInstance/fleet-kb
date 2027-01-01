@@ -1,0 +1,12 @@
+# generated 2027-01-01T13:29:41Z -- cargo publish -p dual-surprise attempt 1 (dir /home/caseydigennaro/groksetup/dual-surprise)
+    Updating crates.io index
+   Packaging dual-surprise v0.1.0 (/home/caseydigennaro/groksetup/dual-surprise)
+    Packaged 11 files, 20.9KiB (7.3KiB compressed)
+   Verifying dual-surprise v0.1.0 (/home/caseydigennaro/groksetup/dual-surprise)
+   Compiling dual-surprise v0.1.0 (/home/caseydigennaro/groksetup/dual-surprise/target/package/dual-surprise-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.22s
+   Uploading dual-surprise v0.1.0 (/home/caseydigennaro/groksetup/dual-surprise)
+    Uploaded dual-surprise v0.1.0 to registry `crates-io`
+note: waiting for dual-surprise v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published dual-surprise v0.1.0 at registry `crates-io`

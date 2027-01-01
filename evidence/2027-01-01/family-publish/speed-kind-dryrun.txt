@@ -1,0 +1,9 @@
+# generated 2027-01-01T16:02:56Z -- cargo publish -p speed-kind --dry-run (dir /home/caseydigennaro/groksetup/speed-kind)
+    Updating crates.io index
+   Packaging speed-kind v0.1.0 (/home/caseydigennaro/groksetup/speed-kind)
+    Packaged 12 files, 37.5KiB (10.7KiB compressed)
+   Verifying speed-kind v0.1.0 (/home/caseydigennaro/groksetup/speed-kind)
+   Compiling speed-kind v0.1.0 (/home/caseydigennaro/groksetup/speed-kind/target/package/speed-kind-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.46s
+   Uploading speed-kind v0.1.0 (/home/caseydigennaro/groksetup/speed-kind)
+warning: aborting upload due to dry run

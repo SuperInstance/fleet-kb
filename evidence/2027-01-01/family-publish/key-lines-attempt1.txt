@@ -1,0 +1,12 @@
+# generated 2027-01-01T14:20:47Z -- cargo publish -p key-lines attempt 1 (dir /home/caseydigennaro/groksetup/key-lines)
+    Updating crates.io index
+   Packaging key-lines v0.1.0 (/home/caseydigennaro/groksetup/key-lines)
+    Packaged 12 files, 22.9KiB (7.9KiB compressed)
+   Verifying key-lines v0.1.0 (/home/caseydigennaro/groksetup/key-lines)
+   Compiling key-lines v0.1.0 (/home/caseydigennaro/groksetup/key-lines/target/package/key-lines-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.23s
+   Uploading key-lines v0.1.0 (/home/caseydigennaro/groksetup/key-lines)
+    Uploaded key-lines v0.1.0 to registry `crates-io`
+note: waiting for key-lines v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published key-lines v0.1.0 at registry `crates-io`
