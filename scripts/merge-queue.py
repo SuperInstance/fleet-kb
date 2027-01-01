@@ -132,15 +132,27 @@ def main():
     after = None
     repos = []
     pages = 0
+    failures = 0
     while True:
         d, err = gql(SCAN, {"after": after} if after else None)
         pages += 1
         if d is None:
-            print("scan error on page %d: %s" % (pages, err))
-            time.sleep(10)
-            if pages > 90:
-                return 2
+            # A page that keeps failing must not spin forever: the cursor only
+            # advances on success, so retrying is the only way forward -- but
+            # give up on the page after a few tries and say so, rather than
+            # looping silently for an hour.
+            failures += 1
+            print("scan error on page %d (failure %d): %s" % (pages, failures, err),
+                  flush=True)
+            if failures >= 4:
+                print("giving up on this page after %d failures" % failures, flush=True)
+                return 3
+            # "API rate limit already exceeded" is GitHub's SECONDARY rate limit:
+            # too many queries in too short a time. It wants a real pause, not
+            # a retry storm.
+            time.sleep(60 if "already exceeded" in err else 20)
             continue
+        failures = 0
         block = d["data"]["user"]["repositories"]
         for n in block["nodes"]:
             if n["pullRequests"]["totalCount"] > 0:
@@ -148,8 +160,9 @@ def main():
         if not block["pageInfo"]["hasNextPage"]:
             break
         after = block["pageInfo"]["endCursor"]
-        time.sleep(0.3)
-    print("scan: %d pages, %d repositories with open pull requests" % (pages, len(repos)))
+        time.sleep(1.2)
+    print("scan: %d pages, %d repositories with open pull requests" % (pages, len(repos)),
+          flush=True)
 
     rows = []
     detail_q = 0
@@ -157,8 +170,8 @@ def main():
         d, err = gql(DETAIL, {"owner": "SuperInstance", "name": name})
         detail_q += 1
         if d is None:
-            print("detail error for %s: %s" % (name, err))
-            time.sleep(5)
+            print("detail error for %s: %s" % (name, err), flush=True)
+            time.sleep(45 if "already exceeded" in err else 5)
             continue
         prs = d["data"]["repository"]["pullRequests"]["nodes"]
         for pr in prs:
@@ -195,7 +208,7 @@ def main():
                 "ci": ci, "failed": names, "kind": kind_of(pr["title"]),
                 "summary": body[0][:90] if body else "", "url": pr["url"],
             })
-        time.sleep(0.25)
+        time.sleep(0.9)
 
     for r in rows:
         r["verdict"], r["action"] = verdict(r)
