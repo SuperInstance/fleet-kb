@@ -8,11 +8,12 @@
 | [`sessions/2027-01-01/00-session-brief.md`](sessions/2027-01-01/00-session-brief.md) | What happened in the session, in order, and what each step produced | current | 2027-01-01 |
 | [`sessions/2027-01-01/01-tasklist.md`](sessions/2027-01-01/01-tasklist.md) | **Every stream on the plate, its state, and its next action** | current | 2027-01-01 |
 | [`sessions/2027-01-01/02-architecture.md`](sessions/2027-01-01/02-architecture.md) | The two tier ladders; the repo map; the registry rules; the harness hazards; what the box has | current | 2027-01-01 |
-| [`sessions/2027-01-01/03-findings.md`](sessions/2027-01-01/03-findings.md) | The nine findings, their costs, and their causes | current | 2027-01-01 |
+| [`sessions/2027-01-01/03-findings.md`](sessions/2027-01-01/03-findings.md) | The twelve findings, their costs, and their causes | current | 2027-01-01 |
 | [`sessions/2027-01-01/04-decisions.md`](sessions/2027-01-01/04-decisions.md) | The eight decisions and the reversals, with reasons | current | 2027-01-01 |
 | [`sessions/2027-01-01/05-open-questions.md`](sessions/2027-01-01/05-open-questions.md) | Eleven open questions, each with an owner and the cheap test that would settle it | current | 2027-01-01 |
 | [`sessions/2027-01-01/06-handoff.md`](sessions/2027-01-01/06-handoff.md) | The entry point for an agent with no other context | current | 2027-01-01 |
 | [`sessions/2027-01-01/07-repertory.md`](sessions/2027-01-01/07-repertory.md) | The REPERTORY architecture guide, and the verified claim map of it against the real fleet | current | 2027-01-01 |
+| [`sessions/2027-01-01/08-relam-rs.md`](sessions/2027-01-01/08-relam-rs.md) | The relam-rs port: what reproduced, what did not, and why the failure is in the published number and not in the port | current | 2027-01-01 |
 | [`templates/doc.md`](templates/doc.md) | The five-part shape, as a fill-in template | current | 2027-01-01 |
 
 ## Designs
@@ -43,6 +44,8 @@ new capture with a new date, not an edit.
 | [`evidence/2027-01-01/qroom-pages-receipts.txt`](evidence/2027-01-01/qroom-pages-receipts.txt) | The live Pages deployment re-verified: 61/61 files match their receipts byte for byte |
 | [`evidence/2027-01-01/model-inventory.txt`](evidence/2027-01-01/model-inventory.txt) | ollama models, the live session's context length, pi version, and the local endpoints (8001/8003/8005 down, 11434 up) |
 | [`evidence/2027-01-01/ci-health.txt`](evidence/2027-01-01/ci-health.txt) | The fleet-wide CI survey: 983 workflow runs across 201 repos |
+| [`evidence/2027-01-01/cratesio-categories.txt`](evidence/2027-01-01/cratesio-categories.txt) | All 58 crates.io category slugs, every page fetched — the receipt behind the category-slug probe (finding F-10) |
+| [`evidence/2027-01-01/relam-publish/`](evidence/2027-01-01/relam-publish/) | The relam publish receipts: one dry-run log and one attempt log per crate, plus the run summary |
 
 ## Elsewhere in the fleet
 
@@ -54,6 +57,7 @@ new capture with a new date, not an edit.
 | `~/fleet-handoff/NOTES.md` | The chronological log. ~2900 lines. |
 | `~/fleet-handoff/reports/` | Per-project reports from the lanes |
 | `~/npm-family/publish-npm.py` | The npm pre-flight and publish tool. Six packages staged, names verified, tarball inventories computed. |
+| `~/crates-family/publish-crates.py` | The crates.io rate-law publisher: rolling ~600s window, prewarm at B−45s, adaptive re-fire after a 429, and a registry read-back after every publish. |
 
 ---
 

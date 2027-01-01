@@ -1,0 +1,66 @@
+# generated 2027-01-01T11:36:32Z -- GET https://crates.io/api/v1/categories?per_page=100 (all pages)
+# total categories reported by meta.total: 58
+# pages fetched: 1; slugs collected: 58
+accessibility
+aerospace
+algorithms
+api-bindings
+artificial-intelligence
+asynchronous
+authentication
+automotive
+caching
+command-line-interface
+command-line-utilities
+compilers
+compression
+computer-vision
+concurrency
+config
+cryptography
+data-structures
+database
+database-implementations
+date-and-time
+development-tools
+email
+embedded
+emulators
+encoding
+external-ffi-bindings
+filesystem
+finance
+game-development
+game-engines
+games
+graphics
+gui
+hardware-support
+internationalization
+localization
+mathematics
+memory-management
+multimedia
+network-programming
+no-std
+os
+parser-implementations
+parsing
+rendering
+rust-patterns
+science
+security
+simulation
+template-engine
+text-editors
+text-processing
+value-formatting
+virtualization
+visualization
+wasm
+web-programming
+# REQUIRED slug check: mathematics -> PRESENT
+# REQUIRED slug check: science -> PRESENT
+# REQUIRED slug check: simulation -> PRESENT
+# REQUIRED slug check: algorithms -> PRESENT
+# REQUIRED slug check: data-structures -> PRESENT

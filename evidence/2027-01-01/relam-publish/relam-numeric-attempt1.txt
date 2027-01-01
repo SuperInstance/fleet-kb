@@ -1,0 +1,12 @@
+# generated 2027-01-01T11:36:49Z -- cargo publish receipt (repo /home/caseydigennaro/relam-rs)
+    Updating crates.io index
+   Packaging relam-numeric v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-numeric)
+    Packaged 15 files, 114.5KiB (48.6KiB compressed)
+   Verifying relam-numeric v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-numeric)
+   Compiling relam-numeric v0.1.0 (/home/caseydigennaro/relam-rs/target/package/relam-numeric-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.26s
+   Uploading relam-numeric v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-numeric)
+    Uploaded relam-numeric v0.1.0 to registry `crates-io`
+note: waiting for relam-numeric v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published relam-numeric v0.1.0 at registry `crates-io`

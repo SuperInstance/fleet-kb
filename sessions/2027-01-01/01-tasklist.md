@@ -138,6 +138,24 @@ by anything. The lane got through five before it died.
   `~/qroom-build`) — check that the tree it publishes from is the tree we want published.
 - **Action:** confirm the loop's target list and whether it should keep running.
 
+> **AMENDED 2027-01-01T11:40Z — a second, *controlled* publisher now exists:**
+> `~/crates-family/publish-crates.py`. It implements the rate law as written (rolling ~600s
+> window; prewarm dry-run at B−45s; fire at B+0..1; a 429 re-fires at the next **stated** B, never
+> sooner; a 400 counts as an event but stops the run for a human; never concurrent publishes) and
+> adds two things the ad-hoc loop lacked: it **waits for registry dependencies to become
+> visible** before firing, and it **reads the crate back from the crates.io API** after every
+> publish — `cargo publish` exiting 0 is not proof the crate is live. It is now publishing the
+> five `relam-*` crates.
+>
+> **Two fail-open traps found while doing it, both worth keeping:** (1) the crates.io
+> `/api/v1/categories` endpoint **paginates** — the default page is 10 of 58, so a slug lookup on
+> page one reports `mathematics` and `science` as ABSENT; an invalid category slug is a
+> publish-time 400. All 58 slugs are now captured in `evidence/2027-01-01/cratesio-categories.json`.
+> (2) `GET /api/v1/me` returns **403 "this action can only be performed on the crates.io website"**
+> for a *perfectly valid* token — it is a web-only endpoint, so it cannot be used to validate a
+> publish credential at all, and its error reads exactly like a revoked token. The only honest
+> test of that credential is the publish itself.
+
 ---
 
 ## F. npm family — blocked on Casey, but the tool is ready
@@ -178,6 +196,36 @@ by anything. The lane got through five before it died.
 
   `relam-control`; repo `SuperInstance/relam-rs`. All names verified FREE on crates.io.
 
+> **AMENDED 2027-01-01T11:35Z — SHIPPED. The port is built, gated, and being published.**
+> The lane `bg_88baed8b` finished: repo `SuperInstance/relam-rs` created, **PR #1 open (NOT
+> merged)**, branch `feat/relam-rs-port` at `966445c`, **CI run `53132220484` = success**
+> (fmt, clippy, tests, msrv 1.74, parity — including the ignored headline tests). Five crates,
+> **33 tests, zero runtime dependencies**, only within-family edges. Root verified every one of
+> those claims independently (repo API, PR API, Actions API, local clone, crates.io API) — none
+> of it was taken on the lane's word.
+>
+> **Two results are reproduced and one is not, and the one that is not is the interesting one.**
+> The dTE ladder reproduces in all four regimes (every value inside the Python's own 12-seed
+> band) and the L=8π capacity reproduces to six decimals (1.736878 vs 1.736878410802493). The
+> **L=16π capacity does NOT reproduce** — Rust 1.021900 vs published 0.045030 — but **the Python
+> original does not reproduce it either** on this box (0.3527 at the same commit and seed), and 4
+> of 6 published regimes move on re-run. The estimator is proven exact on the oracle's own field
+> (2.4e-15); the *orbit* is what differs, because a chaotic system turns any bit-level
+> difference into a different trajectory. The port pins that divergence in its own test so it
+> cannot rot silently. `relam-control` was deliberately **not** ported (`forecast.py` is the
+> least-validated layer) — the name is still free.
+>
+> **Now publishing, under the rate law, one crate at a time.**
+> `relam-numeric` 0.1.0 is **live and registry-verified**. The rest are queued at ~610s spacing,
+> order fixed by the dependency graph (`relam-ks` carries dev-dependencies on `relam-capacity`
+> and `relam-transfer`, so it must go last). The publisher is
+> `~/crates-family/publish-crates.py` — the crates.io sibling of `~/npm-family/publish-npm.py` —
+> and it verifies every publish **against the registry API**, not against the publish command's
+> exit code. Receipts: `evidence/2027-01-01/relam-publish/`.
+>
+> **Record: `08-relam-rs.md`** — the root document, with the full parity table and three
+> tooling findings this stretch produced.
+
 ---
 
 ## H-bis. REPERTORY — the swarm runtime
@@ -198,6 +246,18 @@ by anything. The lane got through five before it died.
 > installed**, and the guide's **"Phase 0 (done)" is not true** — there is no `repertory` repo
 > and no `superinstance-thor/` tree. The brief is built on that map rather than on the guide's
 > own claims. It will dispatch into the first free slot.
+>
+> **AMENDED 2027-01-01T11:37Z — DISPATCHED as `bg_d05be475`** into the slot the relam-rs lane
+> freed. The brief asks for two deliverables: **the corrected claim map** (every load-bearing
+> claim in the guide mapped to PROVEN/MEASURED/REPORTED/INFERRED/SPECULATIVE/CONTRADICTED/STALE
+> with a locator, where Phase 0 actually is, the corrected phase plan, the decisions needed
+> before code, and the negative space) and **the L2 bridge** — `scene-thermo` (exploration T ×
+> load T × residency heat, the three temperatures independently settable and logged) and
+> `seam-ledger` (Hodge decomposition per scene: gradient / curl / harmonic, with two judges on
+> the same key surfacing as *disagreement, not corruption*, and the harmonic energy of a whisper
+> leak reproduced by a fixture). Both crate names verified FREE. The lane is told explicitly:
+> **do not merge, do not publish to crates.io** (root owns the rate law — a concurrent publish
+> would break it), do not install torch/vLLM/rustup, and label anything unverified as unverified.
 
 ---
 

@@ -348,4 +348,115 @@ that was written for a different night's plan. That is worth a decision rather t
 
 ---
 
+
+## F-10. The crates.io categories endpoint paginates, and the default page is 10 of 58
+
+### CLAIM
+
+`mathematics`, `science` and `simulation` are valid crates.io category slugs — but a naive
+lookup against `/api/v1/categories` says they do not exist.
+
+### EVIDENCE
+
+`PROVEN` · *Evidence:* `evidence/2027-01-01/cratesio-categories.txt` — all **58** slugs
+fetched with `?per_page=100`, `meta.total = 58`, with the three required slugs checked
+PRESENT. The first probe, with no pagination, returned **10** categories and reported all three
+as ABSENT.
+
+### REASONING
+
+`/api/v1/categories` returns a **page**, not the list. Default page size is 10, alphabetically
+ordered, so `mathematics`, `science` and `simulation` are all past the first page. An invalid
+category slug is a **publish-time 400** — so this probe shape can take a whole publish run down.
+
+### COUNTER
+
+The probe looked exactly like a valid answer: HTTP 200, well-formed JSON, a `categories` key. The
+only reason it was caught is that the publish run was about to use those precise slugs, and the
+cost of checking the complete set is one extra parameter.
+
+### NEXT
+
+`collect-evidence.py` should capture the **complete** slug set rather than a page. Until it does,
+use the captured receipt. Never look up a category slug on a single page.
+
+> AMENDED 2027-01-01T11:36Z — root's first categories probe reported `mathematics` and
+> `science` as ABSENT. Cause: pagination, not a bad slug. **Third instance of the fail-open
+> shape** (F-01 missing User-Agent, F-02 the fabricated report, this one). A probe that answers
+> wrongly is worse than no probe.
+
+---
+
+## F-11. The crates.io token check endpoint is web-only, so it cannot validate a token
+
+### CLAIM
+
+`GET https://crates.io/api/v1/me` returns **403** for a perfectly valid API token, with the body
+`{"errors":[{"detail":"this action can only be performed on the crates.io website"}]}`.
+
+### EVIDENCE
+
+`PROVEN` · *Evidence:* the 403 above was read with the token in
+`~/.cargo/credentials.toml` (never printed); the token has the correct `cio` prefix and 35
+characters; and the publish that immediately followed **succeeded** — `relam-numeric` 0.1.0 is
+live on the registry, verified through the crates.io API.
+
+### REASONING
+
+crates.io restricts `/api/v1/me` to browser sessions. API tokens are for the publish API. The
+endpoint therefore cannot answer "is my token valid?" at all — and its error message is worded
+exactly like a revoked credential to anyone who expects one.
+
+### COUNTER
+
+The two tempting reactions are both wrong: declare the credential dead and stop publishing, or
+go hunting for a fresh token. Either would have cost Casey a credential request and stalled a
+publish run that was working. **The dry-run does not use the token, so the first real publish is
+the only honest test** — and the registry read-back is the receipt.
+
+### NEXT
+
+Never use `/api/v1/me` to check the crates.io token again. (`GET /api/v1/owners/me` is a 404 —
+there is no such endpoint.) If a token really must be validated without publishing, that is a
+question for crates.io support, not for this box.
+
+---
+
+## F-12. A published number that its own oracle cannot reproduce
+
+### CLAIM
+
+The relam published capacity at L=16π (`0.045030`) is **not reproducible on this box by the
+Python original that produced it**.
+
+### EVIDENCE
+
+`PROVEN` · *Evidence:* `~/fleet-handoff/reports/relam-rs.md` §"Headline reproduction", with
+root's registry/CI cross-check — the Python original re-run unchanged at the same commit and seed
+gives **0.3527**; the Rust gives **1.021900**; the published value is **0.045030**; 4 of 6
+published regimes move on re-run. The oracle's `results/` was restored afterwards (clean
+`git status` at `2a095f2`).
+
+### REASONING
+
+Capacity of a chaotic trajectory is a property of the *trajectory*, not of the estimator. A
+bit-level difference anywhere (FFT algorithm, summation order, libm) is amplified into a
+different orbit, and a different orbit has a different capacity. The estimator was proven sound
+separately: run on **the Python's own L=16π field**, the Rust matches to **2.4e-15**.
+
+### COUNTER
+
+"The port is wrong" does not survive: a wrong port would not agree with the oracle to 2.4e-15 on
+the same field, and the Python does not agree with its own published JSON. "The lane broke the
+Python" does not survive the clean restore. The unproven remainder is the *cause* of the
+published number — we do not know what produced 0.045030, only that it is not reproducible here.
+
+### NEXT
+
+The cause is probably environment (BLAS library, numpy build, thread count). Cheap to try, and
+nothing depends on it. Until then the honest label is "not reproducible by its own oracle", and
+the divergence is pinned in the port's own headline test so it cannot rot silently.
+
+---
+
 *Every finding above is amendable. Add a dated note; do not rewrite the body.*
