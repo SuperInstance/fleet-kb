@@ -48,6 +48,17 @@ is not a lane finishing.** Their PRs survived; their reports did not.
 | gguf-mmap | — | **no PR** | the lane died before opening one; the diagnosis is known (rustfmt drift) |
 | triplet-miner-rs | — | **no PR** | the lane died before opening one; red since 2026-05-27, log 410-gone |
 
+> **AMENDED 2027-01-01T09:45Z — the quota returned and all four lanes were RE-DISPATCHED,**
+> resuming from the artifacts on disk rather than from the briefs:
+> `bg_5a6c5931` (the quintet, with the diagnoses root already pulled from the job logs),
+> `bg_5beee768` (CI inception — verify the five open PRs, build the five missing ones),
+> `bg_972d4d43` (the trio and the quartet — including the CONFLICTING plato-deploy-policy#2
+> and the synesis#1 token-permissions failure), and `bg_88baed8b` (**relam-rs**, the Rust port,
+> fresh from its brief). Each lane was told to push its branch FIRST, then write the PR body,
+> then the report, then the tape cell — the push-early law (D-06), because a quota death has
+> already taken one set of reports with it.
+>
+
 ---
 
 ## C. CI inception — ten repos that have never been gated
@@ -128,7 +139,9 @@ by anything. The lane got through five before it died.
 - The hard part is spelled out in the brief: the estimators can match numpy to ~1e-15 or
   bit-exactly, but **the KS trajectory cannot be bit-exact, because the system is chaotic** — the
   gate has to be statistical, with the trajectory labelled "same algorithm, different rounding".
+- **DISPATCHED** 2027-01-01T09:45Z as `bg_88baed8b`.
 - Proposed crates: `relam-entropy`, `relam-transfer`, `relam-ks`, `relam-capacity`,
+
   `relam-control`; repo `SuperInstance/relam-rs`. All names verified FREE on crates.io.
 
 ---

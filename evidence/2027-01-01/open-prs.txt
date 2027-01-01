@@ -24,3 +24,12 @@ verdict-bind|#1|ci/inception-gates|MERGEABLE|ci: gate verdict-bind — fmt, clip
 fleet-cell|#1|ci/inception-gates|MERGEABLE|ci: gate fleet-cell — fmt, clippy -D warnings, suite, MSRV 1.74.0
 JetsonClaw1-vessel|#2|fix/flux-ast-0.2|MERGEABLE|flux-ast 0.2.0: queries see inside delegation, honest description
 JetsonClaw1-vessel|#1|fix/cocapn-cli|MERGEABLE|cocapn-cli: clamp progress, keep output to one line, drop unsourced chip ratings (0.2.0)
+AI-Writings|#98|library/v1|CONFLICTING|LIBRARY: file the whole record into one structured, readable corpus
+plato-deploy-policy|#2|fix/push-filter-glob|CONFLICTING|ci: match every branch name in the push trigger
+polln|#84|dependabot/npm_and_yarn/opentelemetry-dependencies-a0613124ef|MERGEABLE|chore(deps): Bump the opentelemetry-dependencies group across 1 directory with 4 updates
+quilt-k3s|#16|dependabot/github_actions/github-actions-640176b5ab|MERGEABLE|build(deps): bump actions/checkout from 4 to 7 in the github-actions group
+quilt-k3s|#14|fix/ci-chaos-workflow-expression|MERGEABLE|fix(ci): make chaos-ci.yml parse (GitHub rejected the whole file) and make the gauntlet reach its cluster
+quilt-jetson|#18|dependabot/github_actions/dtolnay/rust-toolchain-1.120|MERGEABLE|chore(ci): Bump dtolnay/rust-toolchain from 1.89 to 1.120
+quilt-jetson|#17|dependabot/cargo/thiserror-2.0|MERGEABLE|chore(deps): Bump thiserror from 1.0.69 to 2.0.21
+quilt-jetson|#15|dependabot/cargo/axum-0.8|MERGEABLE|chore(deps): Bump axum from 0.7.9 to 0.8.9
+quilt-jetson|#12|negative-control/guard-must-go-red|MERGEABLE|NEGATIVE CONTROL (do not merge): guard must go red when the trigger is dead

@@ -1,0 +1,46 @@
+# generated 2027-01-01 by the local evidence collector
+
+eval-seal|0.1.0|Zero-dep attempt sealing + workdir-currency receipts: seal a workdir at attempt-end, verify later, attribute drift (straggler/flush/second-writer) with a straggler-heuristic report
+jcs-float|0.1.0|RFC 8785 (JCS) NUMBER serialization for f64: ECMAScript Number::toString semantics, shortest round-trip digits with the exact-midpoint even-tie rule, differentially validated against CPython repr
+write-witness|0.1.0|Zero-dep witnessed filesystem writes: fsync + read-back receipts, unprivileged inotify/poll watch mode journaling into a fleet-cell-compatible hash chain, and a post-mortem straggler/flush/second-writer/packaging-race discriminator for post-completion workdir writes
+kat-coverage|0.1.0|Zero-dep golden-suite shape-class auditor: given a KAT manifest, report which input shape classes (congruence mod k, size edges, magnitude, alignment, enum values, RNG-stream pins) the goldens cover and which are blind, with deterministic gap-fill suggestions
+prereg|0.1.2|Zero-dep commit-before-reveal ledger: hash-chained pre-registrations, reveal-gate verification, void-on-post-hoc detection, and a fleet-cell-compatible audit chain for proving the hypothesis preceded the data
+perspect|0.3.0|Perspectives as measurable values: grade an observation encoding before you train on it — the E5 legibility battery as a library.
+perspect-lab|0.3.0|The perspect experiment lab: real spasim fields, noise sweeps, geometry sweeps, contact sheets.
+perspect-runtime|0.3.0|The perspect runtime: tail ground-truth streams, append united ticks to a hash-chained tape, serve shaped taps, and render frames only for present observers.
+fleet-cell|0.3.0|Zero-dep adapter turning fleet /v1 JSON outputs (box-state, weight-diff, gguf-inspect, nvfp4-codec, uma-guard, fleet-evidence, fleet-cert) into quilt-cell/v1 cell records with hash-chained witness-tape appends and a tape verifier
+fleet-evidence|0.1.2|Anytime-valid inference with a witnessed decision tape: e-values, betting e-processes, confidence sequences, and fleet-evidence/v1 JSON reports. Zero deps. Lineage: SuperInstance/e-process.
+box-state|0.3.0|Honest machine-state telemetry for benchmarks: SoC power rails, thermals with trip points, clocks, load, memory — one-line labels, JSON snapshots, energy integration, thermal guards. Built for Jetson (ina3221) but degrades gracefully anywhere.
+determinism-cert|0.2.0|Rust issuer/verifier for cert-envelope v2 determinism certificates (in-toto Statement v1 + DSSE): claim-classed cross-device consistency with re-derived verdicts
+weight-diff|0.3.0|Tensor-by-tensor diff of two GGUF model files: streaming SHA-256, exact numeric stats for f32/f16/bf16, quantized numeric census (dequantized per-block delta stats), per-block digests, metadata diff, JSON reports
+expert-forge|0.3.0|Witnessed MoE expert-surgery CLI over GGUF: inventory, extract, prune and glue experts on top of the gguf-mmap writer/repack, emitting expert-forge/v1 JSON reports with sha256 manifests, optional box-state energy labels, quilt-cell/v1 envelopes and hash-chained witness tapes
+consensus-watch|0.3.0|Cross-respondent consensus fragility detector: majority consensus is NOT truth. Ports experiment #7 (5,063 claims, 100% flip detection, 0/3,899 false alarms, AUC 0.990) into a zero-dependency library + CLI for scoring multi-model claims.
+spasim-gpu|0.1.0|Digest-defined simulation: the frozen spasim-gpu-spec/v1, its zero-dep CPU reference, and the golden-KAT harness (10/10 bit-exact, CUDA sm_110a existence proof)
+gguf-mmap|0.3.1|Zero-dependency GGUF reader + validated repack writer, witnessed in-place tensor patcher with undo journal, and /proc/pid/mem live-edit locator for running llama.cpp processes
+csfl-sync|0.3.1|Causal Semantic Fountain & Lattice Sync — radio-agnostic state convergence for extreme-range, lossy, low-bandwidth links
+strip-check|0.1.1|Typed scripts whose expected outcomes can never drive the engine: every line is an ORDER (an input), an OUTCOME (an assertion with a window) or a GLOSS (a note with an owner); a declared policy refuses result verbs, forced results and point-in-time outcomes; and the strip test runs the engine with and without every OUTCOME and requires identical checkpoints. Plus a referee-only override log. no_std + alloc.
+quilt-mhs|0.2.0|Bridge the quilt ecosystem to the Model Hardware Standard (MHS): quilt drives MHS devices, and quilt runtimes expose themselves as MHS devices.
+quilt-mhs-cli|0.2.0|Command-line interface for quilt-mhs: read and write MHS channels, run code files and scenarios, check a transport against the conformance suite, and serve one over stdio (wire protocol or MCP).
+traj-divergence|0.1.0|Zero-dep lossy-vs-exact trajectory divergence: first-divergence ticks (digest/event/observation), divergence growth curves, faithful-but-not-bit-faithful classification, and a bounded-betting e-process claim helper. Worked example: exp16 tolerance maps.
+kv-tier|0.1.0|Zero-dep park/restore tier for large binary blobs (LLM KV caches first): 4KiB-grain io_uring block store on raw aarch64 syscalls, sha256-per-block receipts, hash-chained journal, LRU eviction with tombstones, warm buffered-resume default + O_DIRECT cold path
+verdict-bind|0.1.0|Zero-dep verdict binder: binds a verdict to its evidence chain (preregistered claim, eval-seal window, write-witness tape head, executor receipt, gate result), re-verifies every leg, and refuses post-hoc claims (P2-VOID-POST-HOC)
+jev-garden|0.1.0|Rust rebuild of the jev-garden judgment garden (rhizome field, weave compiler, systemone serve) — bit-exact against the JS oracle
+erised-seq|0.1.0|Rewindable sha256-chained TTRPG ledger: erised-sequencer semantics in Rust (vendored sha256 + mulberry32, zero deps). JS oracle: SuperInstance/erised-exocortex engine.mjs.
+erised-exocortex|0.1.0|Autopilot layer over erised-seq: divergence, deadband verdicts, ExoJ compiler, token economics, HMAC checkpoints (zero deps; erised-seq path dep). JS oracle: exocortex.mjs.
+exoj-core|0.1.0|Shared substrate for the exoj family: canonical JSON in the ECMAScript dialect (Number::toString, Math.round half-up), SHA-256 (FIPS 180-4, vendored), mulberry32 / FNV-1a 32+64 / LCG streams, axial hex geometry, and the ExoJ soft-amplitude hex field with the four conservation policies (seed / deferred / ledger / refuse) and its sha256 content-addressed chain. Rust rebuild of @superinstance/exoj with the JS kept as the bit-exact oracle.
+exoj|0.2.0|ExoJ Rust rebuild: field + receipts chain (EXOJ-RECEIPTS-GENESIS), the wave-66 atlas gate sweep kit with an injectable clock, the wave-69 unit-table GAN with sxc1 envelopes (float ban), and the spec gate. Bit-exact port of @superinstance/exoj 0.1.x with the JS kept in-repo as the oracle; the acceptance gate is `cargo test --test differential` against committed goldens.
+devils-seat|0.1.0|Zero-dep contest ledger: no claim ships without its strongest sealed attack; hash-chained counter-records (attack, excluded_evidence, resolution, dissent) with fail-closed resolve laws
+attempt-complete|0.1.0|Zero-dep attempt-completeness packer: emits a pack manifest only if the post-prereg log range contains every attempt, fail, and abort — refuses chain breaks (10), ordering-law violations (20), dropped-attempt gaps (21), and all-failed windows (22)
+lau-sheaf-cohomology|0.1.1|Cellular sheaf cohomology: coboundary operators, sheaf Laplacians, and cohomology computation
+lau-sheaf-spectrum|0.1.0|Spectral sheaf theory: sheaf Laplacians, Hodge decomposition, sheaf diffusion, connection Laplacians, sheaf neural networks, synchronization, and persistent sheaf cohomology
+sheaf-cohomology|0.4.1|Cellular sheaves on finite graphs and simplicial complexes: Betti numbers, H0 and H1, sheaf Laplacians
+si-conservation-enforcer|0.2.0|FLUX bytecode conservation-law enforcement for LLM outputs (Rust)
+conservation-enforcer-rs|0.1.0|Conservation-law enforcement for LLM outputs, backed by a FLUX bytecode policy VM
+e-process|0.1.4|Anytime-valid inference: e-values, betting e-processes, and confidence sequences for bounded means that stay valid under continuous peeking and optional stopping.
+fluxvm|0.1.1|FLUX bytecode runtime — Fluid Language Universal eXecution: a zero-dependency register-based VM with assembler, disassembler, A2A agent protocol, and vocabulary system
+qroom-core|0.1.0|QRoom room kernel — qroom-core
+qroom-hal|0.1.0|QRoom room kernel — typed bridge to the MCU, the sketch compiler, and the simulated STM32
+qroom-forge|0.1.0|QRoom room kernel — the kernel itself: sessions, app supervisor, watchdog, forge loop, experience
+qroom-net|0.1.0|QRoom room kernel — the LAN surface: HTTP/1.1, WebSocket, mDNS discovery and an HTTP model client
+qroom-mcp|0.1.0|QRoom room kernel — the MCP surface: the room's actions as tools for a model that lives elsewhere
+qroomd|0.1.0|QRoom — the resident room kernel for Arduino UNO Q and VENTUNO Q (daemon, CLI, LAN page)

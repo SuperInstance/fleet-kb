@@ -14,6 +14,13 @@
 | [`sessions/2027-01-01/06-handoff.md`](sessions/2027-01-01/06-handoff.md) | The entry point for an agent with no other context | current | 2027-01-01 |
 | [`templates/doc.md`](templates/doc.md) | The five-part shape, as a fill-in template | current | 2027-01-01 |
 
+## Scripts
+
+| Script | What it does |
+|---|---|
+| [`scripts/verify-kb.py`](scripts/verify-kb.py) | Verifies this repo's own structure: required files, non-empty documents, relative links resolve, every document indexed, every receipt carries a capture header. **Generates its report from a directory listing, not from an account of what was done** — the working example the method promises (see finding F-02). |
+| [`scripts/collect-evidence.py`](scripts/collect-evidence.py) | Captures the registry and model-inventory receipts. Sends a `User-Agent` on every request and treats a parse error as UNKNOWN, never ABSENT (finding F-01). |
+
 ## Evidence
 
 Raw captured command output. **Never edited after capture** — if a number here is wrong, the fix is a
@@ -22,6 +29,13 @@ new capture with a new date, not an edit.
 | File | What it shows |
 |---|---|
 | [`evidence/2027-01-01/tape-verify.txt`](evidence/2027-01-01/tape-verify.txt) | The fleet tape's verification: records, head hash, verified state |
+| [`evidence/2027-01-01/open-prs.txt`](evidence/2027-01-01/open-prs.txt) | Every open PR in the fleet at capture time |
+| [`evidence/2027-01-01/crates-published.txt`](evidence/2027-01-01/crates-published.txt) | 40 crates.io names, their latest version and description |
+| [`evidence/2027-01-01/npm-registry.txt`](evidence/2027-01-01/npm-registry.txt) | The six staged npm names: only `@superinstance/exoj` exists (0.1.0–0.1.2); the other five are FREE |
+| [`evidence/2027-01-01/gems-published.txt`](evidence/2027-01-01/gems-published.txt) | Six RubyGems with versions, sha256 and publish times |
+| [`evidence/2027-01-01/qroom-pages-receipts.txt`](evidence/2027-01-01/qroom-pages-receipts.txt) | The live Pages deployment re-verified: 61/61 files match their receipts byte for byte |
+| [`evidence/2027-01-01/model-inventory.txt`](evidence/2027-01-01/model-inventory.txt) | ollama models, the live session's context length, pi version, and the local endpoints (8001/8003/8005 down, 11434 up) |
+| [`evidence/2027-01-01/ci-health.txt`](evidence/2027-01-01/ci-health.txt) | The fleet-wide CI survey: 983 workflow runs across 201 repos |
 
 ## Elsewhere in the fleet
 
@@ -32,6 +46,7 @@ new capture with a new date, not an edit.
 | `~/fleet-handoff/designs/geometric-turn-review.md` | The review that supersedes the first document |
 | `~/fleet-handoff/NOTES.md` | The chronological log. ~2900 lines. |
 | `~/fleet-handoff/reports/` | Per-project reports from the lanes |
+| `~/npm-family/publish-npm.py` | The npm pre-flight and publish tool. Six packages staged, names verified, tarball inventories computed. |
 
 ---
 
