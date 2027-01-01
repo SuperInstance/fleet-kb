@@ -136,7 +136,10 @@ def is_code(rel):
 
 def tree_map(d, sha):
     """path -> git blob sha for a commit"""
-    rc, so, se = git("ls-tree", "-r", sha, cwd=d)
+    # -z matters: without it git quotes paths containing non-ASCII characters,
+    # and a crate whose fixture is named e.g. "cafe-test.txt" can then never
+    # match. That single flag is why eval-seal failed in the first pass.
+    rc, so, se = git("ls-tree", "-r", "-z", sha, cwd=d)
     if rc != 0:
         return None
     out = {}

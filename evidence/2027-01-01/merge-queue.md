@@ -1,9 +1,9 @@
-# generated 2027-01-01T21:07:03Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+# generated 2027-01-01T21:21:21Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
 # The fleet merge queue
 #
-# generated 2027-01-01T21:05:11Z by scripts/merge-queue.py
+# generated 2027-01-01T21:19:55Z by scripts/merge-queue.py
 # source: GitHub GraphQL -- a cheap scan of every repository, then one
-# targeted query per repository that has open pull requests (58 + 295 queries)
+# targeted query per repository that has open pull requests (58 + 297 queries)
 # every open pull request in the SuperInstance account, with its verdict
 # and its next action. Merging is still deferred to a larger-model pass.
 
@@ -11,9 +11,9 @@
 
 | measure | count |
 |---|---|
-| open pull requests | 363 |
-| READY | 279 |
-| BLOCKED | 62 |
+| open pull requests | 365 |
+| READY | 286 |
+| BLOCKED | 57 |
 | CONFLICT | 12 |
 | BEHIND | 0 |
 | EMPTY | 0 |
@@ -27,8 +27,8 @@
 | ci | 263 |
 | dependabot | 28 |
 | docs | 5 |
-| other | 29 |
-| substantive | 11 |
+| other | 30 |
+| substantive | 12 |
 
 ## The queue
 
@@ -36,8 +36,11 @@
 |---|---|---|---|---|---|---|---|---|
 | READY | Equipment-Consensus-Engine | #1 | substantive | 11 | PASS | dae39cc6 | fix: build before packing, and guard that the tarball ships  | merge candidate -- queued for the larger-model merge pass |
 | READY | Equipment-Swarm-Coordinator | #1 | substantive | 14 | PASS | 2b3d4edd | fix: build before packing, and guard that the tarball ships  | merge candidate -- queued for the larger-model merge pass |
+| READY | flux-geometry | #1 | substantive | 21 | PASS | 59125811 | feat(flux-trace): dialect-tagged step-record format and opco | merge candidate -- queued for the larger-model merge pass |
+| READY | flux-geometry | #2 | substantive | 26 | PASS | f754e081 | feat(flux-exec-sheaf): cellular sheaf on a FLUX execution gr | merge candidate -- queued for the larger-model merge pass |
 | READY | lucineer-flagship | #2 | substantive | 4 | PASS | 1e28c611 | fix: point "main" at a file that exists, and guard that the  | merge candidate -- queued for the larger-model merge pass |
 | READY | polyvocoder-bindings | #1 | substantive | 7 | PASS | ae2ea632 | fix: build before packing, and guard that the tarball ships  | merge candidate -- queued for the larger-model merge pass |
+| READY | residency-heat | #1 | substantive | 23 | PASS | bc5baf77 | feat: residency-heat — the residency heat extracted into a z | merge candidate -- queued for the larger-model merge pass |
 | READY | starter-shell | #1 | substantive | 7 | PASS | 54aae888 | fix: ship the file "main" points at, and guard that the tarb | merge candidate -- queued for the larger-model merge pass |
 | READY | AI-Writings | #98 | other | ? | PASS | 44988d0d | LIBRARY: file the whole record into one structured, readable | merge candidate -- queued for the larger-model merge pass |
 | READY | AI-Writings | #136 | ci | 5 | PASS | 1ad8bcc1 | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
@@ -139,6 +142,7 @@
 | READY | hermes-invariant-audit | #1 | ci | 1 | PASS | 4359c365 | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
 | READY | honest-core | #3 | ci | 1 | PASS | 1257b468 | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
 | READY | honesty-oracle | #1 | ci | 1 | PASS | ea136efb | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
+| READY | hybrid-lab | #1 | ci | 43 | PASS | d0b5fb8a | ci: grant the token scopes this workflow needs | merge candidate -- queued for the larger-model merge pass |
 | READY | integer-island-cert | #1 | ci | 1 | PASS | d3211816 | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
 | READY | interval-core | #1 | ci | 1 | PASS | b45b92a7 | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
 | READY | inverse-pull | #1 | ci | 1 | PASS | 38a0eb44 | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
@@ -257,6 +261,7 @@
 | READY | relam-rs | #1 | other | 48 | PASS | 966445c1 | relam-rs: a zero-dependency Rust port of SuperInstance/relam | merge candidate -- queued for the larger-model merge pass |
 | READY | relay-receipt | #2 | ci | 1 | PASS | 3c67abef | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
 | READY | renormalization-group | #2 | ci | 1 | PASS | 4bece6c1 | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
+| READY | repertoire | #1 | other | 76 | PASS | 651af633 | REPERTOIRE L1: the deterministic core of the eight L1 module | merge candidate -- queued for the larger-model merge pass |
 | READY | repertoire-bridge | #1 | other | 32 | PASS | f9e22149 | REPERTORY L2 constitutive bridge: scene-thermo and seam-ledg | merge candidate -- queued for the larger-model merge pass |
 | READY | root-lattices | #4 | ci | 1 | PASS | 43f80af6 | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
 | READY | scale-sense | #1 | ci | 4 | PASS | 04277b0d | ci: add the house gate | merge candidate -- queued for the larger-model merge pass |
@@ -266,6 +271,7 @@
 | READY | si-chromium | #1 | ci | 1 | PASS | 9d39ba1e | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
 | READY | snap-receipt | #1 | ci | 5 | PASS | ef88aa83 | ci: add the house gate | merge candidate -- queued for the larger-model merge pass |
 | READY | snapkit-rs | #2 | ci | 1 | PASS | feb0c04c | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
+| READY | sonar-vision | #3 | ci | 1 | PASS | dcb773b9 | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
 | READY | spectral-fingerprint | #2 | ci | 1 | PASS | 25215b03 | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
 | READY | spectro-core | #2 | ci | 1 | PASS | af4c18d7 | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
 | READY | speed-kind | #1 | ci | 2 | PASS | 0f477fca | ci: add the house gate | merge candidate -- queued for the larger-model merge pass |
@@ -285,6 +291,7 @@
 | READY | substrate-witness-log | #1 | chore | 1 | PASS | 83424b8a | chore: add the MIT LICENSE file the package.json declares | merge candidate -- queued for the larger-model merge pass |
 | READY | superinstance-mcp | #3 | other | 4 | PASS | 7eaab37a | test: guard that the published tarball ships the file the bi | merge candidate -- queued for the larger-model merge pass |
 | READY | symplectic-fleet | #3 | ci | 1 | PASS | ee198c17 | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
+| READY | synesis | #1 | ci | 65 | PASS | 9401289e | ci: grant the token scopes this workflow needs | merge candidate -- queued for the larger-model merge pass |
 | READY | tapscript-resonance | #1 | ci | 1 | PASS | 7fcb5959 | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
 | READY | ternary-agent | #2 | ci | 1 | PASS | b0f52905 | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
 | READY | ternary-dockyard | #2 | ci | 1 | PASS | a72d81a9 | ci: declare workflow token permissions explicitly | merge candidate -- queued for the larger-model merge pass |
@@ -314,8 +321,6 @@
 | READY | wire-letter | #1 | ci | 2 | PASS | 28ce2be1 | ci: add the house gate | merge candidate -- queued for the larger-model merge pass |
 | READY | witness-is-prediction | #1 | chore | 1 | PASS | 7450b245 | chore: add the MIT LICENSE file the package.json declares | merge candidate -- queued for the larger-model merge pass |
 | BLOCKED | SuperInstance-papers | #22 | substantive | 3 | FAIL | 0ee1712d | fix: pin typescript to the range ts-jest supports | a required check is failing; fix it before merging |
-| BLOCKED | flux-geometry | #1 | substantive | 21 | FAIL | 59125811 | feat(flux-trace): dialect-tagged step-record format and opco | fix the failing check (lint, test) |
-| BLOCKED | flux-geometry | #2 | substantive | 26 | FAIL | f754e081 | feat(flux-exec-sheaf): cellular sheaf on a FLUX execution gr | fix the failing check (lint, test) |
 | BLOCKED | quilt | #60 | substantive | 2 | PASS | 871a4e4d | fix(api): {{caller.row}} template substitution works as docu | a required check is failing; fix it before merging |
 | BLOCKED | quilt-canon-cli | #8 | substantive | 6 | FAIL | 703ac835 | fix: ship the file "main" points at, and guard that the tarb | a required check is failing; fix it before merging |
 | BLOCKED | DMLogn8n | #1 | ci | 5 | FAIL | 77361279 | ci: grant the token scopes this workflow needs | a required check is failing; fix it before merging |
@@ -338,7 +343,6 @@
 | BLOCKED | flux-runtime | #32 | ci | 3 | FAIL | 131cf5a8 | ci: declare workflow token permissions explicitly | a required check is failing; fix it before merging |
 | BLOCKED | hermes-construct | #4 | ci | 52 | FAIL | 7a92ca5d | ci: grant the token scopes this workflow needs | a required check is failing; fix it before merging |
 | BLOCKED | hermes-construct | #5 | ci | 2 | FAIL | 8e06db3d | ci: declare workflow token permissions explicitly | a required check is failing; fix it before merging |
-| BLOCKED | hybrid-lab | #1 | ci | 43 | FAIL | d0b5fb8a | ci: grant the token scopes this workflow needs | fix the failing check (Require Human Approval for Autogen PRs, Lint and Format Check) |
 | BLOCKED | hybrid-lab | #2 | ci | 2 | FAIL | 7d4bbb43 | ci: declare workflow token permissions explicitly | a required check is failing; fix it before merging |
 | BLOCKED | knowledge-vault-rs | #12 | dependabot | 1 | FAIL | b25f88c0 | build(deps): update notify requirement from 8.2 to 9.0 | a required check is failing; fix it before merging |
 | BLOCKED | kv-tier | #2 | ci | 1 | FAIL | ddaf53c3 | ci: add the house gate | a required check is failing; fix it before merging |
@@ -367,12 +371,10 @@
 | BLOCKED | quilt-pincher | #40 | dependabot | 2 | FAIL | dc268343 | build(deps-dev): bump typescript from 5.9.3 to 7.1.2 | a required check is failing; fix it before merging |
 | BLOCKED | quilt-rag | #45 | chore | 2 | FAIL | 6b532a7b | chore: bump typescript from 5.9.3 to 7.1.2 | a required check is failing; fix it before merging |
 | BLOCKED | seqe-guard | #2 | ci | 1 | FAIL | 1c20636c | ci: declare workflow token permissions explicitly | a required check is failing; fix it before merging |
-| BLOCKED | sonar-vision | #3 | ci | 1 | FAIL | dcb773b9 | ci: declare workflow token permissions explicitly | fix the failing check (test (3.10), Lint) |
 | BLOCKED | strategy-transfer | #1 | other | 8 | FAIL | 3d5ee2d1 | Compare like with like in the significance test (0.2.0) | a required check is failing; fix it before merging |
 | BLOCKED | strategy-transfer | #2 | ci | 1 | FAIL | 1c3904d9 | ci: declare workflow token permissions explicitly | a required check is failing; fix it before merging |
 | BLOCKED | sunset-ecosystem | #38 | ci | 2 | FAIL | 21230069 | ci: grant the token scopes this workflow needs | a required check is failing; fix it before merging |
 | BLOCKED | sunset-ecosystem | #39 | ci | 3 | FAIL | bc305c03 | ci: declare workflow token permissions explicitly | a required check is failing; fix it before merging |
-| BLOCKED | synesis | #1 | ci | 65 | FAIL | 9401289e | ci: grant the token scopes this workflow needs | fix the failing check (Test (ubuntu-latest, stable), Build and Test Documentation) |
 | BLOCKED | synesis | #2 | ci | 3 | FAIL | 8b5967c2 | ci: declare workflow token permissions explicitly | a required check is failing; fix it before merging |
 | BLOCKED | vera | #7 | ci | 5 | FAIL | 0c7eeb5d | ci: add the house gate to a workspace that had no CI | a required check is failing; fix it before merging |
 | CONFLICT | quilt-k3s | #14 | substantive | 4 | FAIL | 17b5109e | fix(ci): make chaos-ci.yml parse (GitHub rejected the whole  | resolve the conflict, then re-read the CI |
@@ -396,7 +398,7 @@
 | DRAFT | fold-bout | #1 | other | 2 | PASS | d4c61680 | Bout 1: deterministic fold (fold.py + DESIGN.md) | finish the draft before it can be merged |
 | DRAFT | quilt | #59 | other | 2 | PASS | 5e1e0830 | core: cached answers follow what they read through routers a | finish the draft before it can be merged |
 | DRAFT | seqe-guard | #1 | other | 21 | PASS | 7f187d39 | seqe-guard 0.1.3 + docs: explain the math, add figures | finish the draft before it can be merged |
-| UNKNOWN | fleet-kb | #1 | docs | 133 | PASS | ecd3c4fe | docs: the fleet knowledge base — an indexed, evidence-locate | GitHub has not computed the merge state yet; re-read later |
+| UNKNOWN | fleet-kb | #1 | docs | 136 | PASS | 310e18de | docs: the fleet knowledge base — an indexed, evidence-locate | GitHub has not computed the merge state yet; re-read later |
 
 ## The substantive pull requests
 
@@ -406,12 +408,13 @@ Everything else in the queue is chore, ci, docs or dependabot work.
 |---|---|---|---|---|---|---|
 | READY | Equipment-Consensus-Engine | #1 | 11 | PASS | fix: build before packing, and guard that the tarball sh | merge candidate -- queued for the larger-model merge pass |
 | READY | Equipment-Swarm-Coordinator | #1 | 14 | PASS | fix: build before packing, and guard that the tarball sh | merge candidate -- queued for the larger-model merge pass |
+| READY | flux-geometry | #1 | 21 | PASS | feat(flux-trace): dialect-tagged step-record format and  | merge candidate -- queued for the larger-model merge pass |
+| READY | flux-geometry | #2 | 26 | PASS | feat(flux-exec-sheaf): cellular sheaf on a FLUX executio | merge candidate -- queued for the larger-model merge pass |
 | READY | lucineer-flagship | #2 | 4 | PASS | fix: point "main" at a file that exists, and guard that  | merge candidate -- queued for the larger-model merge pass |
 | READY | polyvocoder-bindings | #1 | 7 | PASS | fix: build before packing, and guard that the tarball sh | merge candidate -- queued for the larger-model merge pass |
+| READY | residency-heat | #1 | 23 | PASS | feat: residency-heat — the residency heat extracted into | merge candidate -- queued for the larger-model merge pass |
 | READY | starter-shell | #1 | 7 | PASS | fix: ship the file "main" points at, and guard that the  | merge candidate -- queued for the larger-model merge pass |
 | BLOCKED | SuperInstance-papers | #22 | 3 | FAIL | fix: pin typescript to the range ts-jest supports | a required check is failing; fix it before merging |
-| BLOCKED | flux-geometry | #1 | 21 | FAIL | feat(flux-trace): dialect-tagged step-record format and  | fix the failing check (lint, test) |
-| BLOCKED | flux-geometry | #2 | 26 | FAIL | feat(flux-exec-sheaf): cellular sheaf on a FLUX executio | fix the failing check (lint, test) |
 | BLOCKED | quilt | #60 | 2 | PASS | fix(api): {{caller.row}} template substitution works as  | a required check is failing; fix it before merging |
 | BLOCKED | quilt-canon-cli | #8 | 6 | FAIL | fix: ship the file "main" points at, and guard that the  | a required check is failing; fix it before merging |
 | CONFLICT | quilt-k3s | #14 | 4 | FAIL | fix(ci): make chaos-ci.yml parse (GitHub rejected the wh | resolve the conflict, then re-read the CI |
@@ -431,7 +434,7 @@ Everything else in the queue is chore, ci, docs or dependabot work.
 ## What this does and does not establish
 
 - ESTABLISHED: the count, the verdict and the next action for each of the
-  363 open pull requests, read from GitHub at 2027-01-01T21:05:11Z.
+  365 open pull requests, read from GitHub at 2027-01-01T21:19:55Z.
 - NOT ESTABLISHED: that a READY pull request is CORRECT. Readiness is a
   measurement of greenness and mergeability, not of correctness. The
   content still has to be read, and the merge itself is still deferred.

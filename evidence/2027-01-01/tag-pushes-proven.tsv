@@ -1,0 +1,11 @@
+# generated 2027-01-01T21:21:21Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+crate	version	repo	sha	verdict	files	remote_sha	detail
+eval-seal	0.1.0	SuperInstance/eval-seal	66d29cc91eea7a7d15bba6bcf9ffc56306a4131730bda2ca07771b717f02d03a	NOT-PROVEN	21		the candidate commit is not reachable from any ref
+determinism-cert	0.2.0	SuperInstance/determinism-cert	cd8884eb606e427652e14f6c668e77c05103e80c	TAGGED	31	cd8884eb606e427652e14f6c668e77c05103e80c	31/31 published source files matched byte for byte; committed version 0.2.0; remote verified
+determinism-cert	0.1.4	SuperInstance/determinism-cert	9d090e863eb6428d52e45dcff2cedc2e58f7f53f	TAGGED	18	9d090e863eb6428d52e45dcff2cedc2e58f7f53f	18/18 published source files matched byte for byte; committed version 0.1.4; remote verified
+csfl-sync	0.3.1	SuperInstance/csfl-sync	a55bff29fb5cef533d7b3bc19a85d19aa383236e	TAGGED	24	a55bff29fb5cef533d7b3bc19a85d19aa383236e	24/24 published source files matched byte for byte; committed version 0.3.1; remote verified
+lau-sheaf-cohomology	0.1.0	SuperInstance/lau-sheaf-cohomology	c0126a770c14cf9abb81e810778829d98ae188dd	TAGGED	2	c0126a770c14cf9abb81e810778829d98ae188dd	2/2 published source files matched byte for byte; committed version 0.1.0; remote verified
+sheaf-cohomology	0.2.0	SuperInstance/sheaf-cohomology	d61ac1997f7797ff7bb424291baaea9d7a12c084	TAGGED	3	d61ac1997f7797ff7bb424291baaea9d7a12c084	3/3 published source files matched byte for byte; committed version 0.2.0; remote verified
+si-conservation-enforcer	0.1.1	SuperInstance/conservation-enforcer-rs	62b1e619ce692772ba7e7b37f6a278f05a24e86c	NOT-PROVEN	2		the candidate's manifest says version '0.1.0', not '0.1.1' -- tagging here would publish the wrong version
+crate	version	repo	sha	verdict	files	remote_sha	detail
+eval-seal	0.1.0	SuperInstance/eval-seal	711b8bd1543ca32502c108419dd7c8af50430424	TAGGED	21	711b8bd1543ca32502c108419dd7c8af50430424	21/21 published source files matched byte for byte; committed version 0.1.0; remote verified

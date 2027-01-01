@@ -1,7 +1,7 @@
-# generated 2027-01-01T20:43:55Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+# generated 2027-01-01T21:21:21Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
 # Tag restoration: a differential receipt
 #
-# generated 2027-01-01T20:43:25Z by scripts/tag-restoration-proof.py
+# generated 2027-01-01T21:20:00Z by scripts/tag-restoration-proof.py
 # BEFORE: evidence/2027-01-01/tag-census.txt (19:05:45Z) -- the crates the
 #         census found with NO tag in their repository.
 # AFTER:  the remote, read now over the git protocol (git ls-remote).
@@ -15,13 +15,13 @@
 | attempt-complete | 0.1.0 | SuperInstance/attempt-complete | no tag | TAGGED v0.1.0 | fc1f6f12 |
 | box-state | 0.3.0 | SuperInstance/box-state | no tag | TAGGED v0.3.0 | 12778ec1 |
 | consensus-watch | 0.3.0 | SuperInstance/consensus-watch | no tag | TAGGED v0.3.0 | bf837c81 |
-| csfl-sync | 0.3.1 | SuperInstance/csfl-sync | no tag | STILL MISSING |  |
-| determinism-cert | 0.2.0 | SuperInstance/determinism-cert | no tag | STILL MISSING |  |
+| csfl-sync | 0.3.1 | SuperInstance/csfl-sync | no tag | TAGGED v0.3.1 | a55bff29 |
+| determinism-cert | 0.2.0 | SuperInstance/determinism-cert | no tag | TAGGED v0.2.0 | cd8884eb |
 | devils-seat | 0.1.0 | SuperInstance/devils-seat | no tag | TAGGED v0.1.0 | 7ef40c1f |
 | e-process | 0.1.4 | SuperInstance/e-process | no tag | TAGGED v0.1.4 | 22806e24 |
 | erised-exocortex | 0.1.0 | SuperInstance/erised-exocortex | no tag | TAGGED v0.1.0 | fa4bdce3 |
 | erised-seq | 0.1.0 | SuperInstance/erised-exocortex | no tag | TAGGED v0.1.0 | fa4bdce3 |
-| eval-seal | 0.1.0 | SuperInstance/eval-seal | no tag | STILL MISSING |  |
+| eval-seal | 0.1.0 | SuperInstance/eval-seal | no tag | TAGGED v0.1.0 | 711b8bd1 |
 | exoj | 0.2.0 | SuperInstance/exoj | no tag | TAGGED v0.2.0 | f979b1a0 |
 | gguf-mmap | 0.3.1 | SuperInstance/gguf-mmap | no tag | TAGGED v0.3.1 | 79a74659 |
 | jcs-float | 0.1.0 | SuperInstance/jcs-float | no tag | TAGGED v0.1.0 | 1e5cc82c |
@@ -48,8 +48,8 @@ fatal: rep) |  |
 ## The delta
 
 - crates the census found WITHOUT a tag: **31**
-- of those, now carrying the tag on the remote: **27**
-- still without the tag: **3**
+- of those, now carrying the tag on the remote: **30**
+- still without the tag: **0**
 - unknown (the remote could not be read): **1**
 
 ## What this does and does not establish

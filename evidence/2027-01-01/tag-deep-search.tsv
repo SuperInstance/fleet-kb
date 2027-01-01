@@ -1,0 +1,15 @@
+# generated 2027-01-01T21:21:21Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+crate	version	repo	published_sha	candidates	files_matched	files_total	verdict
+eval-seal	0.1.0	SuperInstance/eval-seal	66d29cc91eea7a7d15bba5b1aa3f675fa5ea92a4	66d29cc91eea7a7d15bba5b1aa3f675fa5ea92a4;711b8bd1543ca32502c108419dd7c8af50430424	21	21	TAG-CANDIDATE
+determinism-cert	0.2.0	SuperInstance/determinism-cert	408881f65ae87491180e7e4ae1861941045193ff	cd8884eb606e427652e14f6c668e77c05103e80c;fd8031cae2c496f46d90015bb9e75449614c97e0;49fa5b3f10d43f4841d999cf27142e1b26db146e	31	31	TAG-CANDIDATE
+determinism-cert	0.1.4	SuperInstance/determinism-cert		9d090e863eb6428d52e45dcff2cedc2e58f7f53f	18	18	TAG-CANDIDATE
+csfl-sync	0.3.1	SuperInstance/csfl-sync		a55bff29fb5cef533d7b3bc19a85d19aa383236e;fc622e19f0543fa3f15fd123cfc2e590d47bb233;77b5f8d0f1cee8fac401d5adf73fb39cd8808bb3	24	24	TAG-CANDIDATE
+csfl-sync	0.1.3	SuperInstance/csfl-sync			0	11	NOT-IN-REPOSITORY
+csfl-sync	0.1.2	SuperInstance/csfl-sync			0	11	NOT-IN-REPOSITORY
+csfl-sync	0.1.1	SuperInstance/csfl-sync			0	11	NOT-IN-REPOSITORY
+csfl-sync	0.1.0	SuperInstance/csfl-sync			0	10	NOT-IN-REPOSITORY
+strip-check	0.1.0	SuperInstance/strip-check	d5eb720e9320be46816c00d7fe45b63adbc4e120		0	6	NOT-IN-REPOSITORY
+traj-divergence	0.1.0	SuperInstance/traj-divergence	d773203c3e28c73031646a39c43fa842b793b9f4		0	29	NOT-IN-REPOSITORY
+lau-sheaf-cohomology	0.1.0	SuperInstance/lau-sheaf-cohomology	c0126a770c14cf9abb81e810778829d98ae188dd	c0126a770c14cf9abb81e810778829d98ae188dd;d237c09f46ed65d636b511414a9d1707e6b7a08e	2	2	TAG-CANDIDATE
+sheaf-cohomology	0.2.0	SuperInstance/sheaf-cohomology	2be303a52a57afa5ea7f68542d3bf75a1e509cd5	d61ac1997f7797ff7bb424291baaea9d7a12c084;dc73c5a7bb130d261a4732550cdb4063a73fd0c0;b2fd7fc170a4df09280482682ea98a196d4a0f61;48268920d9526e0038c863b4b819981c547ebacb;53117c5c6ad9d0da1af2a9402819b45faa7699f8;64669868b7cd8f390ab81b9f1a9c8af77e253356;cf9a5c64cbcd18177eba72d957abb74dd9fdb0ce;500454f5ca8f17f7c1526f337ff79fd4cf232c10;4b966b061292078fc38ee60cf998feb1b08e7c1b;b4cf73c1b9a9949cac8abb9dffb78146ec45c7af	3	3	TAG-CANDIDATE
+si-conservation-enforcer	0.1.1	SuperInstance/conservation-enforcer-rs	62b1e619ce692772ba7e7b37f6a278f05a24e86c	62b1e619ce692772ba7e7b37f6a278f05a24e86c;4304cc03bb1a5555bf98c0dd4066cbc054a010c7	2	2	AMBIGUOUS
