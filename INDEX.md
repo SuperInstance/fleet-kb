@@ -15,6 +15,7 @@
 | [`sessions/2027-01-01/07-repertory.md`](sessions/2027-01-01/07-repertory.md) | The REPERTORY architecture guide, and the verified claim map of it against the real fleet | current | 2027-01-01 |
 | [`sessions/2027-01-01/08-relam-rs.md`](sessions/2027-01-01/08-relam-rs.md) | The relam-rs port: what reproduced, what did not, and why the failure is in the published number and not in the port | current | 2027-01-01 |
 | [`sessions/2027-01-01/09-family-publish.md`](sessions/2027-01-01/09-family-publish.md) | The groksetup family: 26 staged crates found unpublished, gated, given repos, and published under the rate law | current | 2027-01-01 |
+| [`sessions/2027-01-01/10-consolidation.md`](sessions/2027-01-01/10-consolidation.md) | The consolidation block: 34 tags restored and proven, 115 crates documented, the permissions sweep re-derived, and the lanes that reported success without delivering | current | 2027-01-01 |
 | [`templates/doc.md`](templates/doc.md) | The five-part shape, as a fill-in template | current | 2027-01-01 |
 
 ## Designs
@@ -31,6 +32,10 @@
 | [`scripts/collect-evidence.py`](scripts/collect-evidence.py) | Captures the registry and model-inventory receipts. Sends a `User-Agent` on every request and treats a parse error as UNKNOWN, never ABSENT (finding F-01). |
 | [`scripts/compare-censuses.py`](scripts/compare-censuses.py) | Compares two open-PR census files field by field and writes a receipt — the receipt behind the local model's measured capability (finding F-20). |
 | [`scripts/fix-receipt-headers.py`](scripts/fix-receipt-headers.py) | Prepends a capture header to any evidence receipt that lacks one, so a receipt written by a tool is distinguishable from a file somebody wrote by hand. The capture body is never touched. |
+| [`scripts/restore-tags.py`](scripts/restore-tags.py) | Gives the published crates back the git tags docs.rs needs. Proves each tag against the published tarball byte for byte (blob hashes + Cargo.toml.orig), pushes only ADDITIONS, and re-verifies every tag on the remote. Uses the git protocol, so it is immune to the REST rate limit (finding F-23). |
+| [`scripts/verify-docsrs.py`](scripts/verify-docsrs.py) | Decides whether each published crate actually serves API documentation: 200, plus a rustdoc "Crate Items" section, plus every PUBLIC module the published lib.rs declares. Three false positives were corrected in this script's own history (finding F-27). |
+| [`scripts/merge-queue.py`](scripts/merge-queue.py) | The merge queue: every open pull request with a verdict (READY/BLOCKED/CONFLICT/BEHIND/EMPTY/DRAFT/NO-CI) and a next action. Two-phase GraphQL, because GitHub charges points by node count (finding F-29). |
+| [`scripts/verify-permissions-prs.py`](scripts/verify-permissions-prs.py) | Root's independent re-derivation of the CI permissions sweep: pulls each branch over the git protocol, checks the changed files, re-parses every workflow's YAML, and reads the PR's own CI verdicts. Catches what a lane's own report cannot (finding F-24). |
 
 ## Evidence
 
@@ -54,6 +59,12 @@ new capture with a new date, not an edit.
 | [`evidence/2027-01-01/crates-published-session.txt`](evidence/2027-01-01/crates-published-session.txt) | **The 32 crates published this session**, each with its version, `created_at` and repository, every row read back from the crates.io API |
 | [`evidence/2027-01-01/docsrs-receipt.txt`](evidence/2027-01-01/docsrs-receipt.txt) | The docs.rs receipt: **32 of 32 crates now serve live documentation**, after the missing git tags were pushed (finding F-21) |
 | [`evidence/2027-01-01/tag-census.txt`](evidence/2027-01-01/tag-census.txt) | **The fleet-wide tag census: 76 published crates, 45 tagged, 31 not** — the sweep list for the older crates (finding F-21) |
+| [`evidence/2027-01-01/tag-restore.md`](evidence/2027-01-01/tag-restore.md) + [`tag-restore-receipt.tsv`](evidence/2027-01-01/tag-restore-receipt.tsv) | **34 git tags restored and proven** — each one checked against the published tarball byte for byte and re-verified on the remote; the 13 that could not be tagged, each with its reason (finding F-26) |
+| [`evidence/2027-01-01/docsrs-verification.md`](evidence/2027-01-01/docsrs-verification.md) | **115 of 115 library crate-versions serve live API documentation**, 2 binary-only packages not applicable, 0 without (finding F-27) |
+| [`evidence/2027-01-01/permissions-root-verification.txt`](evidence/2027-01-01/permissions-root-verification.txt) | Root's independent re-derivation of 20 of the 203 permissions pull requests: 18 OK, 2 with failing checks, 3 with an empty diff (finding F-24) |
+| [`evidence/2027-01-01/ci-permissions-census.md`](evidence/2027-01-01/ci-permissions-census.md) + [`.json`](evidence/2027-01-01/ci-permissions-census.json) | The permissions lane's own census: 238 repositories measured, 260 workflow files fixed, 203 pull requests opened, 0 merged |
+| [`evidence/2027-01-01/red-ci-lane.md`](evidence/2027-01-01/red-ci-lane.md) | The red-CI repair lane: what was fixed, what stays red, and the owner and command for each remaining red (finding F-30) |
+| [`evidence/2027-01-01/flux-exec-publish/`](evidence/2027-01-01/flux-exec-publish/) | The publish receipt for `flux-exec-sheaf` 0.1.0: dry-run, attempt, and the run summary |
 | [`evidence/2027-01-01/open-pr-census-root.md`](evidence/2027-01-01/open-pr-census-root.md) | Root's census of every open PR in the org, generated from the GitHub search API |
 | [`evidence/2027-01-01/open-pr-census.md`](evidence/2027-01-01/open-pr-census.md) | **The local model's census** — written by `qwen3-coder-next` from the `pi` harness, for the capability measurement |
 | [`evidence/2027-01-01/census-comparison.txt`](evidence/2027-01-01/census-comparison.txt) | The field-by-field comparison of the two censuses: 58 shared rows, 0 field disagreements, 24 rows missed by the local model, its CI column empty on every row |

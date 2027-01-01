@@ -37,7 +37,8 @@
 | view-axes | 0.1.0 | 2027-01-01T16:23:23.923401Z | (see artifact) | https://github.com/SuperInstance/view-axes |
 | wire-letter | 0.1.0 | 2027-01-01T16:33:37.266427Z | (see artifact) | https://github.com/SuperInstance/wire-letter |
 | flux-trace | 0.1.0 | 2027-01-01T18:53:44.683301Z | (see artifact) | https://github.com/SuperInstance/flux-geometry |
+| flux-exec-sheaf | 0.1.0 | (see artifact) | Cellular sheaf on a FLUX execution graph: coboundary, sheaf Laplacian, |
 
 ## Totals
 #
-- published and registry-verified: 32 of 32
+- published and registry-verified: 33 of 33

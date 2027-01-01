@@ -100,11 +100,24 @@ def main():
         time.sleep(0.15)
 
     def verdict(r):
+        # GitHub's mergeable_state is the authoritative word, and it has
+        # values that are NOT "clean": "dirty" means the merge CONFLICTS,
+        # "unstable" means a required check is failing, "behind" means the
+        # base branch has moved ahead, "blocked" means branch protection
+        # refuses the merge. Treating any of those as READY is how a queue
+        # becomes decorative.
         if r["draft"]:
             return "DRAFT"
-        if r["mergeable"] == "CONFLICTING":
+        ms = r["mergeable"]
+        if ms in ("CONFLICTING", "dirty"):
             return "CONFLICT"
-        if r["mergeable"] == "UNKNOWN":
+        if ms == "behind":
+            return "BEHIND"
+        if ms == "blocked":
+            return "BLOCKED"
+        if ms in ("unstable",):
+            return "BLOCKED"
+        if ms in ("UNKNOWN", "unknown"):
             return "UNKNOWN"
         if r["ci"] == "FAIL":
             return "BLOCKED"
@@ -115,8 +128,8 @@ def main():
     for r in rows:
         r["verdict"] = verdict(r)
 
-    order = {"READY": 0, "BLOCKED": 1, "NO-CI": 2, "CONFLICT": 3,
-             "UNKNOWN": 4, "DRAFT": 5}
+    order = {"READY": 0, "BLOCKED": 1, "BEHIND": 2, "NO-CI": 3,
+             "CONFLICT": 4, "UNKNOWN": 5, "DRAFT": 6}
     rows.sort(key=lambda r: (order[r["verdict"]], r["repo"], r["num"]))
 
     counts = {}
@@ -132,7 +145,7 @@ def main():
         f.write("#\n")
         f.write("## The queue, ranked\n")
         f.write("#\n")
-        f.write("| verdict | repo | PR | age (created) | head | files | CI | mergeable | title |\n")
+        f.write("| verdict | repo | PR | age (created) | head | files | CI | mergeable_state | title |\n")
         f.write("|---|---|---|---|---|---|---|---|---|\n")
         for r in rows:
             f.write(f"| {r['verdict']} | {r['repo']} | #{r['num']} | {r['age'][:10]} | "
@@ -145,9 +158,14 @@ def main():
                 continue
             need = {
                 "DRAFT": "it is a draft -- it was never meant to be merged as-is",
-                "CONFLICT": "it conflicts with its base branch; it needs a rebase",
+                "CONFLICT": "it conflicts with its base branch (mergeable_state: "
+                           f"{r['mergeable']}); it needs a rebase",
+                "BEHIND": "its base branch has moved ahead (mergeable_state: behind); "
+                          "it needs its branch updated",
                 "UNKNOWN": "GitHub has not computed mergeability yet; re-check",
-                "BLOCKED": f"a failing check: {', '.join(r['failed']) or '(unnamed)'}",
+                "BLOCKED": (f"a failing check: {', '.join(r['failed']) or '(unnamed)'}"
+                            if r["ci"] == "FAIL"
+                            else f"branch protection refuses it (mergeable_state: {r['mergeable']})"),
                 "NO-CI": "it has no check runs at all -- nothing gates it",
             }[r["verdict"]]
             f.write(f"- **{r['repo']} #{r['num']}** ({r['verdict']}) — {need}. "

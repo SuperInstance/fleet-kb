@@ -1,0 +1,94 @@
+# generated 2027-01-01T20:33:48Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+# Root verification of the fleet-wide CI permissions sweep
+# source: /home/caseydigennaro/fleet-handoff/reports/ci-permissions-census.json
+# method: the claim is re-derived from the remote, not from the lane's report
+# sampled PRs: 20 of 203 (deterministic spread)
+# lane's own counts: {"prs_merged": 0, "prs_opened": 203, "repositories_measured": 238, "repositories_with_workflows_dir": 215, "workflow_files_measured_after": 342, "workflow_files_measured_before": 360, "workflow_files_without_permissions_after": 0, "workflow_files_without_permissions_before": 260}
+
+--- attempt-complete #4  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=d2e58850  workflows=1  changed=1  ci=PASS
+
+--- bitplane-ternary #2  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=810a26d1  workflows=1  changed=1  ci=PASS
+
+--- cert-telemetry #1  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=a1bf95ea  workflows=1  changed=1  ci=PASS
+
+--- continuity-cert #1  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=c0e7bee1  workflows=1  changed=1  ci=PASS
+
+--- ergodic-transport-rs #2  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=16913a05  workflows=1  changed=1  ci=PASS
+
+--- flux-grammar #3  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=8f1bc3d3  workflows=2  changed=2  ci=PASS
+
+--- guardc #8  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=85477c8e  workflows=1  changed=0  ci=PASS
+      - NO-FILE-CHANGES (empty PR: the branch is identical to main)
+
+--- lau-affordance #2  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=003ce64a  workflows=1  changed=0  ci=PASS
+      - NO-FILE-CHANGES (empty PR: the branch is identical to main)
+
+--- lau-port-v2 #2  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=07b9f666  workflows=1  changed=0  ci=PASS
+      - NO-FILE-CHANGES (empty PR: the branch is identical to main)
+
+--- lau-symplectic-topology #3  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=c10896a1  workflows=1  changed=0  ci=PASS
+      - NO-FILE-CHANGES (empty PR: the branch is identical to main)
+
+--- missing-heartbeat #1  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=42d72b40  workflows=1  changed=1  ci=PASS
+
+--- origami-deviation-cert #1  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=f8105b41  workflows=1  changed=1  ci=PASS
+
+--- plato-core-rs #4  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=ef3ed799  workflows=2  changed=1  ci=PASS
+
+--- plato-engine-block-zig #2  branch=ci/declare-workflow-permissions
+    verdict=FAIL  branch_sha=ee9a936e  workflows=1  changed=0  ci=FAIL
+      - NO-FILE-CHANGES (empty PR: the branch is identical to main)
+      - CI-FAILING 2 of 4 checks: ['fail', 'fail']
+
+--- plato-temporal-validity #3  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=f49bbbe6  workflows=1  changed=1  ci=PASS
+
+--- pose-band-cert #1  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=c7aeeaea  workflows=1  changed=1  ci=PASS
+
+--- rational-rotations #4  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=18a2d138  workflows=1  changed=1  ci=PASS
+
+--- session-miner #2  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=4f5378b5  workflows=1  changed=0  ci=PASS
+      - NO-FILE-CHANGES (empty PR: the branch is identical to main)
+
+--- sunset-ecosystem #39  branch=ci/declare-workflow-permissions
+    verdict=FAIL  branch_sha=bc305c03  workflows=5  changed=3  ci=FAIL
+      - CI-FAILING 1 of 8 checks: ['fail']
+
+--- ternary-spreadsheet #3  branch=ci/declare-workflow-permissions
+    verdict=OK  branch_sha=b68f22da  workflows=1  changed=0  ci=PASS
+      - NO-FILE-CHANGES (empty PR: the branch is identical to main)
+
+## Totals (root verification, 20 sampled PRs)
+- OK: 18
+- FAIL: 2
+- UNPROVEN: 0
+- UNKNOWN: 0
+
+## Failures needing an owner and a next action
+- plato-engine-block-zig: NO-FILE-CHANGES (empty PR: the branch is identical to main); CI-FAILING 2 of 4 checks: ['fail', 'fail']
+- sunset-ecosystem: CI-FAILING 1 of 8 checks: ['fail']
+
+## What this does and does not establish
+- ESTABLISHED: on the sampled PRs the branch on the remote carries the sha the
+  lane recorded; only workflow files changed; every workflow on the PR head
+  parses as YAML and declares permissions; the diff only adds permission
+  lines; GitHub reports the PR's CI checks passing.
+- NOT ESTABLISHED: the other 183 PRs in the sweep (this is a sample), and no
+  PR was merged by root. The merge of every one of them remains deferred
+  to a larger-model pass, per the standing instruction.

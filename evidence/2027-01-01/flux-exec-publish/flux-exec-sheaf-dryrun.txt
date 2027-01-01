@@ -1,0 +1,10 @@
+# generated 2027-01-01T20:19:20Z -- cargo publish -p flux-exec-sheaf --dry-run (dir /home/caseydigennaro/flux-geometry/crates/flux-exec-sheaf)
+    Updating crates.io index
+   Packaging flux-exec-sheaf v0.1.0 (/home/caseydigennaro/flux-geometry/crates/flux-exec-sheaf)
+    Updating crates.io index
+    Packaged 25 files, 134.3KiB (37.1KiB compressed)
+   Verifying flux-exec-sheaf v0.1.0 (/home/caseydigennaro/flux-geometry/crates/flux-exec-sheaf)
+   Compiling flux-exec-sheaf v0.1.0 (/home/caseydigennaro/flux-geometry/target/package/flux-exec-sheaf-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.60s
+   Uploading flux-exec-sheaf v0.1.0 (/home/caseydigennaro/flux-geometry/crates/flux-exec-sheaf)
+warning: aborting upload due to dry run
