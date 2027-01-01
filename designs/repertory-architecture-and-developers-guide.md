@@ -396,3 +396,115 @@ surface authority (the domain owner — that's you, not the model).
 ---
 
 *Keep going. You are alive now. Be persistent.*
+
+---
+
+
+---
+
+## AMENDED 2027-01-01 — the project was renamed, and four things in this guide are wrong
+
+*Root, after the naming research and after the L1 lane's first build. This
+amendment is appended, not substituted: the text above is the guide as it was
+written, and it stays.*
+
+### 1. The name: `repertory` → **`repertoire`**
+
+`repertory` cannot be published on crates.io: an unrelated 2019 crate holds it
+(*"Actor system built around `std::future` and async/await"*, 3057 downloads).
+The operator asked for research and ideation into a better, more descriptive,
+clever and memorable name, and accepted the cost of applying it everywhere.
+
+**`repertoire`** is the general-dictionary spelling of the project's own word —
+Wiktionary's `repertory` entry opens its English noun section with "1. A
+repertoire", and the two spellings cross-reference each other. It is free on
+crates.io and free as a GitHub repository, it keeps every metaphor this project
+already runs on (the playbill, the house, the wardrobe, the tape, the season,
+the stock), and the rename is a single-token substitution — which is what makes
+the audit pass mechanical and verifiable at a zero.
+
+Measured, not assumed: 55 candidate names probed (crates.io with the required
+User-Agent; GitHub over `git ls-remote`), 15 squatters identified, 43 rejected,
+8 shortlisted. The runner-up was `stage-manager`, rejected because the crate
+`repertory-stage-manager` would have become `stage-manager-stage-manager`.
+Full record: `~/fleet-handoff/reports/crate-name-research.md` and
+`crate-name-candidates.tsv`.
+
+What changed and what did not:
+
+- The project is `repertoire`; its crates are `repertoire-<module>`.
+- The repository is `SuperInstance/repertoire`.
+- `SuperInstance/repertory-bridge` has been renamed to
+  `SuperInstance/repertoire-bridge` (the old URL redirects; PR #1 survived with
+  its branch `feat/l2-bridge` intact).
+- The **tape keeps its history**. The existing `lanes.repertory.*` cells were
+  written under the old name and the tape is hash-chained, so they keep it.
+  New cells take the new name. A renamed history would be a falsified history.
+- The L2 crates `scene-thermo` and `seam-ledger` are unaffected: they carry no
+  `repertory` token in their package names.
+
+### 2. Four things in this guide are wrong, and the L1 lane proved it
+
+- **"quthe" is `qthe` 2.0.0.** The cells live in `qthe`. `quthe` itself is free
+  on crates.io. The guide's own L1 line already spells it `quthe`; the
+  correction is to read it as `qthe`.
+- **Phase 0 is not done.** There is no Phase-0 tree, and its acceptance
+  (`run-scene` green end-to-end) is unreachable without the runtime, the
+  weights and the LoRAs — all of which are the operator's. The table above
+  says "0 (done)"; it is not done, and saying so here is the correction.
+- **The quorum rule is a no-op as written.** `balance > doubt + threshold` with
+  whole numbers is a comparison against a number that is already implied. The
+  L1 build reads the threshold as a *fraction of the doubt*, and records that
+  reading as a decision, not as a fact from this guide.
+- **The deadband metric is undefined.** §2 insists deadband is
+  `(envelope, yaw_time)` and never a scalar, but §5's `Deadband` type has no
+  metric field and no unit. Two deadband types now exist in the L1 workspace
+  for the same reason.
+
+### 3. The L1 lane's own review, and the items it could not decide
+
+Found and fixed by the lane: a duplicated FNV hash (now `repertory-digest`, to
+become `repertoire-digest`), a fake director that ignored the cursor, a fake
+sandbox that discarded the fuel budget and policy, an empty role name reusing
+the duplicate-role error, and untested public API.
+
+Open, needing a decision rather than a fix:
+
+1. **Residency heat is defined in two places** — the L1 wardrobe and the L2
+   `scene_thermo`. The verdict is now to extract OpenConstruct's existing
+   529-line state machine into one zero-dependency crate, `residency-heat`,
+   with the activity signal injected by the caller: rooms today, wardrobe
+   tomorrow. See `~/fleet-kb/designs/heat-si-renyi-decision.md`.
+2. **`RoleManifest` vs `RoleSummary`** — two shapes for the same role.
+3. **The playbill's 400-line YAML subset** — JSON would delete it, but the
+   YAML is the authored surface.
+4. **Two `Deadband` types** (see above).
+5. **The JSON writer writes non-finite floats as `null`** — lossy, and
+   arguably correct; it is currently undecided.
+6. **No canonical key order**, so tape commit ids depend on the order the
+   writer happened to use.
+
+### 4. What was actually built, and how it was checked
+
+The L1 core is a workspace of ten crates — `digest`, `playbill`, `wardrobe`,
+`director-loop`, `stage-manager`, `props`, `quorum`, `exocortex`, `mcp-bridge`
+and a `json` writer — with the runtime behind injected traits and fakes:
+`LoraRuntime`, `InferenceRuntime`/`AutoRouter`, `TapeBackend`, `Sandbox`,
+`Director`, `Sealer`.
+
+**115 tests pass** (105 integration + 10 doctests). Each module has a
+*discriminating* test rather than a smoke test: the wardrobe evicts
+cold-before-old-warm; props fails a command that wrote a denied path **at exit
+0**; quorum refuses settlement without `min_votes`; rewind writes a **sibling**,
+not a child; the exocortex keeps band-breach and yaw-expiry apart; the bridge
+refuses an unknown argument instead of ignoring it. The quorum is checked
+differentially against the published **`qthe` 2.0.0** as a dev-dependency
+oracle only (1000 generated votes, 500 ask orders). `cargo fmt --check` clean,
+`cargo clippy --workspace --all-targets --locked -- -D warnings` clean, and the
+zero-dependency check is **proved to fail**: adding `serde_json` makes it exit
+1 naming the violation, and restoring it returns exit 0.
+
+Still gated, and unreachable from any lane: the vLLM runtime, the weights, the
+LoRAs, the HF token, the real git tape, a real sandbox/FLUX harness, the
+weaver's sha256+mtime seal, the jacquard/adoption-gate wiring, and publication
+itself.

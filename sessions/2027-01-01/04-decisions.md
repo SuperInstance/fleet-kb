@@ -239,4 +239,121 @@ crates.io.
 
 ---
 
+## D-09. The runtime publishes as `repertoire`, not `repertory`
+
+### CLAIM
+
+The REPERTORY project's crates.io name is **`repertoire`** — the standard spelling of the project's
+own word — and the project, its crates and its repositories are renamed to match.
+
+`PROVEN` · *Evidence:* `evidence/2027-01-01/crate-name-research.md` (55 candidates measured, 15
+squatters, 43 rejected) and `crate-name-candidates.tsv`; the rename itself is recorded in the
+architecture guide's dated amendment.
+
+### REASONING
+
+`repertory` is held on crates.io by an unrelated 2019 actor-system crate (3,057 downloads), so it
+was never available. The operator asked for research and ideation into a better, more descriptive,
+clever and memorable name, and accepted the cost of applying it everywhere — code, module names,
+comments, documentation — with that pass doubling as a full review of the codebase.
+
+`repertoire` satisfies all of it: the general-dictionary spelling of the word the project already
+uses, free on crates.io and as a GitHub repository, keeping every metaphor the project runs on
+(playbill, house, wardrobe, tape, season, stock). And the rename is a **single-token
+substitution**, which is what makes the operator's audit pass mechanical and verifiable at a zero
+rather than a rewrite.
+
+### COUNTER
+
+- The guide's §1 uses "repertory" in the narrow sense ("the stock of roles a performer holds").
+  "Repertoire" carries both the narrow and the broad sense, so the project does not lose its
+  meaning in use — but the broad sense ("an anthology of plays") is available to it now, and that
+  is a small widening of the metaphor, not a correction of it.
+- The **tape keeps its history**: the existing `lanes.repertory.*` cells were written under the old
+  name and the tape is hash-chained, so they keep it. New cells take the new name. A renamed
+  history would be a falsified history.
+- The runner-up, `stage-manager`, was rejected because the crate `repertory-stage-manager` would
+  have become `stage-manager-stage-manager`.
+
+### NEXT
+
+- The L1 lane is renaming its workspace, re-running the 115 tests unchanged, and opening the pull
+  request under `SuperInstance/repertoire`. `SuperInstance/repertory-bridge` has already been
+  renamed to `SuperInstance/repertoire-bridge`, old URL redirecting, PR #1 intact.
+- **Publication is still not authorised.** A free name is not a published crate.
+
+---
+
+## D-10. Reuse `si-renyi-entropy`; tailor-make the residency heat by EXTRACTION
+
+### CLAIM
+
+The L2 wardrobe entropy **reuses** the published `si-renyi-entropy`. The L4 residency heat is
+**tailor-made by extracting** OpenConstruct's existing state machine into a new zero-dependency
+crate, `residency-heat`. `heat-spectral` is **not repurposed**.
+
+`PROVEN` · *Evidence:* `designs/heat-si-renyi-decision.md`, with every API surface read from the
+published tarballs and the implementation read from a fresh clone of OpenConstruct.
+
+### REASONING
+
+The operator's instruction was to reuse if the fit is perfect and tailor-make if it is not
+just-right. Measured against the sources: the entropy **is** the guide's own mathematics (the
+Rényi spectrum plus divergence over capability distributions), zero-dependency, published, and MIT
+— the fit is right, so it is reused. The residency heat **is not** `heat-spectral`, which is graph
+diffusion and which the guide already uses correctly, as the fleet-graph equilibration diagnostic.
+The mechanism the guide actually wants already exists — 529 lines in OpenConstruct with warm /
+cooling / cold / cold-cell-anomaly fixtures — but it is buried in an unpublished crate that also
+carries serde, sha2, uuid and thiserror, none of which the classification needs. Extracting it, with
+the activity signal injected by the caller, gives one mechanism with two substrates: rooms today,
+the wardrobe tomorrow. That is the meshing the operator asked for, and it is why the wardrobe's heat
+is *the same heat* rather than a lookalike.
+
+### COUNTER
+
+- Extracting from OpenConstruct splits a coherent crate and creates a second place to look. The
+  mitigation is that the extraction is a pure function plus an enum, small enough that OpenConstruct
+  can adopt it and delete its copy — one implementation, not two.
+- `si-renyi-entropy` ships **no tests at all**, which is a condition attached to the reuse, not an
+  argument against it.
+
+### NEXT
+
+- `residency-heat` is being built as a zero-dependency crate with OpenConstruct's original
+  implementation as a **differential oracle**, and with a second, wardrobe-shaped signal adapter.
+- Tests must be added to `si-renyi-entropy` before the fleet leans on it for a law.
+
+---
+
+## D-11. The published surface is audited against the artifact, never the registry summary
+
+### CLAIM
+
+Every claim about a published crate is read from the **published tarball**, not from the registry's
+API summary — and a crate counts as documented only when its docs.rs page returns 200, carries a
+rustdoc "Crate Items" section, and names every **public** module the published `lib.rs` declares.
+
+`PROVEN` · *Evidence:* `evidence/2027-01-01/docsrs-verification.md`; `scripts/verify-docsrs.py`.
+
+### REASONING
+
+Three separate traps, all of which produced false receipts until they were measured: the docs.rs
+JSON API answers 400 with an HTML body, so a parser reads a web page; the URL segment is the
+*LIBRARY* name, so the hyphenated crate name returns 404 for a fully documented crate; and a
+private module, a binary-only package and a `#[cfg(feature = ...)]` module are all *legitimately*
+absent from the documentation. Meanwhile the registry summary reported `license: None` for a crate
+whose artifact says MIT with a LICENSE file. Read the artifact.
+
+### COUNTER
+
+- The stricter the test, the more likely it is to report a defect that does not exist. The rule is
+  therefore stated against the published bytes, so a false positive is a bug in the verifier and is
+  fixed there — three times so far, each kept in the script's history.
+
+### NEXT
+
+- The verifier is a script, re-runnable against any receipt. The published-surface audit lane is
+  running the same discipline across the whole roster.
+---
+
 *Decisions are amendable. A reversal gets its own entry and points at the entry it reverses.*
