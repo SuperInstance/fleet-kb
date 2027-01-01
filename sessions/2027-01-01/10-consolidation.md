@@ -208,8 +208,17 @@ and "the fleet believes it did a thing".
 ### CLAIM
 
 Every published fleet crate needs the git tag `v<version>` in its own
-repository, or it has no API documentation. Root restored 34 of them, each
-proven against the published bytes.
+repository, or its documentation is built from whatever the default branch
+holds instead of the published commit. Root restored 34 of them, each proven
+against the published bytes.
+
+> **AMENDED 2027-01-01T21:05Z — the strong form ("no tag = no documentation") was WRONG.**
+> `eval-seal` 0.1.0 has no tag on its remote and still serves a live rustdoc index, naming
+> every published module; `strip-check` 0.1.0 has no `v0.1.0` and still serves live
+> documentation. docs.rs falls back to another ref — normally the default branch — and builds
+> from that. The tag's job is to **pin** the documentation to the published commit, so that it
+> cannot describe code that was never published. The sweep stands; the stated symptom was
+> wrong. See F-21's amendment in `03-findings.md`.
 
 `PROVEN` · *Evidence:* `evidence/2027-01-01/tag-restore-receipt.tsv`, `tag-restore.md`
 

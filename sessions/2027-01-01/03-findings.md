@@ -807,11 +807,40 @@ The full write-up, with the routing rule it earns, is in `casting-call` PR #1 Ap
 
 ## F-21. `cargo publish` no longer pushes a tag — so 32 published crates had no documentation
 
+> **AMENDED 2027-01-01T21:05Z — the strong form of this finding was WRONG, and the correction
+> is in the COUNTER below. The tags matter, but not for the reason given here.**
+>
+> **Measured:** `eval-seal` 0.1.0 has **no tag at all** on its remote
+> (`git ls-remote --tags` → empty) and yet **serves a live rustdoc index** (200, with a
+> "Crate Items" section, naming every published module). `strip-check` 0.1.0 likewise has
+> no `v0.1.0` (only `v0.1.1`) and still serves live documentation for 0.1.0.
+>
+> **What docs.rs actually does:** without the matching tag it falls back to another ref —
+> normally the repository's **default branch** — and builds from that. So the absence of a
+> tag does **not** remove the documentation; it removes the **pinning**.
+>
+> **The corrected claim:** a missing `v<version>` tag means the documentation of that version
+> is built from *whatever the default branch holds*, which may be code that was never
+> published. The tag's job is to make the documentation describe **the published commit**,
+> not to make documentation appear at all. The tag sweep was still worth doing — it makes the
+> documentation *true* — but "no documentation" was the wrong symptom, and the earlier
+> observation that a crate's docs page returned 404 before the tag was pushed was a **URL
+> error**: the segment is the LIBRARY name, so the hyphenated crate name 404s for a fully
+> documented crate (see F-27).
+>
+> **Also corrected here:** the earlier claim that the crates were "undocumented and
+> unreachable by API search" overstates it — they are reachable; whether what they serve is
+> the right code is the real question, and that is what the tags fix. The correction is kept
+> here rather than the finding being deleted, because the reasoning error is the lesson.
+
 ### CLAIM
 
 Every crate this session published reached crates.io **with no git tag in its repository**, which
 means docs.rs could never build its documentation. The tags were pushed by hand afterwards, and
 all 32 crates now have live docs.
+
+*(As written at the time; see the amendment above for what survived measurement and what did
+not.)*
 
 ### EVIDENCE
 
