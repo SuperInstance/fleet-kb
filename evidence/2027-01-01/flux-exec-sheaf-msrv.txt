@@ -1,3 +1,4 @@
+# generated 2027-01-01T19:33:32Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
 # captured 2027-01-01
 # $ cargo +1.75.0 test --workspace --all-targets
 

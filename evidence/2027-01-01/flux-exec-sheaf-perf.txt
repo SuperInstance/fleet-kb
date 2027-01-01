@@ -1,3 +1,4 @@
+# generated 2027-01-01T19:33:32Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
 # captured 2027-01-01
 # $ cargo test -p flux-exec-sheaf --test perf_budget -- --nocapture
     Finished `test` profile [optimized + debuginfo] target(s) in 0.01s
