@@ -804,4 +804,63 @@ The full write-up, with the routing rule it earns, is in `casting-call` PR #1 Ap
 
 ---
 
+
+## F-21. `cargo publish` no longer pushes a tag — so 32 published crates had no documentation
+
+### CLAIM
+
+Every crate this session published reached crates.io **with no git tag in its repository**, which
+means docs.rs could never build its documentation. The tags were pushed by hand afterwards, and
+all 32 crates now have live docs.
+
+### EVIDENCE
+
+`PROVEN` · *Evidence:*
+
+- `gh api repos/OWNER/REPO/git/matching-refs/tags/` returned `[]` for **flux-geometry**,
+  **relam-rs**, **axis-sheet**, **nmea-hdm** and **call-card** after their crates were
+  published — while **fleet-cell** carried five tags (`v0.1.0` … `v0.3.0`), proving the tag is
+  not something the registry adds on its own.
+- `git ls-remote --tags` after the fix shows the tags pointing at **exactly the published
+  commits**: relam-rs `v0.1.0` → `966445c1…` (the published head), flux-geometry `v0.1.0` →
+  `59125811…`, axis-sheet `v0.1.0` → `44592fd…`.
+- `evidence/2027-01-01/docsrs-receipt.txt`: **32 of 32 crates now serve a live docs.rs page.**
+- The cause: cargo **1.66 changed `cargo publish` to stop creating and pushing the git tag**.
+  The box runs cargo 1.101.0.
+
+### REASONING
+
+docs.rs builds documentation from the **tag `v<version>` in the crate's repository**, not from
+the uploaded tarball. So the publish succeeds, the crate installs, and the documentation page
+is permanently empty — and nothing in the publish output says so. The registry is happy; the
+artifact is half-published.
+
+**Why the tags point at the right commit by construction:** `cargo publish` **refuses to publish
+from a working tree that differs from HEAD**, so the commit that was published *is* the HEAD of
+the directory it was published from. Tagging that HEAD is not a guess about which commit was
+published; it is the same bytes by definition.
+
+### COUNTER
+
+This is **not** new to this session, and that is the uncomfortable part: `quilt-pincher`,
+`attempt-complete` and `lau-sheaf-cohomology` — published earlier — carry **no tags either**, so
+their documentation is missing for the same reason. `fleet-cell` is the exception, so somebody
+tagged by hand once and the rest of the fleet inherited the omission.
+
+A second counter-check that did NOT change the verdict: the crates.io API's summary was
+unaffected by this defect (the registry never knew about the tag), so **no API check would ever
+have found it** — it took looking at the repository, which is the thing the artifact depends on.
+
+### NEXT
+
+- `~/crates-family/tag-published-crates.sh` now tags any published crate at its publish commit,
+  refusing to tag a dirty tree, and skipping a crate whose tag already exists.
+- **The older fleet crates still need it** — the same sweep, with the published commit
+  established by matching the crate's packaged file list against the commit's tree, and
+  **skipping any whose match is not unique**. That sweep is queued.
+- A fleet-wide check — *every published crate has its tag* — belongs in the CI of the publishing
+  path, so the next publish cannot repeat this.
+
+---
+
 *Every finding above is amendable. Add a dated note; do not rewrite the body.*

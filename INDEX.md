@@ -52,6 +52,7 @@ new capture with a new date, not an edit.
 | [`evidence/2027-01-01/family-prep/prepare.log`](evidence/2027-01-01/family-prep/prepare.log) | The groksetup family preparation: every crate's repo state, created-or-found, pushed, and **verified by remote sha == local sha** |
 | [`evidence/2027-01-01/family-publish/`](evidence/2027-01-01/family-publish/) | The family publish receipts, one dry-run and one attempt log per crate |
 | [`evidence/2027-01-01/crates-published-session.txt`](evidence/2027-01-01/crates-published-session.txt) | **The 32 crates published this session**, each with its version, `created_at` and repository, every row read back from the crates.io API |
+| [`evidence/2027-01-01/docsrs-receipt.txt`](evidence/2027-01-01/docsrs-receipt.txt) | The docs.rs receipt: **32 of 32 crates now serve live documentation**, after the missing git tags were pushed (finding F-21) |
 | [`evidence/2027-01-01/open-pr-census-root.md`](evidence/2027-01-01/open-pr-census-root.md) | Root's census of every open PR in the org, generated from the GitHub search API |
 | [`evidence/2027-01-01/open-pr-census.md`](evidence/2027-01-01/open-pr-census.md) | **The local model's census** — written by `qwen3-coder-next` from the `pi` harness, for the capability measurement |
 | [`evidence/2027-01-01/census-comparison.txt`](evidence/2027-01-01/census-comparison.txt) | The field-by-field comparison of the two censuses: 58 shared rows, 0 field disagreements, 24 rows missed by the local model, its CI column empty on every row |
