@@ -1,0 +1,13 @@
+# generated 2027-01-01T11:47:19Z -- cargo publish -p relam-entropy attempt 1 (dir /home/caseydigennaro/relam-rs/crates/relam-entropy)
+    Updating crates.io index
+   Packaging relam-entropy v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-entropy)
+    Updating crates.io index
+    Packaged 9 files, 81.0KiB (36.9KiB compressed)
+   Verifying relam-entropy v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-entropy)
+   Compiling relam-entropy v0.1.0 (/home/caseydigennaro/relam-rs/target/package/relam-entropy-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.39s
+   Uploading relam-entropy v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-entropy)
+    Uploaded relam-entropy v0.1.0 to registry `crates-io`
+note: waiting for relam-entropy v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published relam-entropy v0.1.0 at registry `crates-io`

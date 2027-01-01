@@ -21,9 +21,31 @@ Every line has a state and a next action. States:
 | L3 — `web/sim/` page shell, spreadsheet + room | DONE | — (main `bfd56f3`) |
 | L4 — seven visual tutorials T1–T7 | DONE | — (PR #10 merged, main `2af2d0d3`) |
 | L5 — public Pages deploy + receipts | DONE | — (live at `https://qroom-zoo.pages.dev/`) |
-| L6 — arduino-router bridge client | QUEUED | brief at `/tmp/lane-qroom-bridge.md`; needs a slot |
+| L6 — arduino-router bridge client | IN FLIGHT → **BUILT, PR #1 open, CI green** | brief at `/tmp/lane-qroom-bridge.md`; lane `bg_e032ee1b` finished — see the amendment below |
 | LAN live tier on Thor (qroomd on 127.0.0.1) | QUEUED | `docs/qroomd.service` exists but is **not installed**; no daemon is running |
 | CI action pins → v7 | DONE | — (PR #11 merged, main `aca8215b`) |
+
+> **AMENDED 2027-01-01T11:52Z — L6 IS BUILT. Root verified it independently.**
+> Repo `SuperInstance/qroom-bridge`; **PR #1 OPEN, NOT merged**, branch `feat/bridge-client-pr`,
+> head `f93fb3ec`; **CI run `53133491877` = success**. Zero runtime dependencies, **67/67 tests**
+> green locally and on MSRV 1.75. Report: `~/fleet-handoff/reports/qroom-bridge.md` (14,898
+> bytes). Tape: 242 records, verified, head `e752fca98ec8d513e463fb3b672219b8a9351ad2d2eb145ac2f718f1f4f0b00b`.
+>
+> The gate is **load-bearing, and was proven so by mutation**: a 254-byte request is sent, a
+> 255-byte request is refused locally, and disabling the cap check **fails 4 of the 7 oversize
+> tests**. That is the difference between a test that exists and a test that holds the line.
+>
+> The lane also recovered from its own bad branch shape: its scaffold commit had been layered
+> *on top of* the crate commit as a revert, so the feature branch was an **ancestor** of main
+> and GitHub refused with "No commits between main and feat/bridge-client". It rebuilt the
+> branch by cherry-pick (tree hash byte-identical to the green commit), pushed it as a new
+> branch, deleted the stale one **without a force-push**, and opened the PR from the rebuilt
+> branch.
+>
+> Hardware honesty: **nothing was flashed, no serial port was opened, no pin was driven, and
+> ADB was not used** — the router socket `/var/run/arduino-router.sock` does not exist on this
+> box, so the scope was the fake socket, the 254-byte cap and the codec. That is the whole scope,
+> not a compromise.
 
 **L6 note — why it is not simply "build it":** the router socket `/var/run/arduino-router.sock`
 **does not exist on this box** and `arduino-reset` is not installed. The assignment is therefore
@@ -155,6 +177,26 @@ by anything. The lane got through five before it died.
 > for a *perfectly valid* token — it is a web-only endpoint, so it cannot be used to validate a
 > publish credential at all, and its error reads exactly like a revoked token. The only honest
 > test of that credential is the publish itself.
+>
+> **AMENDED 2027-01-01T11:58Z — THE STALE LOOP WAS DEAD, AND IT WAS CARRYING 26 CRATES.**
+> The loop died silently (no process, no further log lines, `axis-echogram` still unpublished),
+> so root enumerated what it had been carrying: **`~/groksetup` holds 59 staged crates — 27
+> already live, 29 staged and never published, 3 workspace roots.** Root gated the 29:
+> `cargo publish --dry-run` → 27 pass (the 2 failures are `publish = false` **by design**),
+> `cargo test` → **27/27 green**, all 27 ship license files + README + tests, **26 are
+> zero-dependency**. The one exception (`plato-jepa-dual`, with `serde`/`serde_json`/`uuid`
+> **and a 700-line uncommitted rewrite**) was **excluded** and is a follow-up for a human.
+>
+> **24 of those crates had no GitHub repo at all** — their `repository` field pointed at a 404,
+> and no tag would exist for docs.rs. Their 27 published siblings each have their own repo, so
+> the family pattern is one-crate-one-repo; root built the missing 24 rather than publishing
+> crates that point at dead links. The prep script verifies each one by **repo id + remote sha
+> == local sha**.
+>
+> **The publish run is in flight**: one crate per ~610s, receipts in
+> `evidence/2027-01-01/family-publish/`, log at `~/fleet-handoff/reports/family-publish.log`.
+> Live so far: `axis-echogram` 0.1.0, `relam-numeric` 0.1.0, `relam-entropy` 0.1.0.
+> Record: `09-family-publish.md`.
 
 ---
 
@@ -225,6 +267,14 @@ by anything. The lane got through five before it died.
 >
 > **Record: `08-relam-rs.md`** — the root document, with the full parity table and three
 > tooling findings this stretch produced.
+>
+> **AMENDED 2027-01-01T11:59Z — PUBLISH STATUS.** `relam-numeric` 0.1.0 and `relam-entropy`
+> 0.1.0 are **live and registry-verified** (the uploaded tarball's normalized `Cargo.toml`
+> carries `license = "MIT"` and `[dependencies.relam-numeric] version = "0.1.0"`).
+> `relam-transfer`, `relam-capacity` and `relam-ks` are queued behind the family run, in the
+> order the dependency graph forces: **`relam-ks` carries dev-dependencies on `relam-capacity`
+> and `relam-transfer`, so it must be published last.** The publisher skips a crate that is
+> already live without consuming a window slot, so a resumed run is safe.
 
 ---
 

@@ -14,6 +14,7 @@
 | [`sessions/2027-01-01/06-handoff.md`](sessions/2027-01-01/06-handoff.md) | The entry point for an agent with no other context | current | 2027-01-01 |
 | [`sessions/2027-01-01/07-repertory.md`](sessions/2027-01-01/07-repertory.md) | The REPERTORY architecture guide, and the verified claim map of it against the real fleet | current | 2027-01-01 |
 | [`sessions/2027-01-01/08-relam-rs.md`](sessions/2027-01-01/08-relam-rs.md) | The relam-rs port: what reproduced, what did not, and why the failure is in the published number and not in the port | current | 2027-01-01 |
+| [`sessions/2027-01-01/09-family-publish.md`](sessions/2027-01-01/09-family-publish.md) | The groksetup family: 26 staged crates found unpublished, gated, given repos, and published under the rate law | current | 2027-01-01 |
 | [`templates/doc.md`](templates/doc.md) | The five-part shape, as a fill-in template | current | 2027-01-01 |
 
 ## Designs
@@ -46,6 +47,8 @@ new capture with a new date, not an edit.
 | [`evidence/2027-01-01/ci-health.txt`](evidence/2027-01-01/ci-health.txt) | The fleet-wide CI survey: 983 workflow runs across 201 repos |
 | [`evidence/2027-01-01/cratesio-categories.txt`](evidence/2027-01-01/cratesio-categories.txt) | All 58 crates.io category slugs, every page fetched — the receipt behind the category-slug probe (finding F-10) |
 | [`evidence/2027-01-01/relam-publish/`](evidence/2027-01-01/relam-publish/) | The relam publish receipts: one dry-run log and one attempt log per crate, plus the run summary |
+| [`evidence/2027-01-01/family-prep/prepare.log`](evidence/2027-01-01/family-prep/prepare.log) | The groksetup family preparation: every crate's repo state, created-or-found, pushed, and **verified by remote sha == local sha** |
+| [`evidence/2027-01-01/family-publish/`](evidence/2027-01-01/family-publish/) | The family publish receipts, one dry-run and one attempt log per crate, filling as the run proceeds |
 
 ## Elsewhere in the fleet
 
@@ -57,7 +60,8 @@ new capture with a new date, not an edit.
 | `~/fleet-handoff/NOTES.md` | The chronological log. ~2900 lines. |
 | `~/fleet-handoff/reports/` | Per-project reports from the lanes |
 | `~/npm-family/publish-npm.py` | The npm pre-flight and publish tool. Six packages staged, names verified, tarball inventories computed. |
-| `~/crates-family/publish-crates.py` | The crates.io rate-law publisher: rolling ~600s window, prewarm at B−45s, adaptive re-fire after a 429, and a registry read-back after every publish. |
+| `~/crates-family/publish-crates.py` | The crates.io rate-law publisher: rolling ~600s window, prewarm at B−45s, adaptive re-fire after a 429, a registry read-back after every publish, and a skip for crates already live. |
+| `~/crates-family/prepare-family-repos.sh` | Gives a staged crate a GitHub home: template `.gitignore`, a `repository` field, a commit, a repo, a push — and a verification that reads the remote sha. |
 
 ---
 

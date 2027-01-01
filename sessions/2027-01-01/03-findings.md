@@ -459,4 +459,141 @@ the divergence is pinned in the port's own headline test so it cannot rot silent
 
 ---
 
+
+## F-13. The crates.io API summary is not the artifact
+
+### CLAIM
+
+The crates.io crate summary can report `license: None` and `dependencies: []` for a crate that
+was published with a license and with its dependencies intact.
+
+### EVIDENCE
+
+`PROVEN` · *Evidence:* the downloaded `relam-entropy` 0.1.0 tarball's normalized
+`Cargo.toml` contains `license = "MIT"` and `[dependencies.relam-numeric] version = "0.1.0"`;
+the per-version endpoint `/api/v1/crates/relam-entropy/0.1.0/dependencies` returns
+`kind: "normal"`; the crate **summary** says `license: None` and no dependencies.
+
+### REASONING
+
+The summary's fields are populated lazily. The artifact and the dedicated endpoint agree with
+each other and disagree with the summary — so the summary is the odd one out.
+
+### COUNTER
+
+Reading the summary as fact would have produced a false defect report ("published without a
+license, dependency dropped") and possibly a pointless re-publish that crates.io would reject.
+
+### NEXT
+
+To check what was published, **download the crate and read its normalized `Cargo.toml`**. The
+summary is an index, not a receipt.
+
+---
+
+## F-14. An unauthenticated GitHub probe answers 403 where 404 means "missing"
+
+### CLAIM
+
+A repository-existence check that calls `api.github.com` without a token reads **403 under
+rate limit** — and 403 is not "missing", it is "you asked too often".
+
+### EVIDENCE
+
+`PROVEN` · *Evidence:* `evidence/2027-01-01/family-prep/prepare.log`, first run: every crate
+logged `repo already exists (http 403)`, every push failed with "Repository not found", and
+zero repos were created. The authenticated `gh api` on the same names answered 404 and the
+repos were created on the second run. `gh api rate_limit` showed the unauthenticated budget
+spent (60/hour) against the authenticated one (5000/hour, 4710 remaining).
+
+### REASONING
+
+A 403 and a 404 are both "not 200", and a check written as `if code != 200 then it exists`
+inverts the meaning of both. The fix is to branch on the **exit status** and use the
+authenticated client — and to use `gh api ... > file` rather than command substitution, because
+`gh api` prints its error body to **stdout**, so `|| echo ""` captures the error JSON rather
+than an empty string.
+
+### COUNTER
+
+The run still produced useful evidence: the per-crate verification step (repo id + remote sha
+== local sha) is what made the failure legible. A verification step that reads the world, not
+the tool's opinion, is what saved this.
+
+### NEXT
+
+Every existence probe in the fleet's tooling must send credentials and must branch on exit
+status. The same rule as the crates.io `User-Agent`: **a probe that answers wrongly is worse
+than no probe.**
+
+---
+
+## F-15. `gh repo create` exits 1 when it succeeded
+
+### CLAIM
+
+`gh repo create --source=. --remote=origin --push` created the repository and pushed the
+branch, but **exited 1** with `X Unable to add remote "origin"` — because `origin` already
+existed.
+
+### EVIDENCE
+
+`PROVEN` · *Evidence:* `evidence/2027-01-01/family-prep/prepare.log` — `created repo (gh
+exit 1)` on every crate, followed on the next line by `VERIFIED repo=200 remote_sha=...`,
+i.e. the repo existed and the push had landed.
+
+### REASONING
+
+The exit code reports the **last** thing that failed, not whether the job was done. Treating a
+nonzero exit as "creation failed" would have produced 24 retries of a job that had already
+succeeded — and, worse, a fleet of duplicate-remote errors.
+
+### COUNTER
+
+The verification line is the receipt; the exit code is not. Same shape as F-13 and F-14: the
+tool's report about itself is weaker evidence than a fresh read of the world.
+
+### NEXT
+
+Preparation scripts should log the **state** ("repo id, remote sha, local sha") and treat the
+exit code as a hint.
+
+---
+
+## F-16. Two publishers ran at once because a crashed run left the window unowned
+
+### CLAIM
+
+For a few minutes, **two crates.io publishers were running simultaneously** — the exact thing
+the rate law forbids — because one run crashed mid-window and the other started on a timer
+rather than on the previous run's exit.
+
+### EVIDENCE
+
+`PROVEN` · *Evidence:* a process listing at 11:47Z showed PID 2431715 (chain 2's publisher)
+and PID 2432038 (chain 3's publisher) both running `publish-crates.py` against the same
+crates.io window; the first had crashed with `FileNotFoundError: .../relam-rs/relam-entropy`
+(a workspace member that lives under `crates/`), leaving the window unowned.
+
+### REASONING
+
+Sequencing by **timer** is not sequencing. The next run must start when the previous one
+**exits**, and the publisher must resolve a crate's directory rather than assuming it sits at
+the repo root.
+
+### COUNTER
+
+The window was still respected in practice — the two runs' publishes landed far enough apart —
+but that was luck, not design. The rule that saves this is the same one that saves everything
+else: **look at the process list, not at the logs.** The logs said "one publisher running";
+the process list said two.
+
+### NEXT
+
+The sequencing scripts now wait on the previous publisher's process, and the publisher resolves
+`<repo>/<name>` then `<repo>/crates/<name>`. Any future publisher must be started by a
+wrapper that **fails if another publisher is already alive**.
+
+---
+
 *Every finding above is amendable. Add a dated note; do not rewrite the body.*

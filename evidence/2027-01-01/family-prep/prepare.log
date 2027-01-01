@@ -1,0 +1,499 @@
+[2027-01-01T11:39:50Z] --- act-replay (name=act-replay)
+[2027-01-01T11:39:50Z]     committed
+https://github.com/SuperInstance/act-replay
+To https://github.com/SuperInstance/act-replay.git
+ * [new branch]      HEAD -> main
+branch 'main' set up to track 'origin/main'.
+[2027-01-01T11:39:56Z]     created repo (gh exit 0)
+[2027-01-01T11:39:57Z]     NOT VERIFIED http=404 remote_sha=7a4e63c432393f1857339e318e931a9ea15cfbd1 local_sha=7a4e63c432393f1857339e318e931a9ea15cfbd1
+[2027-01-01T11:39:57Z] --- axis-echogram (name=axis-echogram)
+[2027-01-01T11:39:57Z]     committed
+[2027-01-01T11:39:57Z]     repo already exists (http 200)
+[2027-01-01T11:39:59Z]     VERIFIED repo=200 remote_sha=8f276a4e70b2e219e8cf0a1eed613e99abfaec48
+[2027-01-01T11:39:59Z] --- axis-sheet (name=axis-sheet)
+[2027-01-01T11:39:59Z]     nothing to commit
+[2027-01-01T11:39:59Z]     repo already exists (http 200)
+[2027-01-01T11:40:01Z]     VERIFIED repo=200 remote_sha=44592fd81f40ec94154b98b85c2d04ba24640399
+[2027-01-01T11:40:01Z] --- call-card (name=call-card)
+[2027-01-01T11:40:01Z]     committed
+https://github.com/SuperInstance/call-card
+To https://github.com/SuperInstance/call-card.git
+ * [new branch]      HEAD -> main
+branch 'main' set up to track 'origin/main'.
+[2027-01-01T11:40:07Z]     created repo (gh exit 0)
+[2027-01-01T11:40:08Z]     NOT VERIFIED http=404 remote_sha=12e538a4eacecca7a1d57f0067f4450e57d39b6f local_sha=12e538a4eacecca7a1d57f0067f4450e57d39b6f
+[2027-01-01T11:40:08Z] --- cell-shift (name=cell-shift)
+[2027-01-01T11:40:08Z]     committed
+https://github.com/SuperInstance/cell-shift
+To https://github.com/SuperInstance/cell-shift.git
+ * [new branch]      HEAD -> main
+branch 'main' set up to track 'origin/main'.
+[2027-01-01T11:40:14Z]     created repo (gh exit 0)
+[2027-01-01T11:40:15Z]     NOT VERIFIED http=404 remote_sha=071716739bcc37543d172ffcad027ac78f5326ff local_sha=071716739bcc37543d172ffcad027ac78f5326ff
+[2027-01-01T11:40:15Z] --- claim-kind (name=claim-kind)
+[2027-01-01T11:40:15Z]     added .gitignore
+[2027-01-01T11:40:15Z]     committed
+[2027-01-01T11:40:16Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/claim-kind.git/' not found
+[2027-01-01T11:40:16Z]     push FAILED
+[2027-01-01T11:40:17Z]     NOT VERIFIED http=403 remote_sha= local_sha=9b781a9154f2994571dd459974968357dfb6782b
+[2027-01-01T11:40:17Z] --- disagree-keep (name=disagree-keep)
+[2027-01-01T11:40:17Z]     added .gitignore
+[2027-01-01T11:40:17Z]     committed
+[2027-01-01T11:40:17Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/disagree-keep.git/' not found
+[2027-01-01T11:40:17Z]     push FAILED
+[2027-01-01T11:40:18Z]     NOT VERIFIED http=403 remote_sha= local_sha=f9c80a98a5a342e7abaa03f3ccbfc5c9fe167702
+[2027-01-01T11:40:18Z] --- dual-surprise (name=dual-surprise)
+[2027-01-01T11:40:18Z]     added .gitignore
+[2027-01-01T11:40:18Z]     committed
+[2027-01-01T11:40:18Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/dual-surprise.git/' not found
+[2027-01-01T11:40:19Z]     push FAILED
+[2027-01-01T11:40:19Z]     NOT VERIFIED http=403 remote_sha= local_sha=37fd1f645ec498f737fb714382406afde13107c6
+[2027-01-01T11:40:19Z] --- error-demand (name=error-demand)
+[2027-01-01T11:40:19Z]     committed
+[2027-01-01T11:40:20Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/error-demand.git/' not found
+[2027-01-01T11:40:20Z]     push FAILED
+[2027-01-01T11:40:21Z]     NOT VERIFIED http=403 remote_sha= local_sha=1b1aa45fbae4e4f8ce245f7738c0d2f616004a60
+[2027-01-01T11:40:21Z] --- gsa-void (name=gsa-void)
+[2027-01-01T11:40:21Z]     committed
+[2027-01-01T11:40:21Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/gsa-void.git/' not found
+[2027-01-01T11:40:21Z]     push FAILED
+[2027-01-01T11:40:22Z]     NOT VERIFIED http=403 remote_sha= local_sha=966fa505715b6c1cce3965b0f21cb3dd5510e655
+[2027-01-01T11:40:22Z] --- gsv-group (name=gsv-group)
+[2027-01-01T11:40:22Z]     committed
+[2027-01-01T11:40:22Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/gsv-group.git/' not found
+[2027-01-01T11:40:23Z]     push FAILED
+[2027-01-01T11:40:23Z]     NOT VERIFIED http=403 remote_sha= local_sha=a1dd171630fee2ca9fb1acea5feb67cd26920b33
+[2027-01-01T11:40:24Z] --- heading-kind (name=heading-kind)
+[2027-01-01T11:40:24Z]     committed
+[2027-01-01T11:40:24Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/heading-kind.git/' not found
+[2027-01-01T11:40:24Z]     push FAILED
+[2027-01-01T11:40:25Z]     NOT VERIFIED http=403 remote_sha= local_sha=89e10df2b7db7bf467d121d73fb700ae2c9f300a
+[2027-01-01T11:40:25Z] --- key-lines (name=key-lines)
+[2027-01-01T11:40:25Z]     committed
+[2027-01-01T11:40:25Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/key-lines.git/' not found
+[2027-01-01T11:40:26Z]     push FAILED
+[2027-01-01T11:40:26Z]     NOT VERIFIED http=403 remote_sha= local_sha=2130ed6a82fcc0e7510415c1e1dccb7d286f8021
+[2027-01-01T11:40:26Z] --- layout-receipt (name=layout-receipt)
+[2027-01-01T11:40:26Z]     committed
+[2027-01-01T11:40:26Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/layout-receipt.git/' not found
+[2027-01-01T11:40:27Z]     push FAILED
+[2027-01-01T11:40:29Z]     NOT VERIFIED http=403 remote_sha= local_sha=e29642d9c8620e5de21b3fcd84e96cef51ec6ce7
+[2027-01-01T11:40:29Z] --- mean-refuse (name=mean-refuse)
+[2027-01-01T11:40:29Z]     added .gitignore
+[2027-01-01T11:40:29Z]     committed
+[2027-01-01T11:40:29Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/mean-refuse.git/' not found
+[2027-01-01T11:40:30Z]     push FAILED
+[2027-01-01T11:40:31Z]     NOT VERIFIED http=403 remote_sha= local_sha=2891c8dc1375b19c03200e171e5750abba78e77b
+[2027-01-01T11:40:31Z] --- nmea-hdm (name=nmea-hdm)
+[2027-01-01T11:40:31Z]     committed
+[2027-01-01T11:40:32Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/nmea-hdm.git/' not found
+[2027-01-01T11:40:32Z]     push FAILED
+[2027-01-01T11:40:33Z]     NOT VERIFIED http=403 remote_sha= local_sha=094a71c762dcccb765e431624ee272f0ce0ff703
+[2027-01-01T11:40:33Z] --- nmea-rot (name=nmea-rot)
+[2027-01-01T11:40:33Z]     committed
+[2027-01-01T11:40:34Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/nmea-rot.git/' not found
+[2027-01-01T11:40:35Z]     push FAILED
+[2027-01-01T11:40:35Z]     NOT VERIFIED http=403 remote_sha= local_sha=63cd6cb54b6be1130221682109f104cd62b88b84
+[2027-01-01T11:40:35Z] --- nmea-rsa (name=nmea-rsa)
+[2027-01-01T11:40:35Z]     committed
+[2027-01-01T11:40:35Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/nmea-rsa.git/' not found
+[2027-01-01T11:40:36Z]     push FAILED
+[2027-01-01T11:40:37Z]     NOT VERIFIED http=403 remote_sha= local_sha=be3816db19ee254160e1d84cfd3223a7eab8f760
+[2027-01-01T11:40:37Z] --- nmea-vbw (name=nmea-vbw)
+[2027-01-01T11:40:37Z]     committed
+[2027-01-01T11:40:37Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/nmea-vbw.git/' not found
+[2027-01-01T11:40:37Z]     push FAILED
+[2027-01-01T11:40:38Z]     NOT VERIFIED http=403 remote_sha= local_sha=c14cea782f22dd036c92e1495b1f823e361b45ae
+[2027-01-01T11:40:38Z] --- pass-scope (name=pass-scope)
+[2027-01-01T11:40:38Z]     committed
+[2027-01-01T11:40:38Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/pass-scope.git/' not found
+[2027-01-01T11:40:39Z]     push FAILED
+[2027-01-01T11:40:39Z]     NOT VERIFIED http=403 remote_sha= local_sha=bccf96df34d50525f9cbffe41ff216d436d7898c
+[2027-01-01T11:40:39Z] --- scale-sense (name=scale-sense)
+[2027-01-01T11:40:39Z]     committed
+[2027-01-01T11:40:40Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/scale-sense.git/' not found
+[2027-01-01T11:40:40Z]     push FAILED
+[2027-01-01T11:40:41Z]     NOT VERIFIED http=403 remote_sha= local_sha=6b51d2e6bd7a14aff9a36358cdb32375e77064d2
+[2027-01-01T11:40:41Z] --- snap-receipt (name=snap-receipt)
+[2027-01-01T11:40:41Z]     committed
+[2027-01-01T11:40:41Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/snap-receipt.git/' not found
+[2027-01-01T11:40:41Z]     push FAILED
+[2027-01-01T11:40:42Z]     NOT VERIFIED http=403 remote_sha= local_sha=37f60100eea4371261c2f0e0deae56c6297ae12b
+[2027-01-01T11:40:42Z] --- speed-kind (name=speed-kind)
+[2027-01-01T11:40:42Z]     committed
+[2027-01-01T11:40:42Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/speed-kind.git/' not found
+[2027-01-01T11:40:43Z]     push FAILED
+[2027-01-01T11:40:44Z]     NOT VERIFIED http=403 remote_sha= local_sha=e904a807034ace72106f697cd435622c03748571
+[2027-01-01T11:40:44Z] --- tminus-refine (name=tminus-refine)
+[2027-01-01T11:40:44Z]     committed
+[2027-01-01T11:40:44Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/tminus-refine.git/' not found
+[2027-01-01T11:40:44Z]     push FAILED
+[2027-01-01T11:40:45Z]     NOT VERIFIED http=403 remote_sha= local_sha=3d16ecb7909645d8499354413c00ef14baec9af3
+[2027-01-01T11:40:45Z] --- view-axes (name=view-axes)
+[2027-01-01T11:40:45Z]     committed
+[2027-01-01T11:40:45Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/view-axes.git/' not found
+[2027-01-01T11:40:46Z]     push FAILED
+[2027-01-01T11:40:47Z]     NOT VERIFIED http=403 remote_sha= local_sha=2043e0c074aabe169a2361b1f489870da968c435
+[2027-01-01T11:40:47Z] --- wire-letter (name=wire-letter)
+[2027-01-01T11:40:47Z]     committed
+[2027-01-01T11:40:47Z]     repo already exists (http 403)
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/wire-letter.git/' not found
+[2027-01-01T11:40:47Z]     push FAILED
+[2027-01-01T11:40:48Z]     NOT VERIFIED http=403 remote_sha= local_sha=ff08fc1dec793789546aa08227d0144f6a56b566
+[2027-01-01T11:40:48Z] === done ===
+[2027-01-01T11:41:00Z] --- act-replay (name=act-replay)
+[2027-01-01T11:41:00Z]     nothing to commit
+[2027-01-01T11:41:00Z]     repo already exists (http 1520470004)
+[2027-01-01T11:41:02Z]     VERIFIED repo=200 remote_sha=7a4e63c432393f1857339e318e931a9ea15cfbd1
+[2027-01-01T11:41:02Z] --- axis-echogram (name=axis-echogram)
+[2027-01-01T11:41:02Z]     nothing to commit
+[2027-01-01T11:41:03Z]     repo already exists (http 1519844790)
+[2027-01-01T11:41:04Z]     VERIFIED repo=200 remote_sha=8f276a4e70b2e219e8cf0a1eed613e99abfaec48
+[2027-01-01T11:41:04Z] --- axis-sheet (name=axis-sheet)
+[2027-01-01T11:41:04Z]     nothing to commit
+[2027-01-01T11:41:05Z]     repo already exists (http 1519844900)
+[2027-01-01T11:41:06Z]     VERIFIED repo=200 remote_sha=44592fd81f40ec94154b98b85c2d04ba24640399
+[2027-01-01T11:41:06Z] --- call-card (name=call-card)
+[2027-01-01T11:41:06Z]     nothing to commit
+[2027-01-01T11:41:07Z]     repo already exists (http 1520470169)
+[2027-01-01T11:41:09Z]     VERIFIED repo=200 remote_sha=12e538a4eacecca7a1d57f0067f4450e57d39b6f
+[2027-01-01T11:41:09Z] --- cell-shift (name=cell-shift)
+[2027-01-01T11:41:09Z]     nothing to commit
+[2027-01-01T11:41:09Z]     repo already exists (http 1520470255)
+[2027-01-01T11:41:11Z]     VERIFIED repo=200 remote_sha=071716739bcc37543d172ffcad027ac78f5326ff
+[2027-01-01T11:41:11Z] --- claim-kind (name=claim-kind)
+[2027-01-01T11:41:11Z]     nothing to commit
+[2027-01-01T11:41:11Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/claim-kind.git/' not found
+[2027-01-01T11:41:12Z]     push FAILED
+[2027-01-01T11:41:12Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=9b781a9154f2994571dd459974968357dfb6782b
+[2027-01-01T11:41:13Z] --- disagree-keep (name=disagree-keep)
+[2027-01-01T11:41:13Z]     nothing to commit
+[2027-01-01T11:41:13Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/disagree-keep.git/' not found
+[2027-01-01T11:41:13Z]     push FAILED
+[2027-01-01T11:41:14Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=f9c80a98a5a342e7abaa03f3ccbfc5c9fe167702
+[2027-01-01T11:41:14Z] --- dual-surprise (name=dual-surprise)
+[2027-01-01T11:41:14Z]     nothing to commit
+[2027-01-01T11:41:15Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/dual-surprise.git/' not found
+[2027-01-01T11:41:15Z]     push FAILED
+[2027-01-01T11:41:16Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=37fd1f645ec498f737fb714382406afde13107c6
+[2027-01-01T11:41:16Z] --- error-demand (name=error-demand)
+[2027-01-01T11:41:16Z]     nothing to commit
+[2027-01-01T11:41:16Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/error-demand.git/' not found
+[2027-01-01T11:41:17Z]     push FAILED
+[2027-01-01T11:41:18Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=1b1aa45fbae4e4f8ce245f7738c0d2f616004a60
+[2027-01-01T11:41:18Z] --- gsa-void (name=gsa-void)
+[2027-01-01T11:41:18Z]     nothing to commit
+[2027-01-01T11:41:18Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/gsa-void.git/' not found
+[2027-01-01T11:41:19Z]     push FAILED
+[2027-01-01T11:41:20Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=966fa505715b6c1cce3965b0f21cb3dd5510e655
+[2027-01-01T11:41:20Z] --- gsv-group (name=gsv-group)
+[2027-01-01T11:41:20Z]     nothing to commit
+[2027-01-01T11:41:20Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/gsv-group.git/' not found
+[2027-01-01T11:41:20Z]     push FAILED
+[2027-01-01T11:41:21Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=a1dd171630fee2ca9fb1acea5feb67cd26920b33
+[2027-01-01T11:41:21Z] --- heading-kind (name=heading-kind)
+[2027-01-01T11:41:21Z]     nothing to commit
+[2027-01-01T11:41:22Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/heading-kind.git/' not found
+[2027-01-01T11:41:22Z]     push FAILED
+[2027-01-01T11:41:23Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=89e10df2b7db7bf467d121d73fb700ae2c9f300a
+[2027-01-01T11:41:23Z] --- key-lines (name=key-lines)
+[2027-01-01T11:41:23Z]     nothing to commit
+[2027-01-01T11:41:23Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/key-lines.git/' not found
+[2027-01-01T11:41:24Z]     push FAILED
+[2027-01-01T11:41:25Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=2130ed6a82fcc0e7510415c1e1dccb7d286f8021
+[2027-01-01T11:41:25Z] --- layout-receipt (name=layout-receipt)
+[2027-01-01T11:41:25Z]     nothing to commit
+[2027-01-01T11:41:25Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/layout-receipt.git/' not found
+[2027-01-01T11:41:26Z]     push FAILED
+[2027-01-01T11:41:26Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=e29642d9c8620e5de21b3fcd84e96cef51ec6ce7
+[2027-01-01T11:41:26Z] --- mean-refuse (name=mean-refuse)
+[2027-01-01T11:41:26Z]     nothing to commit
+[2027-01-01T11:41:27Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/mean-refuse.git/' not found
+[2027-01-01T11:41:27Z]     push FAILED
+[2027-01-01T11:41:28Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=2891c8dc1375b19c03200e171e5750abba78e77b
+[2027-01-01T11:41:28Z] --- nmea-hdm (name=nmea-hdm)
+[2027-01-01T11:41:28Z]     nothing to commit
+[2027-01-01T11:41:28Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/nmea-hdm.git/' not found
+[2027-01-01T11:41:29Z]     push FAILED
+[2027-01-01T11:41:30Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=094a71c762dcccb765e431624ee272f0ce0ff703
+[2027-01-01T11:41:30Z] --- nmea-rot (name=nmea-rot)
+[2027-01-01T11:41:30Z]     nothing to commit
+[2027-01-01T11:41:30Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/nmea-rot.git/' not found
+[2027-01-01T11:41:31Z]     push FAILED
+[2027-01-01T11:41:31Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=63cd6cb54b6be1130221682109f104cd62b88b84
+[2027-01-01T11:41:31Z] --- nmea-rsa (name=nmea-rsa)
+[2027-01-01T11:41:31Z]     nothing to commit
+[2027-01-01T11:41:32Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/nmea-rsa.git/' not found
+[2027-01-01T11:41:32Z]     push FAILED
+[2027-01-01T11:41:33Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=be3816db19ee254160e1d84cfd3223a7eab8f760
+[2027-01-01T11:41:33Z] --- nmea-vbw (name=nmea-vbw)
+[2027-01-01T11:41:33Z]     nothing to commit
+[2027-01-01T11:41:34Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/nmea-vbw.git/' not found
+[2027-01-01T11:41:34Z]     push FAILED
+[2027-01-01T11:41:35Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=c14cea782f22dd036c92e1495b1f823e361b45ae
+[2027-01-01T11:41:35Z] --- pass-scope (name=pass-scope)
+[2027-01-01T11:41:35Z]     nothing to commit
+[2027-01-01T11:41:35Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/pass-scope.git/' not found
+[2027-01-01T11:41:36Z]     push FAILED
+[2027-01-01T11:41:37Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=bccf96df34d50525f9cbffe41ff216d436d7898c
+[2027-01-01T11:41:37Z] --- scale-sense (name=scale-sense)
+[2027-01-01T11:41:37Z]     nothing to commit
+[2027-01-01T11:41:37Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/scale-sense.git/' not found
+[2027-01-01T11:41:38Z]     push FAILED
+[2027-01-01T11:41:38Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=6b51d2e6bd7a14aff9a36358cdb32375e77064d2
+[2027-01-01T11:41:38Z] --- snap-receipt (name=snap-receipt)
+[2027-01-01T11:41:38Z]     nothing to commit
+[2027-01-01T11:41:39Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/snap-receipt.git/' not found
+[2027-01-01T11:41:39Z]     push FAILED
+[2027-01-01T11:41:40Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=37f60100eea4371261c2f0e0deae56c6297ae12b
+[2027-01-01T11:41:40Z] --- speed-kind (name=speed-kind)
+[2027-01-01T11:41:40Z]     nothing to commit
+[2027-01-01T11:41:41Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/speed-kind.git/' not found
+[2027-01-01T11:41:41Z]     push FAILED
+[2027-01-01T11:41:42Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=e904a807034ace72106f697cd435622c03748571
+[2027-01-01T11:41:42Z] --- tminus-refine (name=tminus-refine)
+[2027-01-01T11:41:42Z]     nothing to commit
+[2027-01-01T11:41:42Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/tminus-refine.git/' not found
+[2027-01-01T11:41:43Z]     push FAILED
+[2027-01-01T11:41:44Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=3d16ecb7909645d8499354413c00ef14baec9af3
+[2027-01-01T11:41:44Z] --- view-axes (name=view-axes)
+[2027-01-01T11:41:44Z]     nothing to commit
+[2027-01-01T11:41:44Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/view-axes.git/' not found
+[2027-01-01T11:41:44Z]     push FAILED
+[2027-01-01T11:41:45Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=2043e0c074aabe169a2361b1f489870da968c435
+[2027-01-01T11:41:45Z] --- wire-letter (name=wire-letter)
+[2027-01-01T11:41:45Z]     nothing to commit
+[2027-01-01T11:41:46Z]     repo already exists (http {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"})
+remote: Repository not found.
+fatal: repository 'https://github.com/SuperInstance/wire-letter.git/' not found
+[2027-01-01T11:41:46Z]     push FAILED
+[2027-01-01T11:41:47Z]     NOT VERIFIED repo_id={"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"} remote_sha= local_sha=ff08fc1dec793789546aa08227d0144f6a56b566
+[2027-01-01T11:41:47Z] === done ===
+[2027-01-01T11:42:38Z] --- act-replay (name=act-replay)
+[2027-01-01T11:42:38Z]     nothing to commit
+[2027-01-01T11:42:38Z]     repo already exists (id 1520470004)
+[2027-01-01T11:42:40Z]     VERIFIED repo=200 remote_sha=7a4e63c432393f1857339e318e931a9ea15cfbd1
+[2027-01-01T11:42:40Z] --- axis-echogram (name=axis-echogram)
+[2027-01-01T11:42:40Z]     nothing to commit
+[2027-01-01T11:42:40Z]     repo already exists (id 1519844790)
+[2027-01-01T11:42:42Z]     VERIFIED repo=200 remote_sha=8f276a4e70b2e219e8cf0a1eed613e99abfaec48
+[2027-01-01T11:42:42Z] --- axis-sheet (name=axis-sheet)
+[2027-01-01T11:42:42Z]     nothing to commit
+[2027-01-01T11:42:43Z]     repo already exists (id 1519844900)
+[2027-01-01T11:42:44Z]     VERIFIED repo=200 remote_sha=44592fd81f40ec94154b98b85c2d04ba24640399
+[2027-01-01T11:42:44Z] --- call-card (name=call-card)
+[2027-01-01T11:42:44Z]     nothing to commit
+[2027-01-01T11:42:45Z]     repo already exists (id 1520470169)
+[2027-01-01T11:42:46Z]     VERIFIED repo=200 remote_sha=12e538a4eacecca7a1d57f0067f4450e57d39b6f
+[2027-01-01T11:42:46Z] --- cell-shift (name=cell-shift)
+[2027-01-01T11:42:46Z]     nothing to commit
+[2027-01-01T11:42:47Z]     repo already exists (id 1520470255)
+[2027-01-01T11:42:48Z]     VERIFIED repo=200 remote_sha=071716739bcc37543d172ffcad027ac78f5326ff
+[2027-01-01T11:42:48Z] --- claim-kind (name=claim-kind)
+[2027-01-01T11:42:48Z]     nothing to commit
+https://github.com/SuperInstance/claim-kind
+X Unable to add remote "origin"
+[2027-01-01T11:42:53Z]     created repo (gh exit 1)
+[2027-01-01T11:42:55Z]     VERIFIED repo=200 remote_sha=9b781a9154f2994571dd459974968357dfb6782b
+[2027-01-01T11:42:55Z] --- disagree-keep (name=disagree-keep)
+[2027-01-01T11:42:55Z]     nothing to commit
+https://github.com/SuperInstance/disagree-keep
+X Unable to add remote "origin"
+[2027-01-01T11:43:00Z]     created repo (gh exit 1)
+[2027-01-01T11:43:02Z]     VERIFIED repo=200 remote_sha=f9c80a98a5a342e7abaa03f3ccbfc5c9fe167702
+[2027-01-01T11:43:02Z] --- dual-surprise (name=dual-surprise)
+[2027-01-01T11:43:02Z]     nothing to commit
+https://github.com/SuperInstance/dual-surprise
+X Unable to add remote "origin"
+[2027-01-01T11:43:07Z]     created repo (gh exit 1)
+[2027-01-01T11:43:09Z]     VERIFIED repo=200 remote_sha=37fd1f645ec498f737fb714382406afde13107c6
+[2027-01-01T11:43:09Z] --- error-demand (name=error-demand)
+[2027-01-01T11:43:09Z]     nothing to commit
+https://github.com/SuperInstance/error-demand
+X Unable to add remote "origin"
+[2027-01-01T11:43:14Z]     created repo (gh exit 1)
+[2027-01-01T11:43:17Z]     VERIFIED repo=200 remote_sha=1b1aa45fbae4e4f8ce245f7738c0d2f616004a60
+[2027-01-01T11:43:17Z] --- gsa-void (name=gsa-void)
+[2027-01-01T11:43:17Z]     nothing to commit
+https://github.com/SuperInstance/gsa-void
+X Unable to add remote "origin"
+[2027-01-01T11:43:21Z]     created repo (gh exit 1)
+[2027-01-01T11:43:24Z]     VERIFIED repo=200 remote_sha=966fa505715b6c1cce3965b0f21cb3dd5510e655
+[2027-01-01T11:43:24Z] --- gsv-group (name=gsv-group)
+[2027-01-01T11:43:24Z]     nothing to commit
+https://github.com/SuperInstance/gsv-group
+X Unable to add remote "origin"
+[2027-01-01T11:43:29Z]     created repo (gh exit 1)
+[2027-01-01T11:43:31Z]     VERIFIED repo=200 remote_sha=a1dd171630fee2ca9fb1acea5feb67cd26920b33
+[2027-01-01T11:43:31Z] --- heading-kind (name=heading-kind)
+[2027-01-01T11:43:31Z]     nothing to commit
+https://github.com/SuperInstance/heading-kind
+X Unable to add remote "origin"
+[2027-01-01T11:43:36Z]     created repo (gh exit 1)
+[2027-01-01T11:43:38Z]     VERIFIED repo=200 remote_sha=89e10df2b7db7bf467d121d73fb700ae2c9f300a
+[2027-01-01T11:43:38Z] --- key-lines (name=key-lines)
+[2027-01-01T11:43:38Z]     nothing to commit
+https://github.com/SuperInstance/key-lines
+X Unable to add remote "origin"
+[2027-01-01T11:43:42Z]     created repo (gh exit 1)
+[2027-01-01T11:43:45Z]     VERIFIED repo=200 remote_sha=2130ed6a82fcc0e7510415c1e1dccb7d286f8021
+[2027-01-01T11:43:45Z] --- layout-receipt (name=layout-receipt)
+[2027-01-01T11:43:45Z]     nothing to commit
+https://github.com/SuperInstance/layout-receipt
+X Unable to add remote "origin"
+[2027-01-01T11:43:49Z]     created repo (gh exit 1)
+[2027-01-01T11:43:52Z]     VERIFIED repo=200 remote_sha=e29642d9c8620e5de21b3fcd84e96cef51ec6ce7
+[2027-01-01T11:43:52Z] --- mean-refuse (name=mean-refuse)
+[2027-01-01T11:43:52Z]     nothing to commit
+https://github.com/SuperInstance/mean-refuse
+X Unable to add remote "origin"
+[2027-01-01T11:43:56Z]     created repo (gh exit 1)
+[2027-01-01T11:43:59Z]     VERIFIED repo=200 remote_sha=2891c8dc1375b19c03200e171e5750abba78e77b
+[2027-01-01T11:43:59Z] --- nmea-hdm (name=nmea-hdm)
+[2027-01-01T11:43:59Z]     nothing to commit
+https://github.com/SuperInstance/nmea-hdm
+X Unable to add remote "origin"
+[2027-01-01T11:44:04Z]     created repo (gh exit 1)
+[2027-01-01T11:44:06Z]     VERIFIED repo=200 remote_sha=094a71c762dcccb765e431624ee272f0ce0ff703
+[2027-01-01T11:44:06Z] --- nmea-rot (name=nmea-rot)
+[2027-01-01T11:44:06Z]     nothing to commit
+https://github.com/SuperInstance/nmea-rot
+X Unable to add remote "origin"
+[2027-01-01T11:44:11Z]     created repo (gh exit 1)
+[2027-01-01T11:44:13Z]     VERIFIED repo=200 remote_sha=63cd6cb54b6be1130221682109f104cd62b88b84
+[2027-01-01T11:44:13Z] --- nmea-rsa (name=nmea-rsa)
+[2027-01-01T11:44:13Z]     nothing to commit
+https://github.com/SuperInstance/nmea-rsa
+X Unable to add remote "origin"
+[2027-01-01T11:44:18Z]     created repo (gh exit 1)
+[2027-01-01T11:44:21Z]     VERIFIED repo=200 remote_sha=be3816db19ee254160e1d84cfd3223a7eab8f760
+[2027-01-01T11:44:21Z] --- nmea-vbw (name=nmea-vbw)
+[2027-01-01T11:44:21Z]     nothing to commit
+https://github.com/SuperInstance/nmea-vbw
+X Unable to add remote "origin"
+[2027-01-01T11:44:30Z]     created repo (gh exit 1)
+[2027-01-01T11:44:32Z]     VERIFIED repo=200 remote_sha=c14cea782f22dd036c92e1495b1f823e361b45ae
+[2027-01-01T11:44:32Z] --- pass-scope (name=pass-scope)
+[2027-01-01T11:44:32Z]     nothing to commit
+https://github.com/SuperInstance/pass-scope
+X Unable to add remote "origin"
+[2027-01-01T11:44:37Z]     created repo (gh exit 1)
+[2027-01-01T11:44:39Z]     VERIFIED repo=200 remote_sha=bccf96df34d50525f9cbffe41ff216d436d7898c
+[2027-01-01T11:44:39Z] --- scale-sense (name=scale-sense)
+[2027-01-01T11:44:39Z]     nothing to commit
+https://github.com/SuperInstance/scale-sense
+X Unable to add remote "origin"
+[2027-01-01T11:44:44Z]     created repo (gh exit 1)
+[2027-01-01T11:44:46Z]     VERIFIED repo=200 remote_sha=6b51d2e6bd7a14aff9a36358cdb32375e77064d2
+[2027-01-01T11:44:46Z] --- snap-receipt (name=snap-receipt)
+[2027-01-01T11:44:46Z]     nothing to commit
+https://github.com/SuperInstance/snap-receipt
+X Unable to add remote "origin"
+[2027-01-01T11:44:51Z]     created repo (gh exit 1)
+[2027-01-01T11:44:53Z]     VERIFIED repo=200 remote_sha=37f60100eea4371261c2f0e0deae56c6297ae12b
+[2027-01-01T11:44:53Z] --- speed-kind (name=speed-kind)
+[2027-01-01T11:44:53Z]     nothing to commit
+https://github.com/SuperInstance/speed-kind
+X Unable to add remote "origin"
+[2027-01-01T11:44:58Z]     created repo (gh exit 1)
+[2027-01-01T11:45:00Z]     VERIFIED repo=200 remote_sha=e904a807034ace72106f697cd435622c03748571
+[2027-01-01T11:45:00Z] --- tminus-refine (name=tminus-refine)
+[2027-01-01T11:45:00Z]     nothing to commit
+https://github.com/SuperInstance/tminus-refine
+X Unable to add remote "origin"
+[2027-01-01T11:45:06Z]     created repo (gh exit 1)
+[2027-01-01T11:45:08Z]     VERIFIED repo=200 remote_sha=3d16ecb7909645d8499354413c00ef14baec9af3
+[2027-01-01T11:45:08Z] --- view-axes (name=view-axes)
+[2027-01-01T11:45:08Z]     nothing to commit
+https://github.com/SuperInstance/view-axes
+X Unable to add remote "origin"
+[2027-01-01T11:45:12Z]     created repo (gh exit 1)
+[2027-01-01T11:45:15Z]     VERIFIED repo=200 remote_sha=2043e0c074aabe169a2361b1f489870da968c435
+[2027-01-01T11:45:15Z] --- wire-letter (name=wire-letter)
+[2027-01-01T11:45:15Z]     nothing to commit
+https://github.com/SuperInstance/wire-letter
+X Unable to add remote "origin"
+[2027-01-01T11:45:19Z]     created repo (gh exit 1)
+[2027-01-01T11:45:22Z]     VERIFIED repo=200 remote_sha=ff08fc1dec793789546aa08227d0144f6a56b566
+[2027-01-01T11:45:22Z] === done ===
