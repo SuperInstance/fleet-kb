@@ -1,0 +1,9 @@
+# generated 2027-01-01T12:28:19Z -- cargo publish -p axis-sheet --dry-run (dir /home/caseydigennaro/groksetup/axis-sheet)
+    Updating crates.io index
+   Packaging axis-sheet v0.1.0 (/home/caseydigennaro/groksetup/axis-sheet)
+    Packaged 14 files, 48.1KiB (14.1KiB compressed)
+   Verifying axis-sheet v0.1.0 (/home/caseydigennaro/groksetup/axis-sheet)
+   Compiling axis-sheet v0.1.0 (/home/caseydigennaro/groksetup/axis-sheet/target/package/axis-sheet-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.38s
+   Uploading axis-sheet v0.1.0 (/home/caseydigennaro/groksetup/axis-sheet)
+warning: aborting upload due to dry run

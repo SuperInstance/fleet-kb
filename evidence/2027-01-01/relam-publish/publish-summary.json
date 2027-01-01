@@ -1,0 +1,37 @@
+{
+  "generated": "2027-01-01T12:28:13Z",
+  "summary": [
+    {
+      "crate": "relam-entropy",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "relam-transfer",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "relam-capacity",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    },
+    {
+      "crate": "relam-ks",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    }
+  ]
+}

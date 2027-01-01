@@ -359,6 +359,26 @@ by anything. The lane got through five before it died.
 > numbers, and decides the bridge's shape); the bridge interface is fixed now as a **64-byte
 > integer record in a file** (no PyO3, no ring buffer) so it needs no rework later. A lane is
 > building the first crate now: `flux-trace`.
+>
+> **AMENDED 2027-01-01T12:35Z — `flux-trace` IS BUILT, AND ROOT WROTE THE REPORT THE LANE DID NOT.**
+> `SuperInstance/flux-geometry` created; **PR #1 OPEN, NOT merged**, branch `feat/flux-trace`,
+> head `59125811`, **CI run `53137704919`** — `lint`, `msrv`, `test` and `zero-dep-law` all
+> **success**. **Zero runtime dependencies**, **33 tests** across five files, categories
+> `compilers` / `data-structures` / `development-tools` all valid against the captured 58-slug
+> list. The **class map is generated from both upstream ISA files, not written from memory**, and
+> the source carries the **blob sha256 of each upstream file** it was generated from (flux-core
+> Rust, 40 opcodes, `b59a0a32…`; flux-runtime System B, 256 slots — 247 defined, 9 explicitly
+> reserved, `c262d4d0…`) — that receipt is the staleness trigger. `ClassStatus::Unmapped` with
+> **counted warnings** means no byte can silently become `Other`, and a dialect mismatch is
+> **rejected**, not reinterpreted.
+>
+> **THE LANE FINISHED WITHOUT WRITING ITS REPORT**, so root wrote it from the artifacts:
+> `~/fleet-handoff/reports/flux-geometry.md`. **The limit worth knowing: no test parses a REAL
+> captured trace** — the FluxTracer tests feed a hand-written JSON fixture that mirrors the
+> tracer's schema. The schema is right (it was written against the tracer's source), but a
+> first real capture from a live FLUX runtime is the next piece of work and may find field
+> mismatches the fixture cannot. `flux-trace` is still **FREE** on crates.io — root owns the
+> window, and publishing it is what unblocks `flux-exec-sheaf`.
 - Proposed: repo `SuperInstance/flux-geometry`, five zero-dep crates
   (`flux-trace` → `flux-exec-sheaf` → `flux-holonomy` → `flux-obstruction` → `flux-mutate`),
   published at ~610-second spacing.
