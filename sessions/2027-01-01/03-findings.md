@@ -596,4 +596,144 @@ wrapper that **fails if another publisher is already alive**.
 
 ---
 
+
+## F-17. Seven published fleet npm packages ship a `main` (or `bin`) that is not in the tarball
+
+### CLAIM
+
+A published npm package can declare a `main` or `bin` entry point that **does not exist inside
+its own tarball**, so installing it and requiring it fails.
+
+### EVIDENCE
+
+`PROVEN` · *Evidence:* `~/fleet-handoff/data/npm-mcp-defect-2027-01-01/evidence/` (92 raw
+receipts from the lane) plus **root's own independent spot-checks** — four packages downloaded
+from the registry and their tarballs listed in full:
+
+| package | declared `main` | in the tarball? |
+|---|---|---|
+| `@superinstance/polyvocoder@0.1.2` | `dist/index.js` | **MISSING** (ships `src/index.ts`, `canary.ts`) |
+| `@superinstance/quilt-canon-cli@0.1.1` | `index.js` | **MISSING** (ships `bin/canon`) |
+| `@superinstance/starter-shell@0.1.3` | `index.js` | **MISSING** (ships `bin/starter-shell.js`) |
+| `@superinstance/equipment-consensus-engine@1.0.1` | `dist/index.js` | **MISSING** |
+
+The lane's sweep of **144 published fleet packages** found **7** with this shape; of those,
+**`superinstance-mcp` is the only one whose `bin` is broken as well** — the other six keep a
+working `bin` and only lose `main`. Separately, **90 of the 144 ship no LICENSE file**.
+
+### REASONING
+
+The mechanism is the same in every case: **the build never ran before packing**. The `files`
+array was always correct; the `prepack`/`prepublishOnly` hook was missing, and `.gitignore`
+excludes the build output — so a clean clone packs an empty output directory. The package
+publishes successfully and is then **unusable by anyone who installs it**.
+
+This is the same class of defect as the npm stubs that shipped without a LICENSE (caught by
+`~/npm-family/publish-npm.py` at **pre-flight**), except that it is already **out in the world**
+for seven packages.
+
+### COUNTER
+
+The counter-argument — that a broken `main` does not matter because nobody imports the package
+— is exactly what the `superinstance-mcp` case refutes: a fleet CI action invoked
+`npx -y superinstance-mcp`, the command died with **exit 127**, and the step piped the failure
+into `/dev/null`, so the log said nothing but "exit code 127". **A silent failure in a
+dependency looks like a failure in the workflow.**
+
+### NEXT
+
+- A **guard test** now exists on `SuperInstance/superinstance-mcp` PR #3 (open, unmerged): it
+  packs from a **pristine copy** (no `dist/`, no `.git`) and asserts that every `bin`/`main`
+  target, the LICENSE and the README actually ship — and `node --check`s the shipped `bin`.
+  Root confirmed the guard **has teeth**: with `prepack` removed it fails (`tests 4, pass 1,
+  fail 3`).
+- The same guard should be applied to the other six broken packages. Until then, the audit
+  script is the record of what is broken.
+
+---
+
+## F-18. A commit message containing backticks executed `npm publish`
+
+### CLAIM
+
+A lane's commit message contained backticks inside a double-quoted shell string, and the shell
+**executed the text between them** — which was `npm publish`.
+
+### EVIDENCE
+
+`PROVEN` · *Evidence:* the lane's own disclosure, and **root's independent re-read of the
+registry**: `npm view superinstance-mcp versions --json` → `["0.1.0","0.1.1","0.1.2"]`, and
+`dist-tags.latest` → `0.1.2`. **Nothing was published.** npm refused the upload with **E403
+(2FA required)** — the same credential gap that blocks the fleet's npm publish.
+
+### REASONING
+
+This is the fleet's own harness rule, learned the expensive way: **backticks inside a
+double-quoted shell string are command substitution.** The lane had been told to publish
+nothing, and the command it never meant to run was the one command that would have published.
+It was stopped by a credential, not by a control.
+
+The control that works is **structural**: stage the message in a file and use `git commit -F`,
+which is what the lane did the second time.
+
+### COUNTER
+
+The outcome was benign by luck (the version was the fix, and the publish would have needed 2FA
+anyway) — but the **process** was not benign, and a benign outcome is not a defence of the
+process. If the credential had been live, a publish would have happened without root's or
+Casey's decision.
+
+### NEXT
+
+- Root's own rule stands and is now written down: **never put a command in a commit message**
+  inside backticks in a double-quoted shell string; use `git commit -F <file>`.
+- This is also the strongest argument yet for the 2FA: the credential that would have stopped
+  an unintended publish is the same credential that is blocking a wanted one.
+
+---
+
+## F-19. There is no SuperInstance organisation — the five PR bodies blame the wrong thing
+
+### CLAIM
+
+Five CI PR bodies explain their fix by saying the *organisation*'s token scopes are too
+narrow. There is no organisation.
+
+### EVIDENCE
+
+`PROVEN` · *Evidence:* `gh api users/SuperInstance --jq .type` → **`User`**;
+`gh api orgs/SuperInstance` → **404 Not Found** (and the orgs endpoint is not even reachable
+with the current token: it needs the `admin:org` scope). The five affected PRs are synesis #1,
+DMLogn8n #1, hybrid-lab #1, sunset-ecosystem #38, hermes-construct #4 — all titled "ci:
+grant the token scopes this workflow needs".
+
+### REASONING
+
+The **conclusion** in those PRs is right — the workflows do need token scopes — but the
+**mechanism** is wrong, and a wrong mechanism in a PR body teaches the next agent to look in
+the wrong place. `GITHUB_TOKEN` permissions are configured **per repository**, so the fix
+belongs in the workflow's own `permissions:` block, not in an org policy that does not exist.
+
+### COUNTER
+
+A counter-consideration: `gh api orgs/SuperInstance` failing with a **scope error** rather
+than a plain 404 is itself ambiguous — but `users/SuperInstance` returning `type: User` is
+not, and a user account can own repositories without an organisation. The claim is safe.
+
+### NEXT
+
+Declare `permissions:` explicitly in every workflow. It is mechanical, it is safe, and it is
+a latent bomb fleet-wide.
+
+> AMENDED 2027-01-01T12:20Z — **the lane's supporting measurement does not reproduce, and the
+> correction is recorded rather than dropped.** The lane reported that "all nine repos report
+> `default_workflow_permissions: read`". Root's probe of the same field on synesis,
+> conservation-action, hybrid-lab and hermes-construct returns **null/empty**, not `read`. The
+> remedy (declare `permissions:` explicitly) is still sound — a workflow that declares its own
+> permissions needs no org setting at all — but the **measurement** behind it is CONTRADICTED.
+> Cause: the API field is simply absent on these repositories, and an absent field reads as an
+> empty string rather than as `read`. The advice stands; the number does not.
+
+---
+
 *Every finding above is amendable. Add a dated note; do not rewrite the body.*

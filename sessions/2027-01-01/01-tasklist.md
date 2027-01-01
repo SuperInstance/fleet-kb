@@ -116,6 +116,27 @@ is not a lane finishing.** Their PRs survived; their reports did not.
 > failure into `/dev/null`, which is why the log said nothing but "exit code 127". Root
 > confirmed this by downloading the registry tarball. A follow-up lane is fixing the source
 > and adding a guard test that fails if the tarball would ship without the file `bin` points at.
+>
+> **AMENDED 2027-01-01T12:19Z — THE TRIO/QUARTET REPORT IS NOW ON DISK (721 lines), AND ITS
+> VERDICT IS SEVERAL ROOT CAUSES, NOT ONE.** `~/fleet-handoff/reports/ci-repair-trio-quartet.md`,
+> re-derived from the GitHub job logs rather than from the PR titles. **Green now:** synesis #1
+> (CI `53133792305` success), plato-deploy-policy #2 (`53129109087` success). **Still red, and
+> why:** quilt-k3s #14 (chaos CI `53134219978` — the image `ghcr.io/superinstance/quilt-agent:0.1.0`
+> is not in GHCR), DMLogn8n #1 (CodeQL v1/v2 deprecated, cache path unresolved, three test legs),
+> conservation-action #1 (exit 127 — the npm defect), hybrid-lab #1 (SQLAlchemy UUID on SQLite,
+> 89 flake8 findings), hermes-construct #4 (a real assertion failure plus a CRLF bug in
+> `fix-lockfiles`), sunset-ecosystem #38 (run `53134534641` still running — **conclusion
+> UNKNOWN**, recorded as unknown rather than guessed).
+>
+> **The highest-value single fix: declare `permissions:` explicitly in every workflow.** It is
+> mechanical, safe, and it is a latent bomb fleet-wide. **Second: publish `superinstance-mcp`
+> 0.1.3** — that is the only thing that turns `conservation-action` green; no CI configuration
+> can fix it.
+>
+> **AND A CORRECTION TO FIVE PR BODIES:** they blame "the organisation's" token scopes. **There
+> is no organisation** — `users/SuperInstance` is `type: User` and `orgs/SuperInstance` 404s — so
+> the mechanism is **per-repository**, and the fix belongs in each workflow's own `permissions:`
+> block. The conclusion was right; the mechanism was wrong. See finding F-19.
 
 > **AMENDED 2027-01-01T09:45Z — the quota returned and all four lanes were RE-DISPATCHED,**
 > resuming from the artifacts on disk rather than from the briefs:
@@ -264,6 +285,43 @@ by anything. The lane got through five before it died.
 - Six packages: `@superinstance/erised-exocortex` 0.1.0, `@superinstance/exoj` 0.1.3,
   `@superinstance/jev-garden` 0.1.0, and three unscoped name reservations at 0.0.1.
 - **Next action (Casey):** fix the 2FA. Then one command: `python3 ~/npm-family/publish-npm.py`.
+
+> **AMENDED 2027-01-01T12:18Z — THE PUBLISHED npm PACKAGES WERE BROKEN, AND THE FIX IS STAGED.**
+> The staged six are **all sound** (every `main` present, LICENSE present, README present, and
+> the three stubs now ship a LICENSE). But the **published** fleet was not: a sweep of **144
+> published fleet packages** found **SEVEN whose `main` (or `bin`) does not exist inside its own
+> tarball** — `superinstance-mcp@0.1.2`, `@superinstance/equipment-consensus-engine@1.0.1`,
+> `@superinstance/equipment-swarm-coordinator@1.0.1`, `@superinstance/polyvocoder@0.1.2`,
+> `@superinstance/cocapn-vessel@0.1.3`, `@superinstance/quilt-canon-cli@0.1.1`,
+> `@superinstance/starter-shell@0.1.3`. Root spot-checked four of them by downloading the
+> registry tarballs: **the declared `main` is missing in every one**. Separately, **90 of the 144
+> ship no LICENSE**.
+>
+> **THE CAUSE IS THE SAME IN EVERY CASE: THE BUILD NEVER RAN BEFORE PACKING.** The `files`
+> array was always right; the `prepack` hook was missing and `.gitignore` excludes the build
+> output, so a clean clone packs an empty output directory. The package publishes happily and
+> is then **unusable by anyone who installs it**.
+>
+> **THE FIX IS STAGED AND GUARDED.** `SuperInstance/superinstance-mcp` **PR #3 OPEN, NOT
+> merged**, branch `fix/guard-tarball-ships-bin`, head `7eaab37a`, **CI run `53136439784` =
+> success**. It adds `test/publish.test.mjs`, which packs from a **pristine copy** (no `dist/`,
+> no `.git`) and asserts every `bin`/`main` target, the LICENSE and the README actually ship,
+> and `node --check`s the shipped bin — **plus the same guard before `npm publish`**. Root
+> confirmed the guard **has teeth**: with `prepack` removed it fails (tests 4, pass 1, fail 3).
+> The fix is **already on `main` as 0.1.3** from an earlier merged PR — it was simply never
+> published, which is why `latest` is still broken.
+>
+> **SO THE ONE COMMAND THAT TURNS `conservation-action` GREEN IS THE 2FA, THEN
+> `npm publish` AT 0.1.3.** Risk of publishing 0.1.3 is low: 114 downloads/month, the only
+> fleet consumer is the `conservation-action` action itself, and npm publishes no dependents
+> graph — so the **public dependents count is UNKNOWN, not zero**.
+>
+> **A NEAR-MISS WORTH RECORDING:** a lane's commit message contained backticks inside a
+> double-quoted shell string, and the shell **executed the text between them** — `npm publish`.
+> It was stopped by **E403 (2FA required)**, not by a control. Root re-read the registry
+> independently: versions are still 0.1.0 / 0.1.1 / 0.1.2 and `latest` is still **0.1.2** —
+> **nothing was published.** The fix for the process is structural: stage the message in a file
+> and use `git commit -F`. See finding F-18.
 
 ---
 
