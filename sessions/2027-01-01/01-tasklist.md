@@ -80,6 +80,40 @@ by anything. The lane got through five before it died.
 | fleet-tape | **not started** | needs a slot (Ruby) |
 | qroom-client-ruby | **not started** | needs a slot (Ruby) |
 
+> **AMENDED 2027-01-01T10:15Z — SECTION C IS DONE: TEN OF TEN GATED, ALL GREEN, NOTHING
+> MERGED.** The resumed lane `bg_5beee768` closed it. All ten now carry a CI workflow and a green
+> run: fleet-cell #1, verdict-bind #1, kv-tier #1, attempt-complete #2, consensus-watch #1,
+> devils-seat #1, fleet-tape #1, receipt-rail #1, jcs-rb #1, qroom-client-ruby #1 — **all OPEN, all
+> NOT MERGED**, verified independently by root after the lane reported (each PR's checks read
+> `pass`). Report: `~/fleet-handoff/reports/ci-inception.md` (610 lines). Tape: ten cells at
+> `lanes.ci-inception.<repo>`, 234 records, verified.
+>
+> **The lane caught the dead lane smuggling a semantic change into a CI PR.** The earlier
+> revision of consensus-watch had added `rust-version = "1.75"` plus a v4→v3 lockfile rewrite
+> — a crate change wearing a CI PR's clothes. The crate declares no `rust-version` on main, so
+> the house rule applies (skip the msrv job and say so); the lane **reverted it**, and root
+> confirmed the PR is now CI-only (`.github/workflows/ci.yml` is its sole file) and the Cargo.toml
+> still declares no `rust-version`. It still measured the floor — **43/43 on rustc 1.75.0** — so
+> declaring it is the owner's call, and the PR body says so.
+>
+> **Two more corrections it made to the dead lane's work.** devils-seat was not "not started" —
+> PR #1 was already open and green, so the dead lane got through six, not five. And all five of
+> the dead lane's PR bodies still carried the placeholder *"run ids and conclusions: recorded here
+> once the runs finish"* — the runs had finished. The lane filled in the real run ids and
+> conclusions.
+>
+> **A defect found by RUNNING the chain, not reading it:** a scratch `GEM_HOME` hides the
+> runner's system gems, so the Ruby suites died on `cannot load such file -- minitest/autorun`
+> before any assertion ran. minitest is now installed into the scratch home. That is the whole
+> argument for running gates rather than reasoning about them.
+>
+> **Honest limits the lane recorded rather than papered over:** Ruby here is 3.2.3 (not 3.12.3 as
+> the brief said — still satisfies `>= 3.0`); the box's `1.74.0` toolchain carries a cargo but no
+> rustc, so the local 1.74 floors ran on 1.74.1 while CI installs the true 1.74.0; devils-seat's
+> three on-box checks use absolute `/home/caseydigennaro` paths and skip loudly on a runner, so
+> **CI proves only the committed-fixture half** of that suite — a pre-existing suite-design issue,
+> untouched, and flagged for root.
+
 ---
 
 ## D. Ruby portfolio

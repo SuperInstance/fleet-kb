@@ -47,6 +47,7 @@ GitHub on branches, opening pull requests **without merging**.
 | 00:20 | Geometric Turn plan (M4) | `~/fleet-handoff/designs/geometric-turn-plan.md` | 1,089 lines; the lane corrected two errors in root's own brief |
 | 01:20 | M3.1-Flash capabilities audit | `casting-call` PR #1 (open) | 450 lines; 5 cited NOTES.md locators spot-checked; 416 tests pass |
 | 01:40 | **this knowledge base** | `SuperInstance/fleet-kb` PR #1 (open) | the branch itself is the receipt |
+| 02:10 | **ten repos that had never been gated — now gated, all green** | 10 PRs across 10 repos, all OPEN | root, independently: every PR's checks read `pass`; tape 234 records verified |
 
 ---
 
