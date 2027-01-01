@@ -22,6 +22,7 @@
 
 | Document | What it answers |
 |---|---|
+| [`designs/heat-si-renyi-decision.md`](designs/heat-si-renyi-decision.md) | **Casey's question answered**: reuse `si-renyi-entropy` (with tests added), and tailor-make the residency heat by EXTRACTING OpenConstruct's existing 529-line state machine into a zero-dependency crate — not by repurposing `heat-spectral`, which is graph diffusion and keeps its own job |
 | [`designs/repertory-architecture-and-developers-guide.md`](designs/repertory-architecture-and-developers-guide.md) | Casey's REPERTORY architecture + developer's guide: the three-tier cognitive stack, six layers, the scene lifecycle, the role-manifest format, the MCP tool surface, the testing discipline, the six-phase build order. **Read [`sessions/2027-01-01/07-repertory.md`](sessions/2027-01-01/07-repertory.md) FIRST — the guide is partly wrong about this fleet.** |
 
 ## Scripts
