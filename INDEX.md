@@ -29,6 +29,7 @@
 |---|---|
 | [`scripts/verify-kb.py`](scripts/verify-kb.py) | Verifies this repo's own structure: required files, non-empty documents, relative links resolve, every document indexed, every receipt carries a capture header. **Generates its report from a directory listing, not from an account of what was done** — the working example the method promises (see finding F-02). |
 | [`scripts/collect-evidence.py`](scripts/collect-evidence.py) | Captures the registry and model-inventory receipts. Sends a `User-Agent` on every request and treats a parse error as UNKNOWN, never ABSENT (finding F-01). |
+| [`scripts/compare-censuses.py`](scripts/compare-censuses.py) | Compares two open-PR census files field by field and writes a receipt — the receipt behind the local model's measured capability (finding F-20). |
 
 ## Evidence
 
@@ -49,12 +50,15 @@ new capture with a new date, not an edit.
 | [`evidence/2027-01-01/relam-publish/`](evidence/2027-01-01/relam-publish/) | The relam publish receipts: one dry-run log and one attempt log per crate, plus the run summary |
 | [`evidence/2027-01-01/family-prep/prepare.log`](evidence/2027-01-01/family-prep/prepare.log) | The groksetup family preparation: every crate's repo state, created-or-found, pushed, and **verified by remote sha == local sha** |
 | [`evidence/2027-01-01/family-publish/`](evidence/2027-01-01/family-publish/) | The family publish receipts, one dry-run and one attempt log per crate, filling as the run proceeds |
+| [`evidence/2027-01-01/open-pr-census-root.md`](evidence/2027-01-01/open-pr-census-root.md) | Root's census of every open PR in the org, generated from the GitHub search API |
+| [`evidence/2027-01-01/open-pr-census.md`](evidence/2027-01-01/open-pr-census.md) | **The local model's census** — written by `qwen3-coder-next` from the `pi` harness, for the capability measurement |
+| [`evidence/2027-01-01/census-comparison.txt`](evidence/2027-01-01/census-comparison.txt) | The field-by-field comparison of the two censuses: 58 shared rows, 0 field disagreements, 24 rows missed by the local model, its CI column empty on every row |
 
 ## Elsewhere in the fleet
 
 | Document | What it answers |
 |---|---|
-| `casting-call/docs/M3_1_FLASH_CAPABILITIES.md` | The cited audit of M3.1-Flash: measured strengths, measured limitations, the harness hazards, the routing pattern. **PR #1, open.** |
+| `casting-call/docs/M3_1_FLASH_CAPABILITIES.md` | The cited audit of M3.1-Flash: measured strengths, measured limitations, the harness hazards, the routing pattern — and **Appendix B, the local model measured on a real task** (58 of 60 rows exactly right, zero fabrications, 24 PRs missed, CI written into the wrong column). **PR #1, open.** |
 | `~/fleet-handoff/designs/geometric-turn-plan.md` | The 1,089-line Geometric Turn plan: the claim map, the four redesign verdicts, the crate list, the publish sequencing |
 | `~/fleet-handoff/designs/geometric-turn-review.md` | The review that supersedes the first document |
 | `~/fleet-handoff/NOTES.md` | The chronological log. ~2900 lines. |
