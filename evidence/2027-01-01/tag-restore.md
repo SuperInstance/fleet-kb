@@ -1,4 +1,4 @@
-# generated 2027-01-01T20:33:48Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+# generated 2027-01-01T20:43:55Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
 # Restoring the git tags docs.rs needs
 #
 # generated 2027-01-01T20:21:17Z by scripts/restore-tags.py

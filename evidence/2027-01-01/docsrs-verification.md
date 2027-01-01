@@ -1,17 +1,19 @@
-# generated 2027-01-01T20:33:48Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+# generated 2027-01-01T20:43:55Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
 # Do the published crates serve live API documentation?
 
-# generated 2027-01-01T20:28:36Z by scripts/verify-docsrs.py
+# generated 2027-01-01T20:31:25Z by scripts/verify-docsrs.py
 # a library crate counts as documented only when the page returns 200,
 # carries a rustdoc "Crate Items" section, and names every PUBLIC
 # module the published lib.rs declares. Binary-only packages are recorded
-# as NOT-APPLICABLE: docs.rs does not document binaries.
+# as NOT-APPLICABLE: docs.rs does not document binaries. Modules behind
+# #[cfg(feature = ...)] are excluded: the default docs.rs build does not
+# enable them, so rustdoc correctly leaves them out.
 
 ## Totals
 
-- library crate versions with LIVE documentation: **113**
+- library crate versions with LIVE documentation: **115**
 - binary-only packages (not applicable): 2
-- crate versions without documentation: **2**
+- crate versions without documentation: **0**
 
 ## Every crate version checked
 
@@ -85,8 +87,8 @@
 | sheaf-cohomology | 0.4.0 | ALREADY-TAGGED | sheaf_cohomology | 200 | LIVE |
 | sheaf-cohomology | 0.3.0 | ALREADY-TAGGED | sheaf_cohomology | 200 | LIVE |
 | sheaf-cohomology | 0.1.0 | ALREADY-TAGGED | sheaf_cohomology | 200 | LIVE |
-| si-conservation-enforcer | 0.2.0 | ALREADY-TAGGED | conservation_enforcer | 200 | PARTIAL(missing audit,metrics) |
-| si-conservation-enforcer | 0.1.0 | ALREADY-TAGGED | conservation_enforcer | 200 | PARTIAL(missing audit,metrics) |
+| si-conservation-enforcer | 0.2.0 | ALREADY-TAGGED | conservation_enforcer | 200 | LIVE |
+| si-conservation-enforcer | 0.1.0 | ALREADY-TAGGED | conservation_enforcer | 200 | LIVE |
 | conservation-enforcer-rs | 0.1.0 | ALREADY-TAGGED | conservation_enforcer_rs | 200 | LIVE |
 | e-process | 0.1.4 | ALREADY-TAGGED | e_process | 200 | LIVE |
 | e-process | 0.1.3 | ALREADY-TAGGED | e_process | 200 | LIVE |
