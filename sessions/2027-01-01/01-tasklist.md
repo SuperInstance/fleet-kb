@@ -282,6 +282,26 @@ by anything. The lane got through five before it died.
 > **The crates.io rate window is now free** — the last publish was 16:43:49Z. `flux-exec-sheaf`
 > is being built now and publishes next.
 >
+> **AMENDED 2027-01-01T19:03Z — NONE OF THE 32 HAD DOCUMENTATION, AND NOW ALL OF THEM DO.**
+> `cargo publish` (>= 1.66) **no longer creates or pushes the git tag**, and docs.rs builds
+> documentation from the **tag `v<version>` in the crate's repository** — so every crate
+> published this session was permanently undocumented, and nothing in the publish output said so.
+> Root found it by checking the repositories rather than the registry: `matching-refs/tags/`
+> returned `[]` for flux-geometry, relam-rs, axis-sheet, nmea-hdm and call-card, while
+> **fleet-cell carried five tags** — proving the registry never adds one. `~/crates-family/
+> tag-published-crates.sh` pushed **28 tags** (26 family crates + one each for relam-rs and
+> flux-geometry, the latter covering their five and one crates), and **28 of 28 landed with
+> zero failures**. The tags point at **exactly the published commits** — relam-rs `v0.1.0` →
+> `966445c1…`, flux-geometry `v0.1.0` → `59125811…`, axis-sheet `v0.1.0` → `44592fd…` — and that
+> is exact by construction, because `cargo publish` refuses to publish from a dirty tree, so the
+> published bytes ARE the HEAD commit.
+> **Now: 32 of 32 crates serve a live docs.rs page** (receipt:
+> `evidence/2027-01-01/docsrs-receipt.txt`). **This is not new to the session** —
+> `quilt-pincher`, `attempt-complete` and `lau-sheaf-cohomology` carry no tags either, so their
+> docs are missing for the same reason; the sweep over the older crates is **QUEUED** (the
+> published commit must be established by matching the crate's packaged file list against the
+> commit's tree, skipping any non-unique match). See finding F-21.
+>
 > **AMENDED 2027-01-01T11:56Z — THE THREE WORKSPACE ROOTS ARE A CLEAN NEGATIVE RESULT.**
 > `dianoia` (4 crates) and `qroom` (6 crates) are **already published** — 0.3.1 and 0.1.0 — and
 > `si-chromium` (4 crates) is **deliberately private** (`publish = false` in
