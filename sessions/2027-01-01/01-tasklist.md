@@ -302,6 +302,19 @@ by anything. The lane got through five before it died.
 > published commit must be established by matching the crate's packaged file list against the
 > commit's tree, skipping any non-unique match). See finding F-21.
 >
+> **AMENDED 2027-01-01T19:06Z — THE SWEEP LIST IS MEASURED AND READY: 31 OF 76.** Root
+> swept every published fleet crate: **76 in scope, 45 have the tag, 31 do not.** The list, with
+> each crate's published version, its repository and the tags that repository does have, is in
+> `evidence/2027-01-01/tag-census.txt`. **The shapes differ and the fix differs with them:**
+> some repos tag every release **except the last** (box-state, consensus-watch, csfl-sync,
+> gguf-mmap, exoj); **one uses a different convention** (determinism-cert: `rust-v0.1.0`…);
+> **one repo publishes six crates from one tree** (qroom) and another publishes two
+> (erised-exocortex); and **one is entangled with an open question** (si-conservation-enforcer,
+> whose provenance is unresolved — Q-08 — so its published commit cannot be assumed). For
+> the older crates the published commit must be **reconstructed by matching the published
+> tarball's file list against each candidate commit's tree**, and **any non-unique match must be
+> skipped, not guessed**. **QUEUED for a lane** — it needs clones of ~25 repositories, which is
+> the wrong thing for root to do inline while four lanes are running.>
 > **AMENDED 2027-01-01T11:56Z — THE THREE WORKSPACE ROOTS ARE A CLEAN NEGATIVE RESULT.**
 > `dianoia` (4 crates) and `qroom` (6 crates) are **already published** — 0.3.1 and 0.1.0 — and
 > `si-chromium` (4 crates) is **deliberately private** (`publish = false` in

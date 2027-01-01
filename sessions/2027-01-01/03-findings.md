@@ -861,6 +861,35 @@ have found it** — it took looking at the repository, which is the thing the ar
 - A fleet-wide check — *every published crate has its tag* — belongs in the CI of the publishing
   path, so the next publish cannot repeat this.
 
+> **AMENDED 2027-01-01T19:06Z — THE SCOPE IS NOW MEASURED, AND IT IS FLEET-WIDE.** Root
+> swept **every published fleet crate** (the crates.io API for the version and repository, the
+> GitHub `matching-refs` API for the tags) and the answer is: **76 crates in scope, 45 have the
+> tag, 31 do not.** Receipt: `evidence/2027-01-01/tag-census.txt`. The 31 are not a uniform
+> shape:
+>
+> - **some repos have tags but not for the published version** — box-state carries
+>   v0.1.0–v0.2.0 and published 0.3.0; consensus-watch up to v0.2.0, published 0.3.0;
+>   csfl-sync up to v0.3.0, published 0.3.1; gguf-mmap up to v0.3.0, published 0.3.1; exoj has
+>   v0.1.0, published 0.2.0. So the tag *convention* was followed, and the **last release was
+>   simply never tagged**;
+> - **one repo uses a different convention entirely** — determinism-cert tags
+>   `rust-v0.1.0`… and published 0.2.0;
+> - **one repo publishes several crates from one tree** — qroom publishes six at 0.1.0, and
+>   erised-exocortex publishes two;
+> - **one is entangled with an open question** — si-conservation-enforcer 0.2.0 lives in a
+>   repository called `conservation-enforcer-rs` that only carries v0.1.0, and that crate's
+>   provenance is itself unresolved (Q-08), so its published commit **cannot be assumed**;
+> - **the rest have no tags at all** (attempt-complete, devils-seat, e-process, eval-seal,
+>   jcs-float, jev-garden, kat-coverage, kv-tier, lau-sheaf-cohomology, lau-sheaf-spectrum,
+>   prereg, sheaf-cohomology, traj-divergence, verdict-bind, write-witness, erised-*).
+>
+> **THE FIX FOR THE OLDER CRATES IS NOT THE SAME AS THE FIX FOR THIS SESSION'S** — and that
+> difference is the point. For today's crates the published commit is known exactly, because
+> `cargo publish` refuses a dirty tree, so HEAD was the published bytes. For the older ones the
+> publish happened long ago on some other machine, so the commit must be **reconstructed** by
+> matching the crate's **published tarball file list** against each candidate commit's tree, and
+> **any non-unique match must be skipped, not guessed**. That sweep is queued with the list
+> attached, and it is the kind of job a lane should do rather than root doing inline.
 ---
 
 *Every finding above is amendable. Add a dated note; do not rewrite the body.*
