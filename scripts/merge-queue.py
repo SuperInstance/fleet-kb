@@ -60,6 +60,8 @@ query($owner:String!, $name:String!){
       nodes{
         number title isDraft createdAt url bodyText headRefName baseRefName
         mergeable mergeStateStatus files{ totalCount }
+        headRef{ target{ ... on Commit{ tree{ oid } } } }
+        baseRef{ target{ ... on Commit{ tree{ oid } } } }
         commits(last:1){ nodes{ commit{ oid
           statusCheckRollup{
             state
@@ -105,8 +107,8 @@ def kind_of(title):
 
 
 def verdict(r):
-    if r["files"] == 0:
-        return "EMPTY", "close it -- the branch is identical to its base"
+    if r.get("identical_to_base") or r["files"] == 0:
+        return "EMPTY", "close it -- the branch's content is identical to its base"
     if r["draft"]:
         return "DRAFT", "finish the draft before it can be merged"
     ms = r["mss"]
@@ -181,26 +183,49 @@ def main():
             commit = cnodes[0]["commit"]
             roll = commit.get("statusCheckRollup") or {}
             contexts = (roll.get("contexts") or {}).get("nodes") or []
+            # GitHub's GraphQL returns conclusions and states in UPPERCASE
+            # ("SUCCESS", "SKIPPED", "NEUTRAL", "FAILURE", ...), while the REST
+            # API returns them in lowercase. Comparing an upper-case value
+            # against a lower-case allow-list marks a SKIPPED job as a
+            # failure -- which is how this script first reported every
+            # pull request that had a by-design skipped job as CI=FAIL.
+            # The comparison is therefore case-normalised, and the sets are
+            # explicit about what counts as a failure.
+            OK = {"SUCCESS", "SKIPPED", "NEUTRAL"}
+            BAD = {"FAILURE", "CANCELLED", "TIMED_OUT", "ACTION_REQUIRED",
+                   "STARTUP_FAILURE", "ERROR", "STALE"}
             conc, names = [], []
             for c in contexts:
                 if c.get("conclusion"):
-                    conc.append(c["conclusion"])
-                    if c["conclusion"] not in ("success", "skipped", "neutral"):
+                    v = str(c["conclusion"]).upper()
+                    conc.append(v)
+                    if v in BAD:
                         names.append(c.get("name") or "?")
                 elif c.get("state"):
-                    conc.append(c["state"].upper())
-                    if c["state"].upper() != "SUCCESS":
+                    v = str(c["state"]).upper()
+                    conc.append(v)
+                    if v not in OK:
                         names.append(c.get("context") or "?")
             if not conc:
                 ci = "NO-CI"
-            elif all(x in ("success", "skipped", "neutral", "SUCCESS") for x in conc):
+            elif all(x in OK for x in conc):
                 ci = "PASS"
             else:
                 ci = "FAIL"
             body = (pr.get("bodyText") or "").strip().splitlines()
             nfiles = (pr.get("files") or {}).get("totalCount")
+            # Byte-identical branches: GitHub's file count reports the paths a
+            # commit touched, so a branch whose CONTENT matches its base still
+            # reports one file. The tree oid is the honest comparison.
+            head_tree = (((pr.get("headRef") or {}).get("target") or {})
+                         .get("tree") or {}).get("oid")
+            base_tree = (((pr.get("baseRef") or {}).get("target") or {})
+                         .get("tree") or {}).get("oid")
+            identical = bool(head_tree and base_tree and head_tree == base_tree)
             rows.append({
                 "repo": name, "num": pr["number"], "title": pr["title"],
+                "identical_to_base": identical,
+                "head_tree": head_tree or "", "base_tree": base_tree or "",
                 "sha": commit["oid"][:8], "created": pr["createdAt"][:10],
                 "draft": pr["isDraft"], "mergeable": pr["mergeable"],
                 "mss": pr.get("mergeStateStatus"),

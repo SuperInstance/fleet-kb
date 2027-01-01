@@ -445,6 +445,113 @@ between a backlog and a queue.
 - `DMLogn8n` and `hermes-construct` need an owner decision before they can
   move. Both are named in the report.
 
+## F-31. The residency heat exists, was extracted, and now has an oracle that cannot be faked
+
+### CLAIM
+
+The L4 residency heat is now a real zero-dependency crate, `residency-heat`, built by **extracting**
+OpenConstruct's existing state machine — not by repurposing `heat-spectral`, and not by writing a
+lookalike.
+
+`PROVEN` · *Evidence:* `evidence/2027-01-01/` (the crate's report and CI), the crate's own
+`tests/oracle/residency.rs`, and root's independent re-run of the tests.
+
+### EVIDENCE
+
+- **51 tests pass** on root's own re-run (the lane's own count was the same).
+- **Zero runtime dependencies**, measured two ways: the manifest has **no `[dependencies]` section
+  at all**, and `cargo tree --edges normal` prints exactly one line — the crate itself. The
+  `serde`/`serde_json` dev-dependencies exist only so the *oracle* compiles unchanged.
+- **The oracle is upstream, byte for byte.** `tests/oracle/residency.rs` is 529 lines with sha256
+  `ee7da81b9a433313…`, and root re-downloaded OpenConstruct's `residency.rs` from GitHub and
+  compared: **IDENTICAL**. The CI job `oracle-is-upstream` re-downloads it and diffs it again on
+  every run.
+- The differential test compares state and anomaly flag against that oracle over the original's own
+  fixtures at every window length, over a NaN quality, and over **4,000 generated traces** — and
+  asserts the sweep was not vacuous. Twelve discrimination tests each **fail if the classifier is
+  broken** (flatten the quality, default the roads, metronome the rhythm, break each on the cold
+  side, shorten the anomaly prefix, change the window, hard-code the thresholds).
+- The public surface is the shape the guide asked for: `HeatState { Warm, Cooling, Cold }`,
+  `HeatReading`, `heat(observations, window, config)`, `Observation`, `SignalError`, and a
+  `substrates` module — so the mechanism knows nothing about rooms or LoRAs.
+- PR #1 is open, 6 CI checks green, nothing published.
+
+### REASONING
+
+The proof that matters here is the oracle. A classifier extracted from another crate and tested
+against itself proves only that the code agrees with itself. Vendoring the upstream file
+**byte-for-byte** and diffing it in CI means the oracle cannot drift, cannot be quietly edited, and
+cannot be replaced with a stub that always agrees.
+
+### COUNTER
+
+- The oracle is vendored rather than depended on, because cargo refuses one dependency naming both
+  `git` and `path` and the upstream package is not at its repository root. The cost is a 529-line
+  copy that must be re-synced by hand when upstream moves. The CI job catches that: a changed
+  upstream file fails the diff, loudly.
+- `confidence` has no oracle — only its definition, bounds, monotonicity and determinism were
+  tested, not its usefulness. The 4,000-trace sweep is a strong finite check, not a formal
+  equivalence proof.
+
+### NEXT
+
+- The wardrobe adapter has never seen a real REPERTORY trace; its fixtures were written for this
+  crate. The first real trace is the test that matters.
+- Not published. The name is free on crates.io; publication is not authorised.
+
+---
+
+## F-32. My own merge queue reported every pull request with a skipped job as CI=FAIL
+
+### CLAIM
+
+The merge-queue artifact — the queue a larger-model merge pass would work from — had **a wrong CI
+column**, and it was wrong in a way that looked entirely plausible.
+
+`PROVEN` · *Evidence:* the queue's row for `flux-geometry` #1 and #2 read `CI: FAIL` with
+`failed = [lint, test, msrv, zero-dep-law]`, while `gh pr checks` on the same pull requests reads
+**pass** for all four, and the raw GraphQL contexts read `conclusion: "SUCCESS"`.
+
+### EVIDENCE
+
+- The classifier compared GraphQL's conclusions against a mixed-case allow-list. GraphQL returns
+  them **UPPERCASE** (`SUCCESS`, `SKIPPED`, `NEUTRAL`, `FAILURE`); the REST API returns them
+  lowercase. `"SUCCESS"` happened to be in the set (it had been added for the REST path) and
+  `"SKIPPED"` was not — so a pull request whose checks included a **by-design skipped job** (the
+  flux crates' `failure-logs` job skips by design) was reported as CI=FAIL, and named the
+  *passing* jobs as the failures.
+- **EMPTY never fired.** GitHub's pull-request file count reports the paths a commit *touched*, so
+  a branch whose content is byte-identical to its base still reports one file. Root's earlier
+  git-diff measurement found 3 of 20 sampled branches byte-identical; the queue could never see
+  that. The fix compares the **tree oids** of the head and the base, which is the honest
+  comparison.
+
+### REASONING
+
+This is the same failure the whole fleet keeps meeting, in a new costume: a probe that cannot say
+"I don't know" says something confident instead. The artefact was not decorative — it was
+*wrong*, and wrong in the direction of blocking merges. It was caught only because root compared
+the artifact against `gh pr checks` for a specific pull request instead of trusting the artifact's
+own summary.
+
+### COUNTER
+
+- The artifact had been generated by a script that ran to completion, wrote 66 KB, and reported
+  plausible totals. Nothing about it looked wrong. The catch came from a spot check against a
+  second source — which is the only reason it was caught at all.
+- A cheaper defence would have been to classify from `statusCheckRollup.state` (a single
+  SUCCESS/PENDING/FAILURE field) instead of from the per-context conclusions. That is the simpler
+  signal and it is what the rollup is for.
+
+### NEXT
+
+- The classifier now normalises case, treats SKIPPED and NEUTRAL as non-failing, names an explicit
+  set of failing conclusions (`FAILURE`, `CANCELLED`, `TIMED_OUT`, `ACTION_REQUIRED`,
+  `STARTUP_FAILURE`, `ERROR`, `STALE`), and detects emptiness by comparing tree oids.
+- The queue was regenerated with the fix. **The merge queue's numbers before this finding are not
+  to be used.**
+
+---
 ---
 
 ## Corrections kept, not deleted
