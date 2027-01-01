@@ -30,6 +30,7 @@
 | [`scripts/verify-kb.py`](scripts/verify-kb.py) | Verifies this repo's own structure: required files, non-empty documents, relative links resolve, every document indexed, every receipt carries a capture header. **Generates its report from a directory listing, not from an account of what was done** — the working example the method promises (see finding F-02). |
 | [`scripts/collect-evidence.py`](scripts/collect-evidence.py) | Captures the registry and model-inventory receipts. Sends a `User-Agent` on every request and treats a parse error as UNKNOWN, never ABSENT (finding F-01). |
 | [`scripts/compare-censuses.py`](scripts/compare-censuses.py) | Compares two open-PR census files field by field and writes a receipt — the receipt behind the local model's measured capability (finding F-20). |
+| [`scripts/fix-receipt-headers.py`](scripts/fix-receipt-headers.py) | Prepends a capture header to any evidence receipt that lacks one, so a receipt written by a tool is distinguishable from a file somebody wrote by hand. The capture body is never touched. |
 
 ## Evidence
 
