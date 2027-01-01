@@ -97,6 +97,13 @@ present, or a push of a tag that already exists.
   cheap scan plus one targeted query per repository that has pull requests.
 - When a probe is rate-limited, the answer is UNKNOWN. Never ABSENT.
 
+> AMENDED 2027-01-01T21:12Z — the under-reporting was confirmed a SECOND time and on a
+> SECOND budget. `/rate_limit` reported the GraphQL bucket as **2005 used / 2986
+> remaining**; a real GraphQL call's headers said **5000 used / 0 remaining**, reset
+> 21:44:40Z. So the endpoint under-reports BOTH budgets, and it is not a REST-only
+> quirk. The rule is unchanged and now twice-proven: **the headers on a real call are
+> the measurement; `/rate_limit` is a rumour.**
+
 ---
 
 ## F-24. A lane's "GREEN" is not a receipt — and two of the failures were pre-existing
