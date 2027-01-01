@@ -12,7 +12,14 @@
 | [`sessions/2027-01-01/04-decisions.md`](sessions/2027-01-01/04-decisions.md) | The eight decisions and the reversals, with reasons | current | 2027-01-01 |
 | [`sessions/2027-01-01/05-open-questions.md`](sessions/2027-01-01/05-open-questions.md) | Eleven open questions, each with an owner and the cheap test that would settle it | current | 2027-01-01 |
 | [`sessions/2027-01-01/06-handoff.md`](sessions/2027-01-01/06-handoff.md) | The entry point for an agent with no other context | current | 2027-01-01 |
+| [`sessions/2027-01-01/07-repertory.md`](sessions/2027-01-01/07-repertory.md) | The REPERTORY architecture guide, and the verified claim map of it against the real fleet | current | 2027-01-01 |
 | [`templates/doc.md`](templates/doc.md) | The five-part shape, as a fill-in template | current | 2027-01-01 |
+
+## Designs
+
+| Document | What it answers |
+|---|---|
+| [`designs/repertory-architecture-and-developers-guide.md`](designs/repertory-architecture-and-developers-guide.md) | Casey's REPERTORY architecture + developer's guide: the three-tier cognitive stack, six layers, the scene lifecycle, the role-manifest format, the MCP tool surface, the testing discipline, the six-phase build order. **Read [`sessions/2027-01-01/07-repertory.md`](sessions/2027-01-01/07-repertory.md) FIRST — the guide is partly wrong about this fleet.** |
 
 ## Scripts
 

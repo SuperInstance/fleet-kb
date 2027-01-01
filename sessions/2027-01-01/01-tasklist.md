@@ -180,6 +180,27 @@ by anything. The lane got through five before it died.
 
 ---
 
+## H-bis. REPERTORY — the swarm runtime
+
+| Item | State | Next action |
+|---|---|---|
+| the architecture guide | DESIGNED | versioned at `fleet-kb/designs/`; the claim map is `07-repertory.md` |
+| **the claim map** | QUEUED | brief at `/tmp/lane-repertory.md`; **"Phase 0 (done)" is FALSE** — no `repertory` repo, no `superinstance-thor/` tree |
+| the L2 bridge (`scene-thermo` + `seam-ledger`) | QUEUED | the one slice not blocked on a model server; both crate names verified FREE |
+| `heat`, `yoke`, `a2a` family, `quthe`, `si-renyi` | GAPS | five named components with no repo; `heat` has only a placeholder crate |
+| the crates.io name `repertory` | COLLIDED | TAKEN by an unrelated crate (0.0.0); `repertory-rs` is free |
+
+> **AMENDED 2027-01-01T10:40Z — Casey supplied the REPERTORY guide** ("for when another lane
+> opens"). Root verified its claims against the fleet BEFORE writing the brief: 17 of the named
+> repos exist, **five named components do not exist at all** (`heat`, `yoke`, `a2a`, `quthe`,
+> `si-renyi`), **the `repertory` crates.io name is taken** by an unrelated crate, **every
+> endpoint the guide names is down** (8001/8730/9000 all answer 000), **vLLM and torch are not
+> installed**, and the guide's **"Phase 0 (done)" is not true** — there is no `repertory` repo
+> and no `superinstance-thor/` tree. The brief is built on that map rather than on the guide's
+> own claims. It will dispatch into the first free slot.
+
+---
+
 ## I. Sites
 
 | Site | State |
