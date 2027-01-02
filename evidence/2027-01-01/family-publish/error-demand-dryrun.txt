@@ -1,0 +1,9 @@
+# generated 2027-01-01T13:39:52Z -- cargo publish -p error-demand --dry-run (dir /home/caseydigennaro/groksetup/error-demand)
+    Updating crates.io index
+   Packaging error-demand v0.1.0 (/home/caseydigennaro/groksetup/error-demand)
+    Packaged 15 files, 853.0KiB (230.0KiB compressed)
+   Verifying error-demand v0.1.0 (/home/caseydigennaro/groksetup/error-demand)
+   Compiling error-demand v0.1.0 (/home/caseydigennaro/groksetup/error-demand/target/package/error-demand-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.60s
+   Uploading error-demand v0.1.0 (/home/caseydigennaro/groksetup/error-demand)
+warning: aborting upload due to dry run

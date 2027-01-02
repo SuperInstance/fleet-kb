@@ -1,0 +1,9 @@
+# generated 2027-01-01T13:09:13Z -- cargo publish -p claim-kind --dry-run (dir /home/caseydigennaro/groksetup/claim-kind)
+    Updating crates.io index
+   Packaging claim-kind v0.1.0 (/home/caseydigennaro/groksetup/claim-kind)
+    Packaged 11 files, 24.9KiB (8.1KiB compressed)
+   Verifying claim-kind v0.1.0 (/home/caseydigennaro/groksetup/claim-kind)
+   Compiling claim-kind v0.1.0 (/home/caseydigennaro/groksetup/claim-kind/target/package/claim-kind-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.46s
+   Uploading claim-kind v0.1.0 (/home/caseydigennaro/groksetup/claim-kind)
+warning: aborting upload due to dry run

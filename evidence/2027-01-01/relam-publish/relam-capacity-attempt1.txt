@@ -1,0 +1,13 @@
+# generated 2027-01-01T12:07:48Z -- cargo publish -p relam-capacity attempt 1 (dir /home/caseydigennaro/relam-rs/crates/relam-capacity)
+    Updating crates.io index
+   Packaging relam-capacity v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-capacity)
+    Updating crates.io index
+    Packaged 9 files, 144.1KiB (51.3KiB compressed)
+   Verifying relam-capacity v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-capacity)
+   Compiling relam-capacity v0.1.0 (/home/caseydigennaro/relam-rs/target/package/relam-capacity-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.41s
+   Uploading relam-capacity v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-capacity)
+    Uploaded relam-capacity v0.1.0 to registry `crates-io`
+note: waiting for relam-capacity v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published relam-capacity v0.1.0 at registry `crates-io`

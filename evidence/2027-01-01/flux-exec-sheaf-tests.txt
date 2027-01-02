@@ -1,0 +1,124 @@
+# generated 2027-01-01T19:33:32Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+# captured 2027-01-01 from the working tree at ~/flux-geometry (branch feat/flux-exec-sheaf)
+# $ cargo test --workspace --all-targets
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.01s
+     Running unittests src/lib.rs (target/debug/build/flux-exec-sheaf/14156759a3b0f670/out/flux_exec_sheaf-14156759a3b0f670)
+
+running 3 tests
+test dense::tests::rank_of_identity_is_full ... ok
+test dense::tests::rank_is_exact ... ok
+test dense::tests::rank_of_zero_is_zero ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/differential.rs (target/debug/build/flux-exec-sheaf/6de4545b0571bb37/out/differential-6de4545b0571bb37)
+
+running 1 test
+test differential ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/energy_invariants.rs (target/debug/build/flux-exec-sheaf/530eeec69255890a/out/energy_invariants-530eeec69255890a)
+
+running 1 test
+test energy_invariants ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/functoriality.rs (target/debug/build/flux-exec-sheaf/4db96fb83ae730ba/out/functoriality-4db96fb83ae730ba)
+
+running 1 test
+test functoriality ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/nondegenerate.rs (target/debug/build/flux-exec-sheaf/83b41779c782d2e6/out/nondegenerate-83b41779c782d2e6)
+
+running 1 test
+test nondegenerate ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/offline_spectrum.rs (target/debug/build/flux-exec-sheaf/48cae43f195fe284/out/offline_spectrum-48cae43f195fe284)
+
+running 1 test
+test spectrum_is_offline_only ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/perf_budget.rs (target/debug/build/flux-exec-sheaf/9fd00ae179265099/out/perf_budget-9fd00ae179265099)
+
+running 1 test
+test perf_budget ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s
+
+     Running unittests src/lib.rs (target/debug/build/flux-trace/fbe4eca941e1f3f4/out/flux_trace-fbe4eca941e1f3f4)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/class_map.rs (target/debug/build/flux-trace/1740ab3d5210c496/out/class_map-1740ab3d5210c496)
+
+running 8 tests
+test class_map ... ok
+test class_map_counts_a_reserved_byte_separately ... ok
+test class_map_counts_every_byte_of_both_dialects ... ok
+test class_map_counts_an_unmapped_byte ... ok
+test class_map_counts_nothing_for_a_defined_byte ... ok
+test class_map_is_coarse_where_the_dialects_disagree ... ok
+test class_map_is_per_dialect ... ok
+test class_map_keeps_the_upstream_mnemonics ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/dialect_mismatch.rs (target/debug/build/flux-trace/12ace26d83328cba/out/dialect_mismatch-12ace26d83328cba)
+
+running 6 tests
+test dialect_mismatch_changes_the_meaning_of_a_byte ... ok
+test dialect_mismatch_in_a_hand_written_step ... ok
+test dialect_mismatch ... ok
+test dialect_mismatch_is_not_silent ... ok
+test dialect_survives_the_round_trip ... ok
+test map_version_mismatch_is_rejected ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/fluxtracer_parse.rs (target/debug/build/flux-trace/c8a7de6ea82346ff/out/fluxtracer_parse-c8a7de6ea82346ff)
+
+running 7 tests
+test fluxtracer_catches_a_mis_tagged_trace ... ok
+test fluxtracer_mnemonic_check_can_be_turned_off ... ok
+test fluxtracer_is_read_under_its_dialect ... ok
+test fluxtracer_reads_a_vector_register ... ok
+test fluxtracer_rejects_a_missing_entries_array ... ok
+test fluxtracer_registers_are_diffs ... ok
+test fluxtracer_rejects_malformed_json ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/manifest_laws.rs (target/debug/build/flux-trace/f3119b4b7c41e465/out/manifest_laws-f3119b4b7c41e465)
+
+running 6 tests
+test manifest_laws_check_the_dialect_they_are_given ... ok
+test manifest_laws_accept_a_valid_manifest ... ok
+test manifest_laws_reject_a_duplicate_conserved_register ... ok
+test manifest_laws_reject_a_zero_window ... ok
+test manifest_laws_reject_an_unknown_output_register ... ok
+test manifest_laws ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/roundtrip.rs (target/debug/build/flux-trace/66fdc42f26eb5872/out/roundtrip-66fdc42f26eb5872)
+
+running 6 tests
+test roundtrip_rejects_a_foreign_format ... ok
+test roundtrip_covers_every_dialect ... ok
+test roundtrip_rejects_an_unknown_field ... ok
+test roundtrip ... ok
+test roundtrip_keeps_the_text_stable ... ok
+test roundtrip_survives_the_class_map ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

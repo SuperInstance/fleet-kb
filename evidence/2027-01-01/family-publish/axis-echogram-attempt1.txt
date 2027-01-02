@@ -1,0 +1,12 @@
+# generated 2027-01-01T11:46:31Z -- cargo publish -p axis-echogram attempt 1 (dir /home/caseydigennaro/groksetup/axis-echogram)
+    Updating crates.io index
+   Packaging axis-echogram v0.1.0 (/home/caseydigennaro/groksetup/axis-echogram)
+    Packaged 18 files, 57.0KiB (16.5KiB compressed)
+   Verifying axis-echogram v0.1.0 (/home/caseydigennaro/groksetup/axis-echogram)
+   Compiling axis-echogram v0.1.0 (/home/caseydigennaro/groksetup/axis-echogram/target/package/axis-echogram-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.25s
+   Uploading axis-echogram v0.1.0 (/home/caseydigennaro/groksetup/axis-echogram)
+    Uploaded axis-echogram v0.1.0 to registry `crates-io`
+note: waiting for axis-echogram v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published axis-echogram v0.1.0 at registry `crates-io`

@@ -1,0 +1,9 @@
+# generated 2027-01-01T13:19:26Z -- cargo publish -p disagree-keep --dry-run (dir /home/caseydigennaro/groksetup/disagree-keep)
+    Updating crates.io index
+   Packaging disagree-keep v0.1.0 (/home/caseydigennaro/groksetup/disagree-keep)
+    Packaged 11 files, 21.8KiB (7.7KiB compressed)
+   Verifying disagree-keep v0.1.0 (/home/caseydigennaro/groksetup/disagree-keep)
+   Compiling disagree-keep v0.1.0 (/home/caseydigennaro/groksetup/disagree-keep/target/package/disagree-keep-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.57s
+   Uploading disagree-keep v0.1.0 (/home/caseydigennaro/groksetup/disagree-keep)
+warning: aborting upload due to dry run

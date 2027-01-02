@@ -1,0 +1,12 @@
+# generated 2027-01-01T13:09:15Z -- cargo publish -p claim-kind attempt 1 (dir /home/caseydigennaro/groksetup/claim-kind)
+    Updating crates.io index
+   Packaging claim-kind v0.1.0 (/home/caseydigennaro/groksetup/claim-kind)
+    Packaged 11 files, 24.9KiB (8.1KiB compressed)
+   Verifying claim-kind v0.1.0 (/home/caseydigennaro/groksetup/claim-kind)
+   Compiling claim-kind v0.1.0 (/home/caseydigennaro/groksetup/claim-kind/target/package/claim-kind-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.22s
+   Uploading claim-kind v0.1.0 (/home/caseydigennaro/groksetup/claim-kind)
+    Uploaded claim-kind v0.1.0 to registry `crates-io`
+note: waiting for claim-kind v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published claim-kind v0.1.0 at registry `crates-io`

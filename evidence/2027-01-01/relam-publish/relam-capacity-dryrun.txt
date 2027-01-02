@@ -1,0 +1,10 @@
+# generated 2027-01-01T12:07:45Z -- cargo publish -p relam-capacity --dry-run (dir /home/caseydigennaro/relam-rs/crates/relam-capacity)
+    Updating crates.io index
+   Packaging relam-capacity v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-capacity)
+    Updating crates.io index
+    Packaged 9 files, 144.1KiB (51.3KiB compressed)
+   Verifying relam-capacity v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-capacity)
+   Compiling relam-capacity v0.1.0 (/home/caseydigennaro/relam-rs/target/package/relam-capacity-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.75s
+   Uploading relam-capacity v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-capacity)
+warning: aborting upload due to dry run

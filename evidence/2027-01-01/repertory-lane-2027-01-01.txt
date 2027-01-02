@@ -1,0 +1,72 @@
+# generated 2027-01-01T11:52:18Z -- repertory lane receipt (written by the REPERTORY lane; the capture header was added by root, the content below is untouched)
+# REPERTORY lane evidence, captured 2027-01-01 (Jetson AGX Thor). Raw command output, never edited after capture.
+
+## 1. GitHub: is there a SuperInstance/repertory repo?
+{"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"}gh: Not Found (HTTP 404)
+
+## 2. Box: the L1 module names the guide lists under superinstance-thor/repertory/src/
+playbill.rs          ((end)
+scene_thermo.rs      (end)
+
+## 3. Box: a superinstance-thor tree?
+(end)
+
+## 4. GitHub: repo census for the names the guide needs
+repositories owned: 5742
+repertory            (none)
+superinstance-thor   (none)
+playbill             (none)
+wardrobe             (none)
+yoke                 (none)
+heat                 (none)
+quthe                (none)
+si-renyi             (none)
+
+## 5. crates.io probes, WITH User-Agent
+repertory | HTTP=200 | "max_version":"0.0.0" | {"crate":{"id":"repertory","name":"repertory","updated_at":"2019-04-15T15:41:33.949629Z","versions":[145034,145032],"key
+repertory-rs | HTTP=404 |  | {"errors":[{"detail":"crate `repertory-rs` does not exist"}]}__CODE__404
+superinstance-repertory | HTTP=404 |  | {"errors":[{"detail":"crate `superinstance-repertory` does not exist"}]}__CODE__404
+scene-thermo | HTTP=404 |  | {"errors":[{"detail":"crate `scene-thermo` does not exist"}]}__CODE__404
+seam-ledger | HTTP=404 |  | {"errors":[{"detail":"crate `seam-ledger` does not exist"}]}__CODE__404
+heat | HTTP=200 | "max_version":"0.0.1" | {"crate":{"id":"heat","name":"heat","updated_at":"2024-02-05T23:12:55.476175Z","versions":[1040591],"keywords":[],"categ
+quthe | HTTP=404 |  | {"errors":[{"detail":"crate `quthe` does not exist"}]}__CODE__404
+si-renyi | HTTP=404 |  | {"errors":[{"detail":"crate `si-renyi` does not exist"}]}__CODE__404
+qthe | HTTP=200 | "max_version":"2.0.0" | {"crate":{"id":"qthe","name":"qthe","updated_at":"2026-12-26T00:11:19.588307Z","versions":[4377177,4373109,4372461],"key
+entropy-conservation-rs | HTTP=200 | "max_version":"0.1.0" | {"crate":{"id":"entropy-conservation-rs","name":"entropy-conservation-rs","updated_at":"2026-12-28T22:15:26.197149Z","ve
+entropy-conservation | HTTP=200 | "max_version":"0.1.1" | {"crate":{"id":"entropy-conservation","name":"entropy-conservation","updated_at":"2026-06-11T23:08:42.796293Z","versions
+lau-sheaf-cohomology | HTTP=200 | "max_version":"0.1.1" | {"crate":{"id":"lau-sheaf-cohomology","name":"lau-sheaf-cohomology","updated_at":"2026-12-27T22:22:49.562648Z","versions
+si-renyi-entropy | HTTP=200 | "max_version":"0.1.0" | {"crate":{"id":"si-renyi-entropy","name":"si-renyi-entropy","updated_at":"2026-12-28T13:11:27.220194Z","versions":[44262
+heat-spectral | HTTP=200 | "max_version":"0.2.1" | {"crate":{"id":"heat-spectral","name":"heat-spectral","updated_at":"2026-12-27T09:12:50.559891Z","versions":[4403805,440
+conservation-law-v2 | HTTP=200 | "max_version":"0.1.0" | {"crate":{"id":"conservation-law-v2","name":"conservation-law-v2","updated_at":"2026-12-26T18:40:51.745005Z","versions":
+
+## 6. Published-artifact dependency check (the zero-dep law)
+lau-sheaf-cohomology/0.1.1         ['serde', 'serde_json']
+entropy-conservation-rs/0.1.0      none
+entropy-conservation/0.1.1         ['ndarray', 'serde', 'serde_json', 'thiserror']
+
+## 7. Runtime prerequisites the guide assumes
+port 8001  000
+port 8730  000
+port 9000  000
+vllm binary: ABSENT
+torch: ModuleNotFoundError: No module named 'torch'
+docker: /usr/bin/docker
+models/loras: ls: cannot access '/home/caseydigennaro/models/loras': No such file or directory
+
+## 8. crates.io category slugs (the probe must paginate; the default page is 10)
+total 58 True True
+
+## 2 (recaptured, one name per line). Box: the L1 module names the guide lists under superinstance-thor/repertory/src/
+playbill.rs: NONE
+wardrobe.rs: NONE
+stage_manager.rs: NONE
+director_loop.rs: NONE
+exocortex.rs: NONE
+mcp_bridge.rs: NONE
+quorum.rs: NONE
+scene_thermo.rs: NONE
+
+## 9. The two crates this lane publishes are free, and the name the guide wants is taken
+scene-thermo | HTTP=404 |  | {"errors":[{"detail":"crate `scene-thermo` does not exist"}]}__CODE__404
+seam-ledger | HTTP=404 |  | {"errors":[{"detail":"crate `seam-ledger` does not exist"}]}__CODE__404
+repertory | HTTP=200 | "max_version":"0.0.0" | {"crate":{"id":"repertory","name":"repertory","updated_at":"2019-04-15T15:41:33.949629Z","versions":[145034,145032],"key

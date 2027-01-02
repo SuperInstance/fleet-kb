@@ -1,0 +1,41 @@
+# generated 2027-01-02T00:23:44Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+
+running 5 tests
+test manifest_laws_are_enforced ... ok
+test pi_ignores_the_fiber_by_construction ... FAILED
+test pi_is_idempotent_on_pi_closed_pairs ... FAILED
+test pi_reports_the_conserved_total_and_the_declared_coordinates ... FAILED
+test pi_reads_the_declared_memory_window ... ok
+
+failures:
+
+---- pi_ignores_the_fiber_by_construction stdout ----
+
+thread 'pi_ignores_the_fiber_by_construction' (3185699) panicked at crates/flux-holonomy/tests/quotient_laws.rs:48:5:
+assertion `left == right` failed
+  left: Quotient { t: 23, f: Some(4), w: Some(2), o: [7] }
+ right: Quotient { t: 142, f: Some(4), w: Some(2), o: [7] }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- pi_is_idempotent_on_pi_closed_pairs stdout ----
+
+thread 'pi_is_idempotent_on_pi_closed_pairs' (3185700) panicked at crates/flux-holonomy/tests/quotient_laws.rs:31:5:
+assertion `left == right` failed
+  left: Quotient { t: 23, f: Some(4), w: Some(2), o: [7] }
+ right: Quotient { t: 122, f: Some(4), w: Some(2), o: [7] }
+
+---- pi_reports_the_conserved_total_and_the_declared_coordinates stdout ----
+
+thread 'pi_reports_the_conserved_total_and_the_declared_coordinates' (3185702) panicked at crates/flux-holonomy/tests/quotient_laws.rs:87:5:
+assertion `left == right` failed
+  left: 23
+ right: 4
+
+
+failures:
+    pi_ignores_the_fiber_by_construction
+    pi_is_idempotent_on_pi_closed_pairs
+    pi_reports_the_conserved_total_and_the_declared_coordinates
+
+test result: FAILED. 2 passed; 3 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,40 @@
+# generated 2027-01-02T00:23:44Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.00s
+     Running tests/fuel_branch.rs (target/debug/build/flux-holonomy/01895c5a435d026b/out/fuel_branch-01895c5a435d026b)
+
+running 3 tests
+test the_fuel_diamond_has_a_defect_of_exactly_one_in_the_fuel_coordinate ... FAILED
+test the_two_orders_really_do_differ ... FAILED
+test the_defect_magnitude_is_exactly_one ... FAILED
+
+failures:
+
+---- the_fuel_diamond_has_a_defect_of_exactly_one_in_the_fuel_coordinate stdout ----
+
+thread 'the_fuel_diamond_has_a_defect_of_exactly_one_in_the_fuel_coordinate' (3188082) panicked at crates/flux-holonomy/tests/fuel_branch.rs:51:5:
+the fuel/branch diamond must not be silent
+
+---- the_two_orders_really_do_differ stdout ----
+
+thread 'the_two_orders_really_do_differ' (3188083) panicked at crates/flux-holonomy/tests/fuel_branch.rs:84:5:
+assertion `left == right` failed
+  left: 0
+ right: 1
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- the_defect_magnitude_is_exactly_one stdout ----
+
+thread 'the_defect_magnitude_is_exactly_one' (3188081) panicked at crates/flux-holonomy/tests/fuel_branch.rs:68:5:
+assertion `left == right` failed: a unit defect must have magnitude 1, not 1 plus incidental fiber
+  left: 0
+ right: 1
+
+
+failures:
+    the_defect_magnitude_is_exactly_one
+    the_fuel_diamond_has_a_defect_of_exactly_one_in_the_fuel_coordinate
+    the_two_orders_really_do_differ
+
+test result: FAILED. 0 passed; 3 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p flux-holonomy --test fuel_branch`

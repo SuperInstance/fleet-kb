@@ -1,0 +1,985 @@
+# generated 2027-01-01 by the evidence collector
+
+repo|workflow|conclusion|created|head_branch|head_sha
+adoption-gate|CI|success|2027-01-01T07:08:52Z|main|69f452b1
+adoption-gate|CI|success|2027-01-01T06:55:57Z|ci/add-workflow|ea23fcce
+adoption-gate|CI|success|2027-01-01T06:55:54Z|ci/add-workflow|ea23fcce
+AI-Writings|corpus-guard|success|2027-01-01T04:08:42Z|main|c7be1fb7
+AI-Writings|CI|success|2027-01-01T04:08:42Z|main|c7be1fb7
+AI-Writings|Generate Landing Page|failure|2027-01-01T04:08:42Z|main|c7be1fb7
+AI-Writings|CI|success|2027-01-01T04:06:24Z|prose/slot-race-and-the-session-that-said-success|a48d52ba
+AI-Writings|corpus-guard|success|2027-01-01T04:06:24Z|prose/slot-race-and-the-session-that-said-success|a48d52ba
+AI-Writings|corpus-guard|success|2027-01-01T00:27:38Z|main|b89abf2f
+AI-Writings|CI|success|2027-01-01T00:27:38Z|main|b89abf2f
+AI-Writings|corpus-guard|success|2027-01-01T00:25:51Z|fix/workflows-publish-via-pr|b71c37f6
+attempt-complete|NO_RUNS|-|---|---|-
+audio-render-cert|CI|success|2027-01-01T06:37:51Z|main|0028393f
+audio-render-cert|CI|failure|2027-01-01T06:21:45Z|main|87e249d0
+bare-lattice|CI|success|2027-01-01T03:12:07Z|main|3e57d7de
+bare-lattice|CI|success|2027-01-01T03:11:02Z|main|0a3cdd61
+bare-lattice|CI|success|2026-12-30T17:29:21Z|main|d3a6b522
+bare-lattice|CI|failure|2026-12-30T16:42:40Z|main|b5627464
+bitplane-ternary|CI|success|2027-01-01T02:12:10Z|main|516c6f13
+bitplane-ternary|CI|success|2027-01-01T00:30:58Z|main|ad3b1015
+box-state|ci|success|2027-01-01T01:39:20Z|main|12778ec1
+box-state|ci|failure|2026-12-31T03:30:32Z|main|45b200bf
+box-state|ci|failure|2026-12-30T18:32:56Z|main|b38b5239
+box-state|ci|failure|2026-12-30T10:43:43Z|main|1278ebc8
+budget-meter|CI|success|2027-01-01T02:12:00Z|main|c17be025
+budget-meter|CI|success|2026-12-31T05:19:41Z|main|51934424
+bvh-canon|CI|success|2027-01-01T03:10:22Z|main|273572d7
+bvh-canon|CI|success|2026-12-30T19:14:09Z|main|7364cf18
+camel-3d|CI|success|2027-01-01T07:21:20Z|main|1c5ceb72
+camel-cam-core|CI|success|2027-01-01T02:16:47Z|main|29c3048c
+camel-cam-core|CI|failure|2027-01-01T02:12:07Z|main|43972183
+camel-cam-core|CI|success|2026-12-30T16:42:43Z|main|a52ff456
+camel-codec|CI|success|2027-01-01T02:16:45Z|main|d9e6e8d0
+camel-codec|CI|failure|2027-01-01T02:12:03Z|main|bcb91d45
+camel-codec|CI|success|2026-12-30T17:29:18Z|main|9d1fe2a7
+camel-codec|CI|failure|2026-12-30T16:42:19Z|main|39e08e3f
+camel-exact|CI|success|2027-01-01T05:35:40Z|main|898dd505
+camel-exact|CI|success|2027-01-01T02:20:27Z|main|64cf81a1
+camel-exact|CI|success|2026-12-30T16:42:17Z|main|78f6acf0
+camel-guard|CI|success|2027-01-01T03:12:04Z|main|5b78e92b
+camel-guard|CI|failure|2027-01-01T03:10:43Z|main|3483ad56
+certain-memory-cert|CI|success|2027-01-01T03:41:15Z|main|fa7fdbf2
+certain-memory-cert|CI|success|2027-01-01T01:14:51Z|main|3be70616
+certain-memory-cert|CI|success|2027-01-01T01:12:24Z|main|0c881297
+certisum|CI|success|2027-01-01T06:11:38Z|main|a7305329
+certisum|CI|success|2027-01-01T05:44:22Z|main|2c2677cd
+certisum|CI|success|2027-01-01T05:41:26Z|main|e77a2f7b
+cert-telemetry|CI|success|2027-01-01T01:01:02Z|main|34098e93
+claim-sufficiency-cert|CI|success|2027-01-01T02:25:44Z|main|6a61e771
+claim-sufficiency-cert|CI|success|2026-12-31T23:21:12Z|main|d51fb756
+clipspan|CI|success|2027-01-01T03:10:26Z|main|b0c339df
+clipspan|CI|success|2026-12-31T00:07:41Z|main|f21776aa
+clipspan|CI|success|2026-12-30T20:10:05Z|main|6bd10f43
+cocapn-plato|CI|success|2027-01-01T07:12:28Z|main|51b0683d
+cocapn-plato|Python CI|success|2027-01-01T07:12:28Z|main|51b0683d
+cocapn-plato|Python CI|success|2027-01-01T07:11:02Z|fix/ci-token-permissions|9a218c9c
+cocapn-plato|CI|success|2027-01-01T07:11:02Z|fix/ci-token-permissions|9a218c9c
+cocapn-plato|Python CI|failure|2027-01-01T02:58:17Z|fix/ci-token-permissions|2ba52e45
+cocapn-plato|CI|success|2027-01-01T02:58:17Z|fix/ci-token-permissions|2ba52e45
+cocapn-plato|Python CI|failure|2027-01-01T02:25:41Z|fix/ci-token-permissions|da59d4c7
+cocapn-plato|CI|success|2027-01-01T02:25:41Z|fix/ci-token-permissions|da59d4c7
+compress-rle-rs|CI|success|2027-01-01T01:50:26Z|main|be239976
+compress-rle-rs|CI|success|2027-01-01T01:27:00Z|fix/repair-faults|437b05cd
+compress-rle-rs|CI|failure|2027-01-01T01:21:21Z|fix/repair-faults|5639856e
+compress-rle-rs|CI|success|2026-12-27T17:38:22Z|main|85f91d47
+compress-rle-rs|CI|success|2026-12-27T05:19:25Z|fix/repair-faults|b3542341
+compress-rle-rs|CI|success|2026-07-12T03:50:54Z|main|88f10cb4
+compress-rle-rs|CI|success|2026-06-08T09:33:53Z|main|ce946c56
+consensus-watch|NO_RUNS|-|---|---|-
+constraint-gate|CI|success|2027-01-01T02:22:38Z|main|d9f75958
+constraint-gate|CI|success|2026-12-31T03:35:54Z|main|50290f99
+constraint-theory-py|pip in /. - Update #1844200874|success|2027-01-01T03:38:49Z|main|a24e3d70
+constraint-theory-py|Clean Code Check|success|2027-01-01T01:53:57Z|main|a24e3d70
+constraint-theory-py|Clean Code Check|success|2027-01-01T01:52:21Z|dependabot/pip/mypy-gte-2.5.0|ca469f74
+constraint-theory-py|Clean Code Check|success|2027-01-01T01:52:19Z|dependabot/pip/mypy-gte-2.5.0|ca469f74
+constraint-theory-py|Clean Code Check|success|2026-12-26T02:07:36Z|main|02d2a2c2
+constraint-theory-py|Clean Code Check|success|2026-12-26T01:34:21Z|licence/mit|aeb352a7
+constraint-theory-py|Clean Code Check|success|2026-12-26T01:34:20Z|licence/mit|aeb352a7
+constraint-theory-py|Clean Code Check|success|2026-12-26T01:34:19Z|licence/mit|5e9c8967
+continued-fractions|CI|success|2027-01-01T05:00:13Z|main|15bd490d
+continued-fractions|CI|success|2026-12-31T05:00:50Z|main|0abdd473
+continued-fractions|CI|success|2026-12-30T16:42:25Z|main|e23291e9
+continuity-cert|CI|success|2027-01-01T04:59:56Z|main|4d89a52c
+continuity-cert|CI|success|2026-12-31T03:46:57Z|main|e1360247
+csfl-sync|CI|success|2027-01-01T03:10:54Z|main|a55bff29
+cyclotomic-exact|CI|success|2027-01-01T03:10:30Z|main|2cf68d5b
+cyclotomic-exact|CI|success|2026-12-30T22:06:41Z|main|8e3c8425
+determinism-cert|CI|success|2027-01-01T03:10:09Z|main|cd8884eb
+determinism-cert|CI|success|2027-01-01T02:04:01Z|main|9d090e86
+devils-seat|NO_RUNS|-|---|---|-
+dianoia|CI|success|2027-01-01T07:26:02Z|main|79ca95af
+dianoia|CI|success|2027-01-01T07:11:44Z|ci/add-workflow|109a22fa
+dianoia|CI|success|2027-01-01T07:11:39Z|ci/add-workflow|109a22fa
+drift-harness|CI|success|2027-01-01T07:09:00Z|main|68cbc4b4
+drift-harness|CI|failure|2027-01-01T07:01:00Z|main|80ca570c
+dyadic-exact|CI|success|2027-01-01T03:11:02Z|main|ca7e079e
+erasure-class-cert|CI|success|2027-01-01T06:11:59Z|main|f15bb1ec
+erasure-class-cert|CI|success|2027-01-01T01:06:12Z|main|bcd038c7
+erasure-class-cert|CI|success|2027-01-01T00:38:34Z|main|9b0d31e3
+ergodic-transport-rs|CI|success|2027-01-01T07:21:48Z|main|86210583
+ergodic-transport-rs|CI|cancelled|2027-01-01T07:21:47Z|fix/repair|9923959f
+ergodic-transport-rs|CI|success|2026-12-27T11:05:27Z|main|9176a2eb
+ergodic-transport-rs|CI|success|2026-12-27T10:15:29Z|main|65919b58
+ergodic-transport-rs|CI|success|2026-12-27T08:21:26Z|main|d3f9e0e4
+ergodic-transport-rs|CI|success|2026-12-27T06:29:41Z|main|3571f053
+ergodic-transport-rs|CI|success|2026-12-27T04:56:22Z|main|8cbe46c2
+ergodic-transport-rs|CI|success|2026-12-27T04:55:40Z|main|75ef9fe8
+erised-exocortex|ci|success|2027-01-01T07:22:50Z|main|b010860d
+erised-exocortex|ci|success|2027-01-01T07:19:46Z|ci/erised-ci-workflow|d160be51
+erised-exocortex|ci|success|2027-01-01T07:18:32Z|ci/erised-ci-workflow|9e21105d
+exact-units|CI|success|2027-01-01T05:00:22Z|main|cdf4303e
+exact-units|CI|success|2026-12-30T16:42:22Z|main|7b0a813c
+exoj|forge|success|2027-01-01T05:43:34Z|main|1d14fee8
+exoj|rust|success|2027-01-01T05:43:34Z|main|1d14fee8
+exoj|smoke|success|2027-01-01T05:43:34Z|main|1d14fee8
+exoj|rust|success|2027-01-01T05:37:35Z|rust-rebuild|a7e89195
+exoj|forge|success|2027-01-01T05:37:33Z|rust-rebuild|a7e89195
+exoj|rust|success|2027-01-01T05:37:33Z|rust-rebuild|a7e89195
+exoj|smoke|success|2027-01-01T05:37:33Z|rust-rebuild|a7e89195
+exoj|rust|failure|2027-01-01T04:25:04Z|rust-rebuild|f979b1a0
+fabric-mcp-core|CI|success|2027-01-01T01:21:18Z|main|d9fd56d0
+fabric-mcp-core|CI|success|2027-01-01T00:01:58Z|main|890acb6b
+fabric-mcp-core|CI|success|2026-12-31T23:48:59Z|main|9d567d22
+fiat-shamir-binding-lint|CI|success|2027-01-01T06:51:07Z|main|a92bf042
+first-life|CI|success|2027-01-01T03:10:55Z|main|6d7d39f9
+first-life|CI|success|2026-12-31T11:29:41Z|main|cb582ed8
+first-life|CI|success|2026-12-31T11:26:49Z|main|9bf671da
+fleet-cell|NO_RUNS|-|---|---|-
+fleet-handoff|NO_RUNS|-|---|---|-
+fleet-tape|NO_RUNS|-|---|---|-
+float-rounding-cert|CI|success|2027-01-01T06:11:52Z|main|a698ea29
+float-rounding-cert|CI|success|2027-01-01T03:10:19Z|main|2ca6bfa1
+float-rounding-cert|CI|success|2026-12-31T23:22:08Z|main|1687f58b
+flux-asm-ruby|CI|success|2027-01-01T05:23:17Z|main|ca466431
+flux-asm-ruby|CI|success|2027-01-01T04:50:21Z|fix/system-b-canonical|6c9e61c8
+flux-asm-ruby|CI|success|2027-01-01T04:49:51Z|fix/system-b-canonical|6c9e61c8
+flux-asm-ruby|CI|success|2027-01-01T01:14:38Z|main|93e6c8b8
+flux-asm-ruby|CI|success|2027-01-01T01:07:09Z|fix/dead-action-ref|d12c2608
+flux-asm-ruby|CI|success|2027-01-01T01:07:07Z|fix/dead-action-ref|d12c2608
+flux-asm-ruby|CI|failure|2026-12-26T09:20:38Z|fix/dead-action-ref|ea04b1ab
+flux-asm-ruby|CI|failure|2026-12-26T09:19:49Z|fix/dead-action-ref|ea04b1ab
+flux-conformance|CI|success|2027-01-01T06:21:57Z|main|a2444afd
+flux-conformance|CI|success|2027-01-01T06:15:15Z|ruby-arbiter|5898478f
+flux-conformance|CI|success|2027-01-01T06:08:51Z|ruby-arbiter|e730380b
+flux-conformance|CI|success|2027-01-01T06:04:30Z|ruby-arbiter|1cac1938
+flux-conformance|CI|success|2026-05-13T08:40:23Z|main|de1275da
+flux-diff|Clean Code Check|success|2027-01-01T01:18:34Z|main|ba1ee98a
+flux-diff|Python CI|success|2027-01-01T01:18:34Z|main|ba1ee98a
+flux-diff|Python CI|success|2027-01-01T01:15:21Z|ci/unmask-pytest-gate|729e8276
+flux-diff|Clean Code Check|success|2027-01-01T01:15:21Z|ci/unmask-pytest-gate|729e8276
+flux-diff|Python CI|success|2027-01-01T01:15:18Z|ci/unmask-pytest-gate|729e8276
+flux-diff|Clean Code Check|success|2027-01-01T01:15:18Z|ci/unmask-pytest-gate|729e8276
+flux-diff|Python CI|success|2027-01-01T01:13:28Z|main|2bbe0c5a
+flux-diff|Clean Code Check|success|2027-01-01T01:13:28Z|main|2bbe0c5a
+flux-grammar|Python CI|success|2027-01-01T01:18:38Z|main|0a79cf06
+flux-grammar|Clean Code Check|success|2027-01-01T01:18:38Z|main|0a79cf06
+flux-grammar|Python CI|success|2027-01-01T01:15:22Z|ci/unmask-pytest-gate|e57451a6
+flux-grammar|Clean Code Check|success|2027-01-01T01:15:22Z|ci/unmask-pytest-gate|e57451a6
+flux-grammar|Python CI|success|2027-01-01T01:15:20Z|ci/unmask-pytest-gate|e57451a6
+flux-grammar|Clean Code Check|success|2027-01-01T01:15:19Z|ci/unmask-pytest-gate|e57451a6
+flux-grammar|Python CI|success|2027-01-01T01:13:32Z|main|4f19dac3
+flux-grammar|Clean Code Check|success|2027-01-01T01:13:32Z|main|4f19dac3
+flux-linker|Clean Code Check|success|2027-01-01T01:18:42Z|main|d6c7c692
+flux-linker|Python CI|success|2027-01-01T01:18:42Z|main|d6c7c692
+flux-linker|Clean Code Check|success|2027-01-01T01:15:24Z|fix/unmask-test-gate|d1502d3b
+flux-linker|Python CI|success|2027-01-01T01:15:24Z|fix/unmask-test-gate|d1502d3b
+flux-linker|Python CI|success|2027-01-01T01:15:22Z|fix/unmask-test-gate|d1502d3b
+flux-linker|Clean Code Check|success|2027-01-01T01:15:22Z|fix/unmask-test-gate|d1502d3b
+flux-linker|Clean Code Check|success|2027-01-01T01:13:36Z|main|f259f5b4
+flux-linker|Python CI|success|2027-01-01T01:13:36Z|main|f259f5b4
+flux-metrics|Clean Code Check|success|2027-01-01T01:18:47Z|main|b36f14cc
+flux-metrics|Python CI|success|2027-01-01T01:18:47Z|main|b36f14cc
+flux-metrics|Clean Code Check|success|2027-01-01T01:15:27Z|fix/unmask-test-gate|88726366
+flux-metrics|Python CI|success|2027-01-01T01:15:27Z|fix/unmask-test-gate|88726366
+flux-metrics|Python CI|success|2027-01-01T01:15:24Z|fix/unmask-test-gate|88726366
+flux-metrics|Clean Code Check|success|2027-01-01T01:15:24Z|fix/unmask-test-gate|88726366
+flux-metrics|Clean Code Check|success|2027-01-01T01:13:40Z|main|c3767e6d
+flux-metrics|Python CI|success|2027-01-01T01:13:40Z|main|c3767e6d
+flux-perception|CI|success|2027-01-01T07:25:44Z|main|f8abe73f
+flux-perception|CI|success|2027-01-01T07:25:41Z|repair/published-faults|d0ad9096
+flux-perception|CI|success|2026-12-28T05:30:55Z|main|e8afc983
+flux-perception|CI|success|2026-12-27T21:40:07Z|main|4b36b457
+flux-perception|CI|success|2026-12-27T05:19:14Z|repair/published-faults|f313bbce
+flux-perception|CI|success|2026-12-27T05:19:06Z|repair/published-faults|b04bd39a
+flux-runtime|CI|success|2027-01-01T01:19:42Z|main|01a2963e
+flux-runtime|pages build and deployment|success|2027-01-01T01:19:41Z|main|01a2963e
+flux-runtime|github_actions in /. - Update #1829235882|success|2026-12-28T07:44:44Z|main|360bbcd5
+flux-runtime|CI|success|2026-12-26T08:32:03Z|fix/ci-token-permissions|aa7b976a
+flux-runtime|CI|success|2026-12-24T23:17:50Z|main|360bbcd5
+flux-runtime|pages build and deployment|success|2026-12-24T23:17:49Z|main|360bbcd5
+flux-runtime|CI|success|2026-12-24T16:58:25Z|fix/published-package|d794fb6d
+flux-runtime|CI|failure|2026-12-24T11:01:51Z|fix/published-package|35cded8b
+folding-claim-a|CI|success|2027-01-01T06:42:33Z|main|e0838acd
+forget-cert|CI|success|2027-01-01T01:58:04Z|main|678b13af
+forget-cert|CI|success|2027-01-01T01:32:54Z|main|e050aa26
+forget-cert|CI|success|2026-12-31T03:23:42Z|main|ef6a882b
+gcode-diff|CI|success|2027-01-01T06:22:10Z|main|14156a5c
+gguf-mmap|CI|success|2027-01-01T06:29:19Z|main|78918ad4
+gguf-mmap|ci|failure|2026-12-31T02:33:48Z|main|2bd48e03
+gguf-mmap|ci|failure|2026-12-31T02:33:14Z|main|fab73035
+gguf-mmap|ci|failure|2026-12-31T00:37:00Z|main|2759f3a0
+gguf-mmap|ci|failure|2026-12-30T19:23:59Z|main|5da28f14
+gguf-mmap|ci|failure|2026-12-30T10:12:11Z|main|195532ee
+gguf-mmap|ci|failure|2026-12-30T10:09:54Z|main|4beeec8a
+gguf-mmap|ci|failure|2026-12-30T10:08:15Z|main|2fb31b1c
+git-agent|CI|success|2027-01-01T02:11:42Z|master|7de69595
+git-agent|CI|success|2027-01-01T02:08:02Z|fix/badge-event-push|491fa6dc
+git-agent|CI|success|2026-12-26T09:55:47Z|master|97c494b2
+git-agent|CI|success|2026-12-26T08:35:29Z|master|d80e0865
+git-agent|CI|success|2026-12-26T08:32:08Z|fix/ci-token-permissions|c1d2bfd5
+git-agent|CI|success|2026-12-26T04:59:30Z|fix/release-only-when-published|8146a80b
+git-agent|CI|success|2026-12-26T04:31:41Z|master|6cd41bc3
+git-agent|CI|success|2026-12-26T04:29:45Z|fix/release-only-when-published|611d38cd
+gitpp-oracle|oracle|success|2027-01-01T07:12:32Z|main|9024c3fe
+gitpp-oracle|oracle|success|2026-12-31T19:58:02Z|main|9024c3fe
+gitpp-oracle|oracle|success|2026-12-31T06:46:29Z|main|09a8f8fe
+gitpp-oracle|oracle|success|2026-12-30T19:41:56Z|main|09a8f8fe
+gitpp-oracle|oracle|success|2026-12-30T06:47:28Z|main|63604004
+gitpp-oracle|oracle|success|2026-12-29T20:07:51Z|main|63604004
+gitpp-oracle|oracle|success|2026-12-29T07:22:13Z|main|c85c0b85
+gitpp-oracle|oracle|success|2026-12-28T22:40:00Z|main|c85c0b85
+hermes-invariant-audit|CI|success|2027-01-01T01:01:23Z|main|bb5d4ea9
+hermes-invariant-audit|CI|success|2026-12-31T23:43:52Z|main|e538de1b
+hermes-invariant-audit|CI|success|2026-12-31T23:34:36Z|main|c74dd4d5
+honest-core|CI|success|2027-01-01T01:57:59Z|main|70208c5c
+honest-core|CI|success|2027-01-01T01:32:50Z|main|5d60cb57
+honest-core|ci|success|2027-01-01T01:19:46Z|main|d1580639
+honest-core|ci|success|2027-01-01T01:12:14Z|fleet-evidence-integration|00f9cd2f
+honest-core|ci|success|2027-01-01T01:12:11Z|fleet-evidence-integration|00f9cd2f
+honest-core|ci|failure|2026-12-31T02:19:20Z|fleet-evidence-integration|44fc0b1d
+honest-core|ci|failure|2026-12-31T02:18:46Z|fleet-evidence-integration|44fc0b1d
+honest-core|ci|success|2026-12-30T23:47:36Z|main|d78a1309
+honesty-oracle|CI|success|2027-01-01T07:20:58Z|main|3c20a5c8
+idea-archive|NO_RUNS|-|---|---|-
+integer-island-cert|CI|success|2027-01-01T06:29:01Z|main|3c57b53e
+integer-island-cert|CI|failure|2026-12-31T11:57:16Z|main|b3f93a3c
+interval-core|CI|success|2027-01-01T02:12:38Z|main|704e6b2c
+interval-core|CI|success|2027-01-01T02:12:17Z|main|3df7d7ca
+interval-core|CI|success|2026-12-31T11:15:19Z|main|4a8364e2
+interval-core|CI|success|2026-12-31T05:00:44Z|main|d6754bec
+interval-core|CI|success|2026-12-30T16:42:23Z|main|199cbacf
+inverse-pull|CI|success|2027-01-01T00:36:21Z|main|abcd282e
+inverse-pull|CI|failure|2027-01-01T00:32:00Z|main|009ba3d5
+jcs-rb|NO_RUNS|-|---|---|-
+JetsonClaw1-vessel|Differential Test|success|2027-01-01T07:00:17Z|master|ebb72c79
+JetsonClaw1-vessel|Python CI|success|2027-01-01T07:00:17Z|master|ebb72c79
+JetsonClaw1-vessel|CI|success|2027-01-01T07:00:17Z|master|ebb72c79
+JetsonClaw1-vessel|Differential Test|success|2027-01-01T06:59:10Z|fix/restore-vessel-contracts|27225331
+JetsonClaw1-vessel|Python CI|success|2027-01-01T06:59:10Z|fix/restore-vessel-contracts|27225331
+JetsonClaw1-vessel|CI|success|2027-01-01T06:59:10Z|fix/restore-vessel-contracts|27225331
+JetsonClaw1-vessel|CI|success|2026-12-26T09:44:00Z|fix/flux-ast-0.2|1cffa8d0
+JetsonClaw1-vessel|flux-ast|success|2026-12-26T09:44:00Z|fix/flux-ast-0.2|1cffa8d0
+jev-garden|forge|success|2027-01-01T07:25:09Z|main|8a0f1438
+jev-garden|garden-battery|success|2027-01-01T07:25:08Z|main|8a0f1438
+jev-garden|rust-rebuild|success|2027-01-01T07:25:08Z|main|8a0f1438
+jev-garden|rust-rebuild|success|2027-01-01T07:23:36Z|ci/action-version-bump|e0867163
+jev-garden|forge|success|2027-01-01T07:23:26Z|ci/action-version-bump|e0867163
+jev-garden|rust-rebuild|success|2027-01-01T07:23:25Z|ci/action-version-bump|e0867163
+jev-garden|forge|success|2027-01-01T07:14:26Z|main|f9156aa3
+jev-garden|rust-rebuild|success|2027-01-01T07:14:25Z|main|f9156aa3
+kv-tier|NO_RUNS|-|---|---|-
+lau-affordance|CI|success|2027-01-01T06:47:55Z|master|5dd46e81
+lau-affordance|CI|success|2027-01-01T06:21:34Z|fix/crate-repairs|52094f1b
+lau-affordance|CI|success|2026-12-27T22:06:45Z|master|4c5cc4e2
+lau-affordance|CI|success|2026-12-27T05:19:20Z|fix/crate-repairs|61693e40
+lau-affordance|CI|success|2026-07-12T04:29:39Z|master|4ec4918d
+lau-affordance|CI|success|2026-06-08T10:38:03Z|master|a92c9790
+lau-algebraic-topology|CI|success|2027-01-01T06:48:03Z|master|ced23c43
+lau-algebraic-topology|CI|success|2027-01-01T06:21:35Z|repair-last-6|6dc89f7e
+lau-algebraic-topology|CI|success|2026-12-27T16:19:01Z|master|c1be29b0
+lau-algebraic-topology|CI|success|2026-12-27T04:41:27Z|repair-last-6|ebdd3643
+lau-algebraic-topology|CI|success|2026-12-27T01:39:54Z|master|039d7989
+lau-algebraic-topology|CI|success|2026-12-27T01:22:27Z|fix/ci-clippy-warnings|cfb1c875
+lau-algebraic-topology|CI|success|2026-12-26T22:53:21Z|repair-last-6|aa3a7247
+lau-algebraic-topology|CI|failure|2026-07-12T04:30:18Z|master|554aeb65
+lau-chaos-theory|CI|success|2027-01-01T06:48:14Z|master|61b55592
+lau-chaos-theory|CI|success|2027-01-01T06:21:36Z|repair-last-0|6b2a4a1d
+lau-chaos-theory|CI|success|2026-12-27T15:38:33Z|master|2555c30d
+lau-chaos-theory|CI|success|2026-12-27T15:30:52Z|master|0af7ec8f
+lau-chaos-theory|CI|success|2026-12-27T04:55:34Z|repair-last-0|b4b989f1
+lau-chaos-theory|CI|success|2026-12-27T01:40:04Z|master|af24f4ba
+lau-chaos-theory|CI|success|2026-12-27T01:22:31Z|fix/ci-clippy-warnings|f23b9eb1
+lau-chaos-theory|CI|success|2026-12-26T22:23:14Z|repair-last-0|c99c5403
+lau-information-theory|CI|success|2027-01-01T06:48:22Z|master|82fa6631
+lau-information-theory|CI|success|2027-01-01T06:24:50Z|fix/repair|f2587d3d
+lau-information-theory|CI|success|2026-12-27T15:38:31Z|master|be9b35d1
+lau-information-theory|CI|success|2026-12-27T15:30:39Z|master|2a090f1e
+lau-information-theory|CI|success|2026-12-27T01:40:22Z|master|ce7913fa
+lau-information-theory|CI|success|2026-12-27T01:22:36Z|fix/ci-clippy-warnings|f24ed0d2
+lau-information-theory|CI|success|2026-12-26T22:55:54Z|fix/repair|d9ff417b
+lau-information-theory|CI|failure|2026-07-12T04:36:48Z|master|884df68b
+lau-lie-algebra|CI|success|2027-01-01T06:48:31Z|main|0bbd9b63
+lau-lie-algebra|CI|success|2027-01-01T06:28:09Z|repair-last-3|bb94ee5e
+lau-lie-algebra|CI|success|2026-12-27T16:19:08Z|main|a088bbf3
+lau-lie-algebra|CI|success|2026-12-27T04:43:52Z|repair-last-3|f4b96b3c
+lau-lie-algebra|CI|success|2026-12-26T22:33:01Z|repair-last-3|ed5c7539
+lau-lie-algebra|CI|success|2026-07-12T03:00:05Z|main|98bb6713
+lau-lie-algebra|CI|success|2026-06-08T10:39:00Z|main|8d0c2267
+lau-network-science|CI|success|2027-01-01T06:48:57Z|master|fb17cdd4
+lau-network-science|CI|success|2027-01-01T06:48:45Z|fix/last-9|96aefa56
+lau-network-science|CI|success|2026-12-27T16:18:49Z|master|a9be67b1
+lau-network-science|CI|success|2026-12-27T04:54:39Z|fix/last-9|a12cf7c6
+lau-network-science|CI|success|2026-12-27T01:40:26Z|master|416a70e0
+lau-network-science|CI|success|2026-12-27T01:22:38Z|fix/ci-clippy-warnings|c790ba3f
+lau-network-science|CI|success|2026-12-26T22:49:51Z|fix/last-9|c6218fb4
+lau-network-science|CI|failure|2026-07-12T04:39:04Z|master|4a110bf1
+lau-optimal-transport-agents|CI|success|2027-01-01T00:21:47Z|master|658c86ea
+lau-optimal-transport-agents|CI|success|2026-12-27T05:13:41Z|repair|13dc7a16
+lau-optimal-transport-agents|CI|success|2026-12-27T04:51:50Z|repair|bbe366b1
+lau-optimal-transport-agents|CI|success|2026-07-12T04:39:43Z|master|4e082df2
+lau-optimal-transport-agents|CI|success|2026-06-09T07:46:55Z|master|339e1e8d
+lau-optimal-transport-agents|CI|success|2026-06-08T10:49:38Z|master|89288f3f
+lau-penrose-growth|CI|success|2027-01-01T00:21:53Z|main|b5d12197
+lau-penrose-growth|CI|success|2026-12-27T04:42:43Z|repair-last-0|eae11260
+lau-penrose-growth|CI|success|2026-12-27T01:40:31Z|main|4a39193a
+lau-penrose-growth|CI|success|2026-12-27T01:22:40Z|fix/ci-clippy-warnings|29e29e53
+lau-penrose-growth|CI|success|2026-12-26T22:43:39Z|repair-last-0|9ef556e9
+lau-penrose-growth|CI|failure|2026-12-26T22:29:21Z|repair-last-0|03d0aa1b
+lau-penrose-growth|CI|failure|2026-07-12T04:39:59Z|main|43e67150
+lau-penrose-growth|CI|failure|2026-06-15T04:23:50Z|main|19d313b0
+lau-plato-tutor|CI|success|2027-01-01T00:21:59Z|master|75ef2c0c
+lau-plato-tutor|CI|success|2026-12-27T04:56:21Z|repair-last-3|271b1afc
+lau-plato-tutor|CI|success|2026-12-27T01:40:36Z|master|80678c3b
+lau-plato-tutor|CI|success|2026-12-27T01:22:42Z|fix/ci-clippy-warnings|b84a2aa0
+lau-plato-tutor|CI|success|2026-12-26T22:25:01Z|repair-last-3|de8aefac
+lau-plato-tutor|CI|success|2026-12-26T22:24:51Z|repair-last-3|1f5b6b57
+lau-plato-tutor|CI|failure|2026-07-12T04:40:25Z|master|92c177bc
+lau-plato-tutor|CI|success|2026-06-15T04:25:36Z|master|2a70f02b
+lau-port|CI|success|2027-01-01T00:22:19Z|master|e0692d5e
+lau-port|CI|success|2026-12-27T05:15:34Z|fix/repair-faults|ad5bd227
+lau-port|CI|success|2026-07-12T04:40:32Z|master|6384fdb6
+lau-port|CI|success|2026-06-08T09:21:00Z|master|ea6463a8
+lau-port-v2|CI|success|2027-01-01T00:22:10Z|master|7a6a4bbb
+lau-port-v2|CI|success|2026-12-27T05:01:17Z|fix/repair|509f986d
+lau-port-v2|CI|success|2026-07-12T04:40:35Z|master|af5bbe59
+lau-port-v2|CI|success|2026-06-08T10:55:15Z|master|22480c11
+lau-probability-theory|CI|success|2027-01-01T06:55:54Z|master|56f3e7a6
+lau-probability-theory|CI|success|2027-01-01T06:55:51Z|fix/repair|bc33bd24
+lau-probability-theory|CI|success|2026-12-27T15:36:38Z|master|3c081506
+lau-probability-theory|CI|success|2026-12-27T15:30:43Z|master|b9ce5fae
+lau-probability-theory|CI|success|2026-12-27T05:12:40Z|fix/repair|6e55f50e
+lau-probability-theory|CI|failure|2026-07-12T04:40:45Z|master|057acee1
+lau-probability-theory|CI|failure|2026-06-08T10:42:08Z|master|b64b43dc
+lau-room-acoustics|CI|success|2027-01-01T00:22:26Z|master|9c8219a6
+lau-room-acoustics|CI|success|2026-12-27T04:43:37Z|fix/room-acoustics-0.2|ee15099e
+lau-room-acoustics|CI|success|2026-07-12T04:42:17Z|master|a01ef633
+lau-room-acoustics|CI|success|2026-06-08T10:42:33Z|master|ec22c27f
+lau-sheaf-cohomology|CI|success|2027-01-01T06:52:00Z|master|b3a22cc8
+lau-sheaf-cohomology|CI|success|2027-01-01T06:51:40Z|repair-last-3|0e0f7b52
+lau-sheaf-cohomology|CI|success|2026-12-27T22:06:53Z|master|c9c00975
+lau-sheaf-cohomology|CI|success|2026-12-27T04:47:40Z|repair-last-3|6f7f32e1
+lau-sheaf-cohomology|CI|success|2026-12-26T22:17:49Z|repair-last-3|98c26049
+lau-sheaf-cohomology|CI|success|2026-07-12T04:42:50Z|master|c8299441
+lau-sheaf-cohomology|CI|success|2026-06-08T10:39:11Z|master|99fe9b22
+lau-sheaf-spectrum|CI|success|2027-01-01T00:22:32Z|main|5c4a59ea
+lau-sheaf-spectrum|CI|success|2026-12-27T04:45:53Z|repair-last-0|a7a88946
+lau-sheaf-spectrum|CI|success|2026-12-27T01:40:41Z|main|c9d852c8
+lau-sheaf-spectrum|CI|success|2026-12-27T01:22:43Z|fix/ci-clippy-warnings|82a2410f
+lau-sheaf-spectrum|CI|success|2026-12-26T22:32:24Z|repair-last-0|ca55d1ac
+lau-sheaf-spectrum|CI|failure|2026-07-12T04:43:00Z|main|267aa4a5
+lau-sheaf-spectrum|CI|failure|2026-06-08T10:33:52Z|main|ffd0d1c1
+lau-shell-kernel|CI|success|2027-01-01T00:22:42Z|master|8dcaf7ae
+lau-shell-kernel|CI|success|2026-12-27T05:19:59Z|fix/last-9|df280f86
+lau-shell-kernel|CI|success|2026-12-27T04:41:37Z|fix/last-9|fcd99339
+lau-shell-kernel|CI|success|2026-07-12T04:43:06Z|master|da42f1f0
+lau-shell-kernel|CI|success|2026-06-08T10:33:18Z|master|4e5020b4
+lau-shell-lifecycle|CI|success|2027-01-01T00:22:48Z|master|4d20a57b
+lau-shell-lifecycle|CI|success|2026-12-27T05:28:03Z|repair/published-faults|15690654
+lau-shell-lifecycle|CI|success|2026-07-12T04:43:09Z|master|2463e6e9
+lau-shell-lifecycle|CI|success|2026-06-08T10:33:15Z|master|eb56d514
+lau-spectral-graph-agent|CI|success|2027-01-01T00:22:54Z|master|3cf4332e
+lau-spectral-graph-agent|CI|success|2026-12-27T04:48:46Z|repair-last-3|d38241d9
+lau-spectral-graph-agent|CI|success|2026-12-26T22:35:52Z|repair-last-3|79ba375d
+lau-spectral-graph-agent|CI|success|2026-12-26T22:35:37Z|repair-last-3|e908042f
+lau-spectral-graph-agent|CI|success|2026-07-12T04:44:10Z|master|cf5ab852
+lau-spectral-graph-agent|CI|success|2026-06-09T09:52:55Z|master|2f6e64b0
+lau-spectral-graph-agent|CI|success|2026-06-08T10:48:09Z|master|d0277385
+lau-supergeometry|CI|success|2027-01-01T06:58:32Z|main|5dc91f07
+lau-supergeometry|CI|success|2027-01-01T06:58:28Z|repair-last-3|c2cc04b4
+lau-supergeometry|CI|success|2026-12-27T22:06:54Z|main|03491d65
+lau-supergeometry|CI|success|2026-12-27T04:48:36Z|repair-last-3|b4a2bb38
+lau-supergeometry|CI|success|2026-12-26T22:30:24Z|repair-last-3|0d1e795b
+lau-supergeometry|CI|success|2026-07-12T04:44:33Z|main|065d4434
+lau-supergeometry|CI|success|2026-06-08T10:40:47Z|main|81db6285
+lau-symplectic-topology|CI|success|2027-01-01T07:05:11Z|master|d4499691
+lau-symplectic-topology|CI|success|2027-01-01T07:05:07Z|repair-last-0|8ce0be0a
+lau-symplectic-topology|CI|success|2026-12-27T17:17:32Z|master|aee2a625
+lau-symplectic-topology|CI|success|2026-12-27T04:54:53Z|repair-last-0|259163df
+lau-symplectic-topology|CI|success|2026-12-27T01:40:51Z|master|6a62db22
+lau-symplectic-topology|CI|success|2026-12-27T01:22:47Z|fix/ci-clippy-warnings|3c738d48
+lau-symplectic-topology|CI|success|2026-12-26T22:39:09Z|repair-last-0|e02b3ab0
+lau-symplectic-topology|CI|failure|2026-07-12T03:00:11Z|master|08a0f070
+lau-tick-runtime|CI|success|2027-01-01T00:23:00Z|master|7447b9c7
+lau-tick-runtime|CI|success|2026-12-27T05:02:05Z|fix/repair|c0d45789
+lau-tick-runtime|CI|success|2026-07-12T04:45:08Z|master|89129ccb
+lau-tick-runtime|CI|success|2026-06-08T10:40:03Z|master|6b228b65
+lau-tropical-geometry|CI|success|2027-01-01T07:14:26Z|master|c910c5f9
+lau-tropical-geometry|CI|success|2027-01-01T07:14:20Z|repair|63b0213b
+lau-tropical-geometry|CI|success|2026-12-27T16:59:07Z|master|d13aab5b
+lau-tropical-geometry|CI|success|2026-12-27T05:17:05Z|repair|472aca50
+lau-tropical-geometry|CI|success|2026-12-27T04:44:34Z|repair|01728710
+lau-tropical-geometry|CI|success|2026-07-12T04:45:47Z|master|7c2fd5a5
+lau-tropical-geometry|CI|success|2026-06-08T10:54:57Z|master|bfd0785c
+lau-vibe-field|CI|success|2027-01-01T00:23:06Z|main|1152823e
+lau-vibe-field|CI|success|2026-12-27T05:18:42Z|fix/repair-faults|aa65b65d
+lau-vibe-field|CI|success|2026-07-12T04:46:23Z|main|40c6e106
+lau-vibe-field|CI|success|2026-06-08T10:39:34Z|main|3cbe290c
+lean-trust-scan|CI|success|2027-01-01T05:00:30Z|main|0cfb66b6
+lean-trust-scan|CI|success|2026-12-30T15:24:04Z|main|5cbbe7b7
+makerlog-ai|CI|success|2027-01-01T03:36:29Z|main|0054c4e3
+makerlog-ai|.github/workflows/deploy.yml|failure|2027-01-01T03:36:28Z|main|0054c4e3
+makerlog-ai|CI|success|2027-01-01T03:32:42Z|fix/ci-token-permissions|c269db6a
+makerlog-ai|CI|success|2027-01-01T03:32:41Z|fix/ci-token-permissions|c269db6a
+makerlog-ai|.github/workflows/deploy.yml|failure|2027-01-01T03:32:40Z|fix/ci-token-permissions|c269db6a
+makerlog-ai|CI|failure|2027-01-01T03:28:02Z|fix/ci-token-permissions|0a0cfd7d
+makerlog-ai|CI|failure|2027-01-01T03:28:00Z|fix/ci-token-permissions|0a0cfd7d
+makerlog-ai|.github/workflows/deploy.yml|failure|2027-01-01T03:27:59Z|fix/ci-token-permissions|0a0cfd7d
+megatheorem-receipt|CI|success|2027-01-01T06:41:40Z|main|f7c2685d
+megatheorem-receipt|CI|success|2027-01-01T01:06:11Z|main|ff3f2dd0
+megatheorem-receipt|CI|success|2027-01-01T00:41:53Z|main|2582f2ba
+megatheorem-receipt|CI|failure|2027-01-01T00:40:56Z|main|0cda3f36
+memory-lattice|CI|success|2027-01-01T02:12:14Z|main|c74607de
+memory-lattice|CI|success|2026-12-31T03:41:56Z|main|f395e281
+missing-heartbeat|CI|success|2027-01-01T01:30:55Z|main|ea8ebdee
+missing-heartbeat|CI|success|2027-01-01T00:17:45Z|main|58573f15
+missing-heartbeat|CI|success|2027-01-01T00:09:36Z|main|83217b03
+missing-heartbeat|CI|success|2027-01-01T00:09:34Z|main|e2b5c003
+monge-rs|CI|success|2027-01-01T00:23:17Z|main|d44fb544
+monge-rs|CI|success|2026-12-27T05:22:38Z|repair/published-faults|df5e2571
+monge-rs|CI|success|2026-12-27T05:22:38Z|repair/published-faults|df5e2571
+motion-planning|CI|success|2027-01-01T00:23:23Z|master|21ae315f
+motion-planning|CI|success|2026-12-27T04:49:23Z|repair|ecc49284
+motion-planning|CI|failure|2026-12-26T17:44:11Z|repair|8804932b
+motion-planning|CI|success|2026-07-12T04:50:03Z|master|192c6b57
+motion-planning|CI|success|2026-06-08T09:35:50Z|master|2c07878b
+motion-replay-cert|CI|success|2027-01-01T03:10:33Z|main|34a9fbc5
+motion-replay-cert|CI|success|2026-12-30T18:56:07Z|main|4a0ab18f
+mpc-certified|CI|success|2027-01-01T06:12:11Z|main|f9ae41a5
+mpc-certified|CI|success|2026-12-31T08:57:11Z|main|41dd0bf5
+mpc-certified|CI|success|2026-12-27T16:11:32Z|main|98adc7aa
+mx-block-exact|CI|success|2027-01-01T06:41:17Z|main|3a443558
+mx-block-exact|CI|success|2027-01-01T01:06:09Z|main|2896dcdc
+mx-block-exact|CI|success|2027-01-01T00:46:36Z|main|908f5b6c
+nmea-journal|ci|success|2027-01-01T00:23:29Z|main|0a5651f9
+nmea-journal|ci|success|2026-12-27T04:47:36Z|fix/nmea-journal-0.2|b730aa07
+nmea-journal|ci|success|2026-12-27T04:47:35Z|fix/nmea-journal-0.2|b730aa07
+nmea-journal|ci|failure|2026-12-24T05:00:38Z|v0.1.0|ec869b0f
+nmea-journal|ci|failure|2026-12-24T05:00:38Z|main|ec869b0f
+ns-lean-bridge|CI|success|2027-01-01T05:23:56Z|main|fa7698a4
+ns-lean-bridge|CI|success|2027-01-01T04:56:01Z|fix/audit-round-1|911d0dfd
+ns-lean-bridge|CI|success|2027-01-01T04:55:58Z|fix/audit-round-1|911d0dfd
+ns-lean-bridge|CI|success|2027-01-01T00:31:30Z|main|b2a7a085
+open-vectors|License Header Updater|failure|2027-01-01T05:22:39Z|main|bfb54bd2
+open-vectors|Vectorize Weaviate's GitHub Issues|failure|2026-08-11T01:11:01Z|main|bfb54bd2
+open-vectors|Vectorize Weaviate's GitHub Issues|failure|2026-08-10T01:12:28Z|main|bfb54bd2
+open-vectors|Vectorize Weaviate's GitHub Issues|failure|2026-08-09T01:10:39Z|main|bfb54bd2
+open-vectors|Vectorize Weaviate's GitHub Issues|failure|2026-08-08T01:05:47Z|main|bfb54bd2
+open-vectors|Vectorize Weaviate's GitHub Issues|failure|2026-08-07T02:20:04Z|main|bfb54bd2
+open-vectors|Vectorize Weaviate's GitHub Issues|failure|2026-08-06T01:56:58Z|main|bfb54bd2
+open-vectors|Vectorize Weaviate's GitHub Issues|failure|2026-08-05T01:53:54Z|main|bfb54bd2
+origami-deviation-cert|CI|success|2027-01-01T06:21:22Z|main|54c94ef3
+p3109-format-cert|CI|success|2027-01-01T05:21:19Z|main|eb4f41cc
+p3109-format-cert|CI|success|2027-01-01T01:17:09Z|main|dbd2f495
+p3109-format-cert|CI|success|2027-01-01T01:16:00Z|main|296ef70b
+plato-afterlife|Rust CI|success|2027-01-01T00:23:35Z|master|beb3ed48
+plato-afterlife|Rust CI|success|2026-12-27T05:17:33Z|fix/repair-faults|04fb9504
+plato-afterlife|Rust CI|success|2026-12-27T05:17:29Z|fix/repair-faults|04fb9504
+plato-afterlife|Rust CI|success|2026-12-27T05:17:13Z|fix/repair-faults|f58073ed
+plato-afterlife|Rust CI|success|2026-12-27T05:17:10Z|fix/repair-faults|f58073ed
+plato-afterlife|Rust CI|success|2026-12-26T06:46:53Z|master|d2275340
+plato-afterlife|Rust CI|success|2026-12-26T06:42:32Z|fix/ci-plato-afterlife-format-clippy|0a05cbd7
+plato-afterlife|Rust CI|success|2026-12-26T06:41:39Z|fix/ci-plato-afterlife-format-clippy|0a05cbd7
+plato-cli|Rust + Python CI|success|2027-01-01T03:36:58Z|main|e91b3bc1
+plato-cli|Rust + Python CI|success|2027-01-01T01:57:20Z|fix/push-filter-glob|e9f7a59e
+plato-cli|Rust + Python CI|success|2027-01-01T01:57:18Z|fix/push-filter-glob|e9f7a59e
+plato-cli|Rust + Python CI|failure|2026-12-26T07:50:42Z|fix/push-filter-glob|48c2931a
+plato-cli|Rust + Python CI|failure|2026-12-26T07:50:40Z|fix/push-filter-glob|48c2931a
+plato-cli|Rust + Python CI|failure|2026-07-12T03:57:03Z|main|dc69e5c0
+plato-client-js|Node.js CI|success|2027-01-01T02:52:11Z|master|5dcc8116
+plato-client-js|Node.js CI|success|2027-01-01T02:49:35Z|fix/push-filter-glob|28957112
+plato-client-js|Node.js CI|success|2027-01-01T02:49:32Z|fix/push-filter-glob|28957112
+plato-client-js|Node.js CI|failure|2026-12-26T07:50:55Z|fix/push-filter-glob|ca21fbb4
+plato-client-js|Node.js CI|failure|2026-12-26T07:50:53Z|fix/push-filter-glob|ca21fbb4
+plato-client-js|Node.js CI|failure|2026-07-12T04:56:12Z|master|3b31b04c
+plato-client-js|Node.js CI|failure|2026-07-12T03:57:07Z|master|9d0d7893
+plato-constraints|Rust CI|success|2027-01-01T07:22:18Z|main|6a6eae63
+plato-constraints|Rust CI|success|2027-01-01T07:20:14Z|fix/push-filter-glob|9486633d
+plato-constraints|Rust CI|success|2027-01-01T07:20:11Z|fix/push-filter-glob|9486633d
+plato-constraints|Rust CI|success|2027-01-01T01:33:33Z|fix/push-filter-glob|98e9f22f
+plato-constraints|Rust CI|success|2026-12-27T15:30:29Z|main|f69e8fa0
+plato-constraints|Rust CI|success|2026-12-26T09:26:22Z|main|6ccb4e7a
+plato-constraints|Rust CI|success|2026-12-26T08:06:03Z|fix/fail-safe|7640fbc3
+plato-constraints|Rust CI|failure|2026-12-26T07:51:03Z|fix/push-filter-glob|be86eaad
+plato-construct|CI|success|2027-01-01T03:06:57Z|main|dd203478
+plato-construct|CI|success|2027-01-01T03:00:40Z|fix/push-filter-glob|3c597064
+plato-construct|CI|success|2027-01-01T03:00:37Z|fix/push-filter-glob|3c597064
+plato-construct|CI|failure|2026-12-26T07:51:15Z|fix/push-filter-glob|5f5d0c96
+plato-construct|CI|failure|2026-12-26T07:51:12Z|fix/push-filter-glob|5f5d0c96
+plato-construct|CI|failure|2026-07-12T05:01:57Z|main|dd938f5e
+plato-construct|CI|success|2026-07-12T04:56:28Z|main|602190be
+plato-construct|CI|success|2026-06-08T09:31:20Z|main|f60bfb20
+plato-contract|CI|success|2027-01-01T01:49:47Z|main|ee2466d5
+plato-contract|CI|success|2027-01-01T01:36:04Z|fix/push-filter-glob|d8788f30
+plato-contract|CI|success|2027-01-01T01:36:01Z|fix/push-filter-glob|d8788f30
+plato-contract|CI|failure|2026-12-26T07:51:25Z|fix/push-filter-glob|f3fcaf53
+plato-contract|CI|failure|2026-12-26T07:51:22Z|fix/push-filter-glob|f3fcaf53
+plato-contract|CI|failure|2026-07-12T05:02:30Z|main|caf46d48
+plato-core|CI|success|2027-01-01T03:38:40Z|master|e10a2513
+plato-core|CI|success|2027-01-01T02:01:52Z|fix/push-filter-glob|1eacbd52
+plato-core|CI|success|2027-01-01T02:01:50Z|fix/push-filter-glob|1eacbd52
+plato-core|pip in /. - Update #1839107587|success|2026-12-30T20:52:07Z|master|b6c9e2fa
+plato-core|CI|failure|2026-12-26T07:51:38Z|fix/push-filter-glob|8b6f6cd5
+plato-core|CI|failure|2026-12-26T07:51:35Z|fix/push-filter-glob|8b6f6cd5
+plato-core|pip in /. - Update #1818648457|success|2026-12-23T20:52:16Z|master|b6c9e2fa
+plato-core|pip in /. - Update #1796134536|success|2026-12-16T20:52:18Z|master|b6c9e2fa
+plato-core-rs|CI|success|2027-01-01T00:23:42Z|main|c74af611
+plato-core-rs|CI|success|2026-12-27T04:45:58Z|repair|1ccb3bfc
+plato-core-rs|PLATO Code Review|success|2026-12-27T04:45:58Z|repair|1ccb3bfc
+plato-core-rs|CI|success|2026-12-27T04:45:56Z|repair|1ccb3bfc
+plato-core-rs|CI|success|2026-12-26T03:09:54Z|main|6a73cff9
+plato-core-rs|PLATO Code Review|success|2026-12-26T03:04:04Z|ci/add-the-detector|0d5314cf
+plato-core-rs|CI|success|2026-12-26T03:04:04Z|ci/add-the-detector|0d5314cf
+plato-core-rs|CI|success|2026-12-26T03:04:00Z|ci/add-the-detector|0d5314cf
+plato-correlator|CI|success|2027-01-01T01:49:52Z|main|4b467f21
+plato-correlator|CI|success|2027-01-01T01:36:55Z|fix/push-filter-glob|b5a95d6b
+plato-correlator|CI|success|2027-01-01T01:36:52Z|fix/push-filter-glob|b5a95d6b
+plato-correlator|CI|failure|2026-12-26T07:51:46Z|fix/push-filter-glob|dc4f6fc2
+plato-correlator|CI|failure|2026-12-26T07:51:45Z|fix/push-filter-glob|dc4f6fc2
+plato-correlator|CI|failure|2026-07-12T05:02:31Z|main|a526492c
+plato-dcs|Rust CI|success|2027-01-01T01:49:56Z|master|165cb37e
+plato-dcs|Rust CI|success|2027-01-01T01:39:06Z|fix/push-filter-glob|2affa5d2
+plato-dcs|Rust CI|success|2027-01-01T01:39:03Z|fix/push-filter-glob|2affa5d2
+plato-dcs|Rust CI|failure|2026-12-26T07:51:58Z|fix/push-filter-glob|22e5a6c7
+plato-dcs|Rust CI|failure|2026-12-26T07:51:56Z|fix/push-filter-glob|22e5a6c7
+plato-deadband|Rust CI|success|2027-01-01T07:22:25Z|main|9988c4c2
+plato-deadband|Rust CI|success|2027-01-01T07:21:18Z|fix/push-filter-glob|c3169ca4
+plato-deadband|Rust CI|success|2027-01-01T07:21:15Z|fix/push-filter-glob|c3169ca4
+plato-deadband|Rust CI|success|2027-01-01T01:46:11Z|fix/push-filter-glob|73281099
+plato-deadband|Rust CI|success|2026-12-27T17:38:03Z|main|ef19eaf0
+plato-deadband|Rust CI|success|2026-12-27T15:38:22Z|main|ef3ca8b4
+plato-deadband|Rust CI|success|2026-12-27T15:30:19Z|main|46ebeaa3
+plato-deadband|Rust CI|failure|2026-12-26T07:52:08Z|fix/push-filter-glob|f726e116
+plato-deploy-policy|Rust CI|success|2027-01-01T01:39:05Z|fix/push-filter-glob|b13a59a6
+plato-deploy-policy|Rust CI|success|2026-12-27T13:30:29Z|master|e4f6ab69
+plato-deploy-policy|Rust CI|success|2026-12-27T12:59:26Z|master|b6b0aa4b
+plato-deploy-policy|Rust CI|success|2026-12-26T09:54:35Z|master|51e139fe
+plato-deploy-policy|Rust CI|failure|2026-12-26T07:52:20Z|fix/push-filter-glob|3a7578b9
+plato-deploy-policy|Rust CI|failure|2026-12-26T07:52:19Z|fix/push-filter-glob|3a7578b9
+plato-deploy-policy|Rust CI|success|2026-12-26T07:36:18Z|repair-round|b1aa6bdf
+plato-deploy-policy|Rust CI|success|2026-12-26T07:36:16Z|repair-round|b1aa6bdf
+plato-dynamic-locks|Rust CI|success|2027-01-01T01:50:02Z|master|b9145121
+plato-dynamic-locks|Rust CI|success|2027-01-01T01:39:11Z|fix/push-filter-glob|cff654ca
+plato-dynamic-locks|Rust CI|success|2027-01-01T01:39:08Z|fix/push-filter-glob|cff654ca
+plato-dynamic-locks|Rust CI|failure|2026-12-26T07:52:40Z|fix/push-filter-glob|919d98fb
+plato-dynamic-locks|Rust CI|failure|2026-12-26T07:52:38Z|fix/push-filter-glob|919d98fb
+plato-e2e-pipeline|Rust CI|success|2027-01-01T01:50:07Z|master|6f37cbbf
+plato-e2e-pipeline|Rust CI|success|2027-01-01T01:40:25Z|fix/push-filter-glob|0504fada
+plato-e2e-pipeline|Rust CI|success|2027-01-01T01:40:23Z|fix/push-filter-glob|0504fada
+plato-e2e-pipeline|Rust CI|failure|2026-12-26T07:52:48Z|fix/push-filter-glob|6ee64646
+plato-e2e-pipeline|Rust CI|failure|2026-12-26T07:52:45Z|fix/push-filter-glob|6ee64646
+plato-e2e-pipeline-v2|Rust CI|success|2027-01-01T01:50:11Z|main|53fcadda
+plato-e2e-pipeline-v2|Rust CI|success|2027-01-01T01:42:50Z|fix/push-filter-glob|fa26a2b8
+plato-e2e-pipeline-v2|Rust CI|success|2027-01-01T01:42:46Z|fix/push-filter-glob|fa26a2b8
+plato-e2e-pipeline-v2|Rust CI|failure|2026-12-26T07:53:01Z|fix/push-filter-glob|ce205805
+plato-e2e-pipeline-v2|Rust CI|failure|2026-12-26T07:52:59Z|fix/push-filter-glob|ce205805
+plato-flux-opcodes|Rust CI|success|2027-01-01T01:50:16Z|master|34e8c79a
+plato-flux-opcodes|Rust CI|success|2027-01-01T01:42:46Z|fix/push-filter-glob|3c509452
+plato-flux-opcodes|Rust CI|success|2027-01-01T01:42:43Z|fix/push-filter-glob|3c509452
+plato-flux-opcodes|Rust CI|failure|2026-12-26T07:53:44Z|fix/push-filter-glob|b0647bf0
+plato-flux-opcodes|Rust CI|failure|2026-12-26T07:53:42Z|fix/push-filter-glob|b0647bf0
+plato-forge-daemon|CI|success|2027-01-01T01:47:41Z|main|d70995fe
+plato-forge-daemon|Python CI|success|2027-01-01T01:47:41Z|main|d70995fe
+plato-forge-daemon|Python CI|success|2027-01-01T01:46:25Z|fix/push-filter-glob|30275ef5
+plato-forge-daemon|CI|success|2027-01-01T01:46:25Z|fix/push-filter-glob|30275ef5
+plato-forge-daemon|Python CI|success|2027-01-01T01:46:22Z|fix/push-filter-glob|30275ef5
+plato-forge-daemon|Python CI|success|2026-12-26T08:37:38Z|main|9642da5e
+plato-forge-daemon|CI|success|2026-12-26T08:37:38Z|main|9642da5e
+plato-forge-daemon|CI|success|2026-12-26T08:06:20Z|fix/unmask-test-gate|bfe596c1
+plato-forge-pipeline|Rust CI|success|2027-01-01T01:50:21Z|master|e1d242b0
+plato-forge-pipeline|Rust CI|success|2027-01-01T01:43:26Z|fix/push-filter-glob|f71f5fb0
+plato-forge-pipeline|Rust CI|success|2027-01-01T01:43:24Z|fix/push-filter-glob|f71f5fb0
+plato-forge-pipeline|Rust CI|failure|2026-12-26T07:54:52Z|fix/push-filter-glob|cf4d1344
+plato-forge-pipeline|Rust CI|failure|2026-12-26T07:54:50Z|fix/push-filter-glob|cf4d1344
+plato-hdc-bridge|Python CI|success|2027-01-01T01:47:55Z|main|574d7ec9
+plato-hdc-bridge|Python CI|success|2027-01-01T01:46:26Z|fix/push-filter-glob|369cab1b
+plato-hdc-bridge|Python CI|success|2027-01-01T01:46:24Z|fix/push-filter-glob|369cab1b
+plato-hdc-bridge|Python CI|success|2026-12-26T08:19:43Z|main|b330de9b
+plato-hdc-bridge|Python CI|success|2026-12-26T08:15:36Z|fix/ci-unmask-gate|ad778bc6
+plato-hdc-bridge|Python CI|failure|2026-12-26T07:55:09Z|fix/push-filter-glob|d76967a5
+plato-hdc-bridge|Python CI|failure|2026-12-26T07:55:07Z|fix/push-filter-glob|d76967a5
+plato-hdc-bridge|Python CI|failure|2026-07-12T04:58:09Z|main|a6a8fc75
+plato-hooks|Python CI|success|2027-01-01T01:47:59Z|main|379ab30f
+plato-hooks|Python CI|success|2027-01-01T01:46:29Z|fix/push-filter-glob|7bfa2ca4
+plato-hooks|Python CI|success|2027-01-01T01:46:27Z|fix/push-filter-glob|7bfa2ca4
+plato-hooks|Python CI|success|2026-12-26T08:20:09Z|main|ff4f5218
+plato-hooks|Python CI|success|2026-12-26T08:18:08Z|fix/ci-unmask-gate|541c094c
+plato-hooks|Python CI|failure|2026-12-26T07:55:21Z|fix/push-filter-glob|b97227e5
+plato-hooks|Python CI|failure|2026-12-26T07:55:18Z|fix/push-filter-glob|b97227e5
+plato-hooks|Python CI|failure|2026-05-08T04:31:46Z|main|9c594473
+plato-query-parser|Rust + Python CI|success|2027-01-01T00:23:48Z|main|2d2dcb58
+plato-query-parser|Rust + Python CI|success|2026-12-31T21:57:06Z|pr1|88a61ee8
+plato-query-parser|PLATO Code Review|success|2026-12-27T04:44:18Z|fix/query-meaning|15c11ab6
+plato-query-parser|Rust + Python CI|success|2026-12-27T04:44:18Z|fix/query-meaning|15c11ab6
+plato-query-parser|Rust + Python CI|success|2026-12-27T04:44:14Z|fix/query-meaning|15c11ab6
+plato-query-parser|Rust + Python CI|success|2026-12-26T22:50:04Z|fix/query-meaning|90fee7b7
+plato-query-parser|PLATO Code Review|success|2026-12-26T22:50:04Z|fix/query-meaning|90fee7b7
+plato-query-parser|Rust + Python CI|success|2026-12-26T22:50:01Z|fix/query-meaning|90fee7b7
+plato-room-core|CI|success|2027-01-01T06:06:39Z|main|b3857665
+plato-room-core|CI|failure|2026-12-30T20:00:51Z|main|4099ea07
+plato-room-search|Rust + Python CI|success|2027-01-01T00:23:55Z|main|60b7f6d5
+plato-room-search|Rust + Python CI|success|2026-12-31T21:57:10Z|pr1|cbe4729f
+plato-room-search|PLATO Code Review|success|2026-12-26T22:38:16Z|repair-last-3|39527714
+plato-room-search|Rust + Python CI|success|2026-12-26T22:38:16Z|repair-last-3|39527714
+plato-room-search|Rust + Python CI|success|2026-12-26T22:38:14Z|repair-last-3|39527714
+plato-room-search|Rust + Python CI|success|2026-12-26T05:13:37Z|main|6643f7a0
+plato-room-search|PLATO Code Review|success|2026-12-26T05:04:20Z|ci/push-branch-filter|7f4619bb
+plato-room-search|Rust + Python CI|success|2026-12-26T05:04:20Z|ci/push-branch-filter|7f4619bb
+plato-semantic-sim|Rust + Python CI|success|2027-01-01T00:24:04Z|main|47ebca91
+plato-semantic-sim|CI|success|2027-01-01T00:24:04Z|main|47ebca91
+plato-semantic-sim|CI|success|2026-12-26T22:39:31Z|fix/repair|d6704526
+plato-semantic-sim|Rust + Python CI|success|2026-12-26T22:39:31Z|fix/repair|d6704526
+plato-semantic-sim|Rust + Python CI|success|2026-12-26T22:39:29Z|fix/repair|d6704526
+plato-semantic-sim|CI|failure|2026-12-26T22:29:37Z|fix/repair|b84d8764
+plato-semantic-sim|Rust + Python CI|success|2026-12-26T22:29:37Z|fix/repair|b84d8764
+plato-semantic-sim|Rust + Python CI|success|2026-12-26T22:29:07Z|fix/repair|b84d8764
+plato-temporal-validity|Rust CI|success|2027-01-01T00:24:11Z|main|97a9b824
+plato-temporal-validity|Rust CI|success|2026-12-27T05:13:53Z|fix/repair-faults|dc44cfc1
+plato-temporal-validity|Rust CI|success|2026-12-27T05:13:51Z|fix/repair-faults|dc44cfc1
+plato-temporal-validity|Rust CI|success|2026-12-26T09:27:41Z|main|3962b93e
+plato-temporal-validity|Rust CI|success|2026-12-26T09:16:32Z|fix/push-filter-glob|afa75ee6
+plato-temporal-validity|Rust CI|success|2026-12-26T09:16:30Z|fix/push-filter-glob|afa75ee6
+plato-temporal-validity|Rust CI|failure|2026-12-26T08:03:33Z|fix/push-filter-glob|07031577
+plato-temporal-validity|Rust CI|failure|2026-12-26T08:03:31Z|fix/push-filter-glob|07031577
+plato-tile-batch|Rust CI|success|2027-01-01T06:51:21Z|master|487c9dbe
+plato-tile-batch|Rust CI|success|2027-01-01T06:51:17Z|fix/repair-faults|0b6040d2
+plato-tile-batch|Rust CI|success|2027-01-01T06:51:14Z|fix/repair-faults|0b6040d2
+plato-tile-batch|Rust CI|success|2026-12-27T17:07:30Z|master|d6726480
+plato-tile-batch|Rust CI|success|2026-12-27T05:16:30Z|fix/repair-faults|4922c754
+plato-tile-batch|Rust CI|success|2026-12-27T05:16:28Z|fix/repair-faults|4922c754
+plato-tile-batch|Rust CI|success|2026-12-26T09:27:53Z|master|af7e588b
+plato-tile-batch|Rust CI|success|2026-12-26T09:16:19Z|fix/push-filter-glob|bdde8a4d
+plato-tile-encoder|Rust CI|success|2027-01-01T06:53:55Z|main|16702c6a
+plato-tile-encoder|Rust CI|success|2027-01-01T06:53:47Z|fix/lossless-codecs|9fec11f4
+plato-tile-encoder|Rust CI|success|2027-01-01T06:53:46Z|fix/lossless-codecs|9fec11f4
+plato-tile-encoder|Rust CI|success|2026-12-27T16:54:46Z|main|fd5cf34d
+plato-tile-encoder|Rust CI|success|2026-12-26T22:16:50Z|fix/lossless-codecs|4a99aaf4
+plato-tile-encoder|Rust CI|success|2026-12-26T22:16:48Z|fix/lossless-codecs|4a99aaf4
+plato-tile-encoder|Rust CI|success|2026-12-26T09:28:12Z|main|0f1a9fa4
+plato-tile-encoder|Rust CI|success|2026-12-26T09:16:30Z|fix/push-filter-glob|3711eb93
+plato-tile-priority|Rust CI|success|2027-01-01T06:55:21Z|main|697b3cdf
+plato-tile-priority|Rust CI|success|2027-01-01T06:55:17Z|fix/p2-starvation|eeaa171e
+plato-tile-priority|Rust CI|success|2027-01-01T06:55:15Z|fix/p2-starvation|eeaa171e
+plato-tile-priority|Rust CI|success|2026-12-27T16:18:56Z|main|42b28252
+plato-tile-priority|Rust CI|success|2026-12-26T22:15:15Z|fix/p2-starvation|d9a8588a
+plato-tile-priority|Rust CI|success|2026-12-26T22:15:12Z|fix/p2-starvation|d9a8588a
+plato-tile-priority|Rust CI|success|2026-12-26T09:28:20Z|main|eab5817a
+plato-tile-priority|Rust CI|success|2026-12-26T09:16:24Z|fix/push-filter-glob|d45131f8
+plato-tile-scorer|Rust CI|success|2027-01-01T01:50:31Z|main|0ddf9291
+plato-tile-scorer|Rust CI|success|2027-01-01T01:29:01Z|fix/crate-repairs|ec4c2182
+plato-tile-scorer|Rust CI|success|2027-01-01T01:28:59Z|fix/crate-repairs|ec4c2182
+plato-tile-scorer|Rust CI|failure|2027-01-01T01:27:34Z|fix/crate-repairs|e6c75abf
+plato-tile-scorer|Rust CI|failure|2027-01-01T01:27:32Z|fix/crate-repairs|e6c75abf
+plato-tile-scorer|Rust CI|success|2026-12-27T22:06:43Z|main|f47cd1dd
+plato-tile-scorer|Rust CI|success|2026-12-27T05:21:10Z|fix/crate-repairs|62338d80
+plato-tile-scorer|Rust CI|success|2026-12-27T05:21:07Z|fix/crate-repairs|62338d80
+plato-training-casino|Rust + Python CI|success|2027-01-01T00:24:18Z|main|b50b00e5
+plato-training-casino|Rust + Python CI|success|2026-12-31T21:57:18Z|pr1|924f18db
+plato-training-casino|PLATO Code Review|success|2026-12-27T05:30:10Z|repair-end-0|1d36e2e1
+plato-training-casino|Rust + Python CI|success|2026-12-27T05:30:10Z|repair-end-0|1d36e2e1
+plato-training-casino|Rust + Python CI|success|2026-12-27T05:30:06Z|repair-end-0|1d36e2e1
+plato-training-casino|Rust + Python CI|success|2026-12-27T04:57:43Z|repair-end-0|d28997f7
+plato-training-casino|PLATO Code Review|success|2026-12-27T04:57:43Z|repair-end-0|d28997f7
+plato-training-casino|Rust + Python CI|success|2026-12-27T04:57:40Z|repair-end-0|d28997f7
+plato-trust-beacon|Rust CI|success|2027-01-01T06:57:06Z|master|bc8d4926
+plato-trust-beacon|Rust CI|success|2027-01-01T06:57:01Z|repair-end-0|a840b83b
+plato-trust-beacon|Rust CI|success|2027-01-01T06:56:59Z|repair-end-0|a840b83b
+plato-trust-beacon|Rust CI|success|2026-12-27T15:38:25Z|master|be27d34d
+plato-trust-beacon|Rust CI|success|2026-12-27T15:31:57Z|master|1595cd13
+plato-trust-beacon|Rust CI|success|2026-12-27T05:22:08Z|repair-end-0|cb9d5b68
+plato-trust-beacon|Rust CI|success|2026-12-27T05:22:06Z|repair-end-0|cb9d5b68
+plato-trust-beacon|Rust CI|success|2026-12-27T04:42:39Z|repair-end-0|bacaf505
+policy-chain|CI|success|2027-01-01T05:00:04Z|main|fda58e68
+policy-chain|CI|success|2027-01-01T02:11:51Z|main|607634f1
+policy-chain|CI|success|2026-12-31T05:11:53Z|main|db29c5d9
+polln|CI|success|2027-01-01T00:39:51Z|main|d4cc4c3f
+polln|CI|success|2027-01-01T00:39:24Z|main|899f8a72
+polln|npm_and_yarn in / for table - Update #1843629117|success|2027-01-01T00:39:07Z|main|14a4c7ad
+polln|CI|success|2027-01-01T00:38:53Z|main|14a4c7ad
+polln|CI|success|2027-01-01T00:38:39Z|dependabot/npm_and_yarn/ws-8.23.4|f165c5ff
+polln|CI|success|2027-01-01T00:38:38Z|dependabot/npm_and_yarn/table-6.10.4|05e806bc
+polln|CI|success|2027-01-01T00:38:26Z|main|849c7127
+polln|CI|success|2027-01-01T00:37:57Z|main|58a314c6
+pose-band-cert|CI|success|2027-01-01T03:10:37Z|main|07247866
+pose-band-cert|CI|success|2026-12-30T19:35:03Z|main|2a51b398
+proof-statement-cert|CI|success|2027-01-01T06:40:53Z|main|1a955a3f
+proof-statement-cert|CI|success|2027-01-01T01:06:08Z|main|0bc3d3ee
+proof-statement-cert|CI|success|2027-01-01T00:39:22Z|main|864e25be
+proof-verification-receipt|CI|success|2027-01-01T06:11:45Z|main|3b9fb456
+proof-verification-receipt|CI|success|2026-12-31T23:21:39Z|main|550a5f26
+qroom|ci|success|2027-01-01T07:04:47Z|main|bfd56f32
+qroom|ci|success|2027-01-01T06:59:16Z|feat/l3-sim-page-shell|121b6ec2
+qroom|ci|success|2027-01-01T06:57:49Z|feat/l3-sim-page-shell|bceef40e
+qroom|ci|success|2027-01-01T06:43:49Z|main|e6270dca
+qroom|ci|success|2027-01-01T06:25:49Z|feat/l1-zoo-profiles|cbd290ae
+qroom|ci|success|2027-01-01T06:02:16Z|main|bcf909e1
+qroom|ci|success|2027-01-01T05:56:24Z|feat/l2-chain-walker|53837591
+qroom-client-ruby|NO_RUNS|-|---|---|-
+quilt-atlas|atlas|success|2027-01-01T06:49:51Z|main|4c7f3b64
+quilt-atlas|atlas|success|2026-12-31T23:34:15Z|main|69e8b24b
+quilt-atlas|atlas|success|2026-12-31T14:37:38Z|main|06a699d8
+quilt-atlas|atlas|success|2026-12-31T06:15:38Z|main|55bf56a9
+quilt-atlas|atlas|success|2026-12-30T19:28:51Z|main|cf2a5508
+quilt-atlas|atlas|success|2026-12-30T06:19:01Z|main|3b73c20d
+quilt-atlas|atlas|success|2026-12-29T19:55:27Z|main|18ee393b
+quilt-atlas|atlas|success|2026-12-29T07:01:22Z|main|f0485d34
+quilt-core-os|build|failure|2027-01-01T02:54:57Z|main|325d2429
+quilt-core-os|build|failure|2027-01-01T02:21:19Z|fix/ci-token-permissions|01abd3a4
+quilt-core-os|.github/workflows/build.yml|failure|2026-12-31T21:57:26Z|fix/npm-name-collision-v2|bafe627d
+quilt-core-os|build|failure|2026-12-26T08:33:43Z|fix/ci-token-permissions|99d89108
+quilt-core-os|build|failure|2026-12-26T00:09:45Z|main|c1a8ad65
+quilt-core-os|build|failure|2026-12-26T00:08:42Z|fix/npm-name-collision-v3|69684e09
+quilt-core-os|build|failure|2026-12-24T18:39:50Z|main|c7feb7d6
+quilt-core-os|build|failure|2026-12-24T10:53:50Z|feature/up-to-par|cf2900ea
+quilt-elf|CI|success|2027-01-01T00:25:13Z|master|651fe940
+quilt-elf|CI|success|2026-12-31T04:33:37Z|dependabot/npm_and_yarn/cloudflare/workers-types-5.20261223.1|c952896e
+quilt-elf|npm_and_yarn in /. - Update #1840464548|success|2026-12-31T04:32:32Z|master|21c59f82
+quilt-elf|CI|success|2026-12-26T09:56:47Z|master|21c59f82
+quilt-elf|CI|success|2026-12-26T01:38:49Z|master|b7e91a6a
+quilt-elf|CI|success|2026-12-26T00:25:00Z|master|1490e497
+quilt-elf|CI|success|2026-12-26T00:23:53Z|chore/npm-publish-workflow|23c6f196
+quilt-elf|CI|success|2026-12-26T00:20:10Z|master|b2a76342
+quilt-fleet|CI|success|2027-01-01T00:40:53Z|master|96553f75
+quilt-fleet|CI|success|2027-01-01T00:40:27Z|master|8b4c17a1
+quilt-fleet|CI|success|2027-01-01T00:39:56Z|master|a74a851f
+quilt-fleet|CI|success|2027-01-01T00:27:40Z|dependabot/npm_and_yarn/grpc/grpc-js-1.14.7|20361912
+quilt-fleet|CI|success|2027-01-01T00:27:20Z|dependabot/npm_and_yarn/ioredis-6.2.0|7e4d1aca
+quilt-fleet|npm_and_yarn in / for ioredis - Update #1843583628|success|2027-01-01T00:26:26Z|master|07aa4cbb
+quilt-fleet|npm_and_yarn in / for @grpc/grpc-js - Update #1843583552|success|2027-01-01T00:26:24Z|master|07aa4cbb
+quilt-fleet|CI|success|2027-01-01T00:25:19Z|master|07aa4cbb
+quilt-jetson|ci|success|2027-01-01T00:25:34Z|master|6e7b9421
+quilt-jetson|github_actions in /. - Update #1842035589|success|2026-12-31T14:22:23Z|master|9d82ebda
+quilt-jetson|ci|success|2026-12-28T14:25:41Z|dependabot/cargo/serde-1.0.230|058172dc
+quilt-jetson|cargo in /. - Update #1830645988|success|2026-12-28T14:24:46Z|master|9d82ebda
+quilt-jetson|ci|success|2026-12-27T01:41:17Z|master|9d82ebda
+quilt-jetson|ci|success|2026-12-27T01:09:45Z|fix/ci-ros2-stub-and-stale-lock|4d625e7c
+quilt-jetson|ci|failure|2026-12-26T09:59:16Z|master|7b2670f4
+quilt-jetson|ci|failure|2026-12-26T09:59:11Z|master|1a90dde6
+quilt-k3s|.github/workflows/chaos-ci.yml|failure|2027-01-01T00:25:42Z|main|62bbe47e
+quilt-k3s|PLATO Code Review|success|2026-12-29T14:23:26Z|dependabot/github_actions/github-actions-640176b5ab|901646a5
+quilt-k3s|.github/workflows/chaos-ci.yml|failure|2026-12-29T14:23:23Z|dependabot/github_actions/github-actions-640176b5ab|901646a5
+quilt-k3s|github_actions in /. - Update #1833920677|success|2026-12-29T14:22:31Z|main|e54e60db
+quilt-k3s|PLATO Code Review|success|2026-12-28T09:20:23Z|dependabot/npm_and_yarn/development-dependencies-6cb18dd569|ea0eec70
+quilt-k3s|.github/workflows/chaos-ci.yml|failure|2026-12-28T09:20:19Z|dependabot/npm_and_yarn/development-dependencies-6cb18dd569|ea0eec70
+quilt-k3s|npm_and_yarn in /. - Update #1829555625|success|2026-12-28T09:19:06Z|main|e54e60db
+quilt-k3s|PLATO Code Review|success|2026-12-27T01:31:39Z|fix/ci-chaos-workflow-expression|c115d045
+quilt-mhs|CI|success|2027-01-01T05:22:02Z|main|a63fd434
+quilt-mhs|CI|success|2026-12-31T23:41:23Z|fleet-integration-2026-12-31|5c09d70e
+quilt-mhs|CI|success|2026-12-31T23:18:59Z|main|1ad65fda
+quilt-mhs|CI|success|2026-12-31T22:22:50Z|runnable-lab|43bb0f7d
+quilt-pincher|CI|failure|2027-01-01T00:43:23Z|dependabot/npm_and_yarn/typescript-7.1.2|dc268343
+quilt-pincher|npm_and_yarn in / for typescript - Update #1843639009|success|2027-01-01T00:42:17Z|main|9de299bc
+quilt-pincher|CI|success|2027-01-01T00:40:58Z|main|9de299bc
+quilt-pincher|CI|failure|2027-01-01T00:28:06Z|dependabot/npm_and_yarn/typescript-7.1.2|4c3b5fd0
+quilt-pincher|CI|success|2027-01-01T00:27:59Z|dependabot/npm_and_yarn/eslint-10.17.0|fd47750c
+quilt-pincher|npm_and_yarn in / for typescript - Update #1843585906|success|2027-01-01T00:27:08Z|main|13d5ff3f
+quilt-pincher|npm_and_yarn in / for eslint - Update #1843584978|success|2027-01-01T00:26:55Z|main|13d5ff3f
+quilt-pincher|CI|success|2027-01-01T00:25:48Z|main|13d5ff3f
+quilt-vm-rust|CI|success|2026-12-27T05:21:47Z|fix/quilt-vm-0.2|d407ed75
+quilt-vm-rust|CI|success|2026-12-27T04:49:29Z|fix/quilt-vm-0.2|8258230a
+quilt-vm-wasm|CI|success|2027-01-01T00:26:07Z|master|1614d707
+quilt-vm-wasm|CI|success|2026-12-27T05:24:06Z|repair/published-faults|135aa8cb
+quilt-vm-wasm|CI|success|2026-12-27T05:24:05Z|repair/published-faults|135aa8cb
+quorum-cert|CI|success|2027-01-01T06:30:59Z|main|4179295a
+receipt-explorer|CI|success|2027-01-01T03:10:12Z|main|b48950c8
+receipt-explorer|CI|success|2026-12-31T06:23:39Z|main|d609b4c1
+receipt-ledger|CI|success|2027-01-01T05:35:29Z|main|9782278e
+receipt-ledger|CI|success|2027-01-01T05:06:10Z|main|5beee664
+receipt-ledger|CI|success|2027-01-01T02:11:48Z|main|2714f632
+receipt-ledger|CI|success|2026-12-31T03:10:39Z|main|fdca6346
+receipt-rail|NO_RUNS|-|---|---|-
+recognition-cert|CI|success|2027-01-01T05:00:57Z|main|c5bb880b
+recognition-cert|CI|success|2026-12-31T12:43:54Z|main|cdf995f2
+recognition-cert|CI|failure|2026-12-31T12:40:06Z|main|5262d5d7
+relay-receipt|CI|success|2027-01-01T01:58:01Z|main|ebf8ed23
+relay-receipt|CI|success|2027-01-01T01:28:46Z|main|b24aa11d
+relay-receipt|CI|success|2026-12-31T04:16:05Z|main|d97d7a93
+relay-receipt|CI|failure|2026-12-31T04:12:42Z|main|a6ae6623
+renormalization-group|CI|success|2027-01-01T00:26:13Z|main|e2b19d61
+renormalization-group|CI|success|2026-12-27T05:30:18Z|fix/repair-faults|c7cfc1ef
+renormalization-group|CI|failure|2026-06-11T20:35:02Z|main|afcf93bb
+renormalization-group|CI|failure|2026-06-10T08:54:08Z|main|5d7279df
+renormalization-group|CI|failure|2026-06-09T18:07:52Z|main|9c2f24d5
+renormalization-group|CI|failure|2026-06-08T09:48:21Z|main|4fdb195c
+scitt-lineage-receipt|CI|success|2027-01-01T06:20:58Z|main|7112292d
+scp-handoff|CI|success|2027-01-01T01:01:47Z|main|2168962f
+scp-handoff|CI|success|2026-12-31T23:43:54Z|main|5a981132
+scp-handoff|CI|success|2026-12-31T23:34:44Z|main|0d6d896a
+scp-handoff|CI|success|2026-12-31T23:33:39Z|main|d333e072
+scp-handoff|CI|failure|2026-12-31T23:32:27Z|main|a59c2777
+session-miner|CI|success|2027-01-01T00:26:19Z|master|ce5bdef6
+session-miner|CI|success|2026-12-27T05:23:17Z|fix/crate-repairs|cea48300
+session-miner|CI|failure|2026-06-11T20:35:07Z|master|1955dddd
+session-miner|CI|failure|2026-06-09T18:08:00Z|master|fe92dac6
+session-miner|CI|failure|2026-06-09T04:49:41Z|master|39f51bf6
+session-miner|CI|failure|2026-06-08T09:48:56Z|master|fb1a8326
+si-chromium|ci|success|2027-01-01T00:39:53Z|main|c2810663
+snapkit-rs|CI|success|2027-01-01T00:26:26Z|master|a6acc692
+snapkit-rs|CI|success|2026-12-27T05:28:36Z|repair/published-faults|172342b9
+snapkit-rs|CI|success|2026-12-27T05:28:36Z|repair/published-faults|172342b9
+sonar-vision|CI|success|2027-01-01T02:23:01Z|main|2535fd64
+sonar-vision|sonar-sim-pipeline|success|2027-01-01T02:23:01Z|main|2535fd64
+sonar-vision|sonar-sim-pipeline|success|2027-01-01T02:19:46Z|fix/ci-token-permissions|937ebd90
+sonar-vision|CI|success|2027-01-01T02:19:46Z|fix/ci-token-permissions|937ebd90
+sonar-vision|CI|success|2026-12-26T08:33:54Z|fix/ci-token-permissions|856b98fa
+sonar-vision|sonar-sim-pipeline|failure|2026-12-26T08:33:54Z|fix/ci-token-permissions|856b98fa
+sonar-vision|CI|success|2026-08-31T04:03:58Z|main|6bad026b
+sonar-vision|sonar-sim-pipeline|success|2026-08-31T04:03:58Z|main|6bad026b
+spectral-fingerprint|CI|success|2027-01-01T00:26:31Z|main|ddaf514d
+spectral-fingerprint|CI|success|2026-12-27T04:45:03Z|fix/eigenvalues-and-batch|23bd6222
+spectral-fingerprint|CI|success|2026-12-27T04:45:01Z|fix/eigenvalues-and-batch|23bd6222
+spectral-fingerprint|CI|success|2026-12-26T22:39:40Z|fix/eigenvalues-and-batch|5d24af7e
+spectral-fingerprint|CI|success|2026-12-26T22:39:38Z|fix/eigenvalues-and-batch|5d24af7e
+spectral-fingerprint|CI|failure|2026-06-09T01:29:31Z|main|003d150d
+spectral-fingerprint|CI|failure|2026-06-08T22:53:50Z|main|66723048
+spectral-fingerprint|CI|failure|2026-06-08T22:53:49Z|v0.1.0|66723048
+spectro-core|CI|success|2027-01-01T05:41:03Z|main|d053a5e0
+speedplan-cert|CI|success|2027-01-01T05:20:55Z|ci/msrv-leg-test|f639eb45
+speedplan-cert|CI|success|2027-01-01T01:37:14Z|ci/msrv-leg-test|35e1a4ed
+speedplan-cert|CI|success|2027-01-01T01:27:43Z|main|6521ac82
+speedplan-cert|CI|success|2027-01-01T01:23:12Z|main|08faba10
+speedplan-cert|CI|success|2027-01-01T01:16:23Z|main|77e16d9b
+spreadsheet-engine|CI|success|2027-01-01T07:11:39Z|master|eee77071
+spreadsheet-engine|CI|success|2027-01-01T07:11:34Z|repair|de067bad
+spreadsheet-engine|CI|success|2027-01-01T07:11:31Z|repair|de067bad
+spreadsheet-engine|CI|success|2026-12-30T17:29:52Z|master|64a7154d
+spreadsheet-engine|CI|failure|2026-12-30T13:56:51Z|master|5d51fd91
+spreadsheet-engine|CI|failure|2026-12-30T12:29:56Z|master|2ec0aaa5
+spreadsheet-engine|CI|success|2026-12-27T05:18:28Z|repair|71a1cfc7
+spreadsheet-engine|CI|success|2026-12-27T05:18:26Z|repair|71a1cfc7
+strategy-ecology|CI|success|2027-01-01T00:26:38Z|master|3d942791
+strategy-ecology|CI|success|2026-12-27T05:04:51Z|fix/repair|ce09e0a5
+strategy-ecology|CI|success|2026-12-27T05:04:46Z|fix/repair|1eaa0b52
+strategy-ecology|CI|failure|2026-06-13T20:42:32Z|master|d24465eb
+strategy-ecology|CI|failure|2026-06-09T18:08:11Z|master|0a943434
+strategy-ecology|CI|failure|2026-06-08T10:15:08Z|master|10a36feb
+symplectic-fleet|CI|success|2027-01-01T00:26:44Z|master|13374e56
+symplectic-fleet|CI|success|2026-12-27T04:50:04Z|fix/checks-and-gradients|1340eec7
+symplectic-fleet|CI|success|2026-12-27T01:40:56Z|master|afbd4269
+symplectic-fleet|CI|success|2026-12-27T01:22:48Z|fix/ci-clippy-and-fmt|f7825ece
+symplectic-fleet|CI|success|2026-12-26T22:35:58Z|fix/checks-and-gradients|4e9f89ed
+symplectic-fleet|CI|failure|2026-07-12T04:44:30Z|master|71b025cc
+symplectic-fleet|CI|failure|2026-06-11T20:35:22Z|master|994302f4
+symplectic-fleet|CI|failure|2026-06-10T11:11:43Z|master|410d6fa6
+symplectic-geometry|CI|success|2027-01-01T00:26:50Z|main|ed498613
+symplectic-geometry|CI|success|2026-12-27T05:21:00Z|fix/symplectic-0.2|582faf41
+symplectic-geometry|CI|success|2026-12-27T04:45:52Z|fix/symplectic-0.2|98e456c7
+tapscript-resonance|CI|success|2027-01-01T01:20:53Z|main|ef9393a5
+tapscript-resonance|CI|success|2027-01-01T00:01:56Z|main|1530c45c
+tapscript-resonance|CI|success|2026-12-31T23:46:24Z|main|8ed40af3
+ternary-agent|CI|success|2027-01-01T00:26:56Z|main|f85adfa3
+ternary-agent|CI|success|2026-12-27T05:16:04Z|fix/repair-faults|df3f1592
+ternary-agent|CI|failure|2026-07-12T04:45:02Z|main|44a8672a
+ternary-agent|CI|failure|2026-06-13T22:23:54Z|main|c3618a68
+ternary-agent|CI|failure|2026-06-13T20:44:46Z|main|8b422359
+ternary-agent|CI|failure|2026-06-10T20:38:03Z|main|31112860
+ternary-agent|CI|failure|2026-06-09T18:08:23Z|main|c87acb61
+ternary-agent|CI|success|2026-06-08T10:22:42Z|main|78e4a124
+ternary-dockyard|CI|success|2027-01-01T00:27:02Z|main|bed9fbf7
+ternary-dockyard|CI|success|2026-12-27T05:26:09Z|fix/crate-repairs|8980ce32
+ternary-dockyard|CI|failure|2026-07-12T04:46:47Z|main|963459e6
+ternary-dockyard|CI|failure|2026-06-09T18:10:41Z|main|5260b0aa
+ternary-dockyard|CI|success|2026-06-08T10:14:26Z|main|17bbcd2b
+ternary-engine-q32|CI|success|2027-01-01T02:22:46Z|main|7cd08564
+ternary-engine-q32|CI|success|2026-12-31T01:15:53Z|main|247867fb
+ternary-engine-q32|CI|success|2026-12-30T20:00:48Z|main|a5fc4558
+ternary-fence|CI|success|2027-01-01T00:27:08Z|master|2ebb4d26
+ternary-fence|CI|success|2026-12-27T05:23:55Z|fix/crate-repairs|cfae436a
+ternary-fence|CI|failure|2026-07-12T04:47:23Z|master|702c3ecd
+ternary-fence|CI|failure|2026-06-11T20:56:51Z|master|a90d8633
+ternary-fence|CI|failure|2026-06-08T09:55:52Z|master|e7f0d183
+ternary-grammar|CI|success|2027-01-01T00:27:14Z|master|9e88417e
+ternary-grammar|CI|success|2026-12-27T05:24:53Z|repair/published-faults|8738c531
+ternary-grammar|CI|failure|2026-07-12T04:48:01Z|master|cadd4dee
+ternary-grammar|CI|failure|2026-06-10T20:40:04Z|master|5ce67a30
+ternary-grammar|CI|failure|2026-06-09T18:12:18Z|master|68a33957
+ternary-grammar|CI|failure|2026-06-08T10:12:07Z|master|adbabf1e
+ternary-semaphore|CI|success|2027-01-01T00:27:20Z|master|d2b7820f
+ternary-semaphore|CI|success|2026-12-27T05:13:19Z|fix/repair-faults|2668840e
+ternary-semaphore|CI|failure|2026-07-12T04:50:55Z|master|8ba7df88
+ternary-semaphore|CI|failure|2026-06-13T21:47:36Z|master|cab142d5
+ternary-semaphore|CI|failure|2026-06-10T08:55:34Z|master|bd7200d6
+ternary-semaphore|CI|failure|2026-06-09T18:16:17Z|master|7a51d164
+ternary-semaphore|CI|success|2026-06-08T10:03:22Z|master|d8eb26e5
+ternary-spreadsheet|CI|success|2027-01-01T00:27:26Z|master|6c200908
+ternary-spreadsheet|CI|success|2026-12-27T05:20:35Z|fix/repair-faults|a29c8e6c
+ternary-spreadsheet|CI|success|2026-07-13T05:08:03Z|master|00f3c217
+ternary-spreadsheet|CI|success|2026-07-13T00:22:50Z|production-round4-2026-07-11|2bd81f74
+ternary-spreadsheet|CI|failure|2026-07-12T04:51:15Z|master|ce629907
+ternary-spreadsheet|CI|failure|2026-06-13T21:47:41Z|master|0251374c
+ternary-spreadsheet|CI|failure|2026-06-13T20:55:48Z|master|387379ea
+ternary-spreadsheet|CI|failure|2026-06-13T20:53:40Z|master|4bf69c1c
+ternary-tidelight|CI|success|2027-01-01T00:27:32Z|main|9a0ee6b5
+ternary-tidelight|CI|success|2026-12-27T05:24:46Z|fix/crate-repairs|66a2eb4c
+ternary-tidelight|CI|failure|2026-07-12T04:51:41Z|main|2da5a09e
+ternary-tidelight|CI|failure|2026-06-10T20:43:04Z|main|7f2d71ba
+ternary-tidelight|CI|failure|2026-06-09T18:17:09Z|main|73908441
+ternary-tidelight|CI|failure|2026-06-08T10:04:07Z|main|7405dbf1
+topo-sonata|CI|success|2027-01-01T00:27:39Z|main|815c94de
+topo-sonata|CI|success|2026-12-27T05:27:00Z|repair/published-faults|d117a412
+topo-sonata|CI|failure|2026-07-12T04:52:58Z|main|8acdcd38
+topo-sonata|CI|failure|2026-06-11T20:37:04Z|main|20a8bde7
+topo-sonata|CI|failure|2026-06-09T18:18:00Z|main|cd578a8d
+topo-sonata|CI|failure|2026-06-08T09:48:06Z|main|9d3d6f09
+training-order-cert|CI|success|2027-01-01T06:11:31Z|main|ceee0d14
+training-order-cert|CI|success|2027-01-01T03:40:51Z|main|caae182d
+training-order-cert|CI|success|2027-01-01T01:14:50Z|main|fe6b3153
+training-order-cert|CI|success|2027-01-01T01:13:19Z|main|536ec979
+Tripartite-LFM|NO_RUNS|-|---|---|-
+triplet-miner-rs|CI|success|2027-01-01T00:27:47Z|main|e2b7949a
+triplet-miner-rs|CI|success|2026-12-27T05:05:48Z|fix/repair|371e9777
+triplet-miner-rs|CI|success|2026-12-27T05:05:46Z|fix/repair|371e9777
+triplet-miner-rs|CI|success|2026-05-27T22:12:17Z|main|ef0cfe1e
+triplet-miner-rs|CI|failure|2026-05-27T22:07:41Z|main|fd3aa0c3
+triplet-miner-rs|.github/workflows/ci.yml|failure|2026-05-27T22:03:42Z|main|109967a8
+triplet-miner-rs|.github/workflows/ci.yml|failure|2026-05-27T22:02:21Z|main|79ca5447
+triplet-miner-rs|.github/workflows/ci.yml|failure|2026-05-27T22:00:39Z|main|41923e16
+udg-verifier|CI|success|2027-01-01T03:10:46Z|main|1693f795
+udg-verifier|CI|success|2026-12-30T22:52:36Z|main|a978e59b
+uv-cache-guardian|CI|success|2027-01-01T00:27:53Z|main|00d1f2f8
+uv-cache-guardian|CI|success|2026-12-27T05:28:11Z|repair-end-0|985f3dd6
+uv-cache-guardian|CI|success|2026-12-27T04:54:19Z|repair-end-0|4f9eb40e
+uv-cache-guardian|CI|failure|2026-07-12T04:53:16Z|main|5683cd7f
+uv-cache-guardian|CI|failure|2026-06-08T10:31:10Z|main|bb5f106e
+uv-cache-guardian|CI|failure|2026-06-08T10:31:09Z|main|6f5ec8ec
+uv-cache-guardian|CI|failure|2026-06-02T09:20:40Z|main|7fb88d6f
+vera|github_actions in /. - Update #1827644307|failure|2026-12-28T00:29:38Z|main|d70e2a10
+vera|cargo in /. - Update #1827644301|success|2026-12-28T00:29:38Z|main|d70e2a10
+vera|pip in /. - Update #1827644294|success|2026-12-28T00:29:38Z|main|d70e2a10
+vera|pip in / for numpy - Update #1825183597|success|2026-12-26T09:57:26Z|main|b1025e1d
+vera|cargo in / for sha2 - Update #1825183538|success|2026-12-26T09:57:15Z|main|b1025e1d
+vera|pip in / for mkdocs - Update #1825183495|success|2026-12-26T09:57:10Z|main|b1025e1d
+vera|github_actions in /. - Update #1810079030|failure|2026-12-21T23:45:55Z|main|04784b1b
+vera|cargo in /. - Update #1810079009|success|2026-12-21T23:45:54Z|main|04784b1b
+verdict-bind|NO_RUNS|-|---|---|-
+verdict-log|CI|success|2027-01-01T05:00:38Z|main|d39b73f2
+verdict-log|CI|success|2026-12-30T16:42:02Z|main|29450837
+wasserstein-agents|CI|success|2027-01-01T00:28:06Z|main|73e4c070
+wasserstein-agents|CI|success|2026-12-27T04:51:07Z|repair|3bd7f295
+wasserstein-agents|CI|success|2026-12-27T04:51:05Z|repair|3bd7f295
+wasserstein-agents|CI|success|2026-12-27T01:41:01Z|main|c765c380
+wasserstein-agents|CI|success|2026-12-27T01:22:50Z|fix/ci-fmt-check|3069ebdd
+wasserstein-agents|CI|success|2026-12-27T01:22:21Z|fix/ci-fmt-check|3069ebdd
+wasserstein-agents|CI|success|2026-12-27T01:21:37Z|fix/ci-fmt-check|9217c0cd
+wasserstein-agents|CI|success|2026-12-26T22:56:56Z|repair|ae442286
+webgpu-profiler|Python CI|success|2027-01-01T00:28:12Z|main|abfdff2e
+webgpu-profiler|Node.js CI|success|2027-01-01T00:28:12Z|main|abfdff2e
+webgpu-profiler|Node.js CI|success|2026-12-31T21:57:23Z|pr158|70f9ad2f
+webgpu-profiler|Node.js CI|success|2026-12-31T21:56:22Z|pr159|0f15d493
+webgpu-profiler|Node.js CI|failure|2026-12-31T21:56:20Z|pr153|db435648
+webgpu-profiler|Node.js CI|failure|2026-12-31T21:56:18Z|pr152|3319eac5
+webgpu-profiler|Node.js CI|success|2026-12-31T21:55:09Z|chore/modernise-test-toolchain|a0cb78eb
+webgpu-profiler|Node.js CI|success|2026-12-28T09:10:57Z|dependabot-npm_and_yarn-eslint-tw-10.17.0|1a615657
+weight-audit-kit|CI|success|2027-01-01T02:11:59Z|main|c4bafc39
+weight-journal|CI|success|2027-01-01T05:00:48Z|main|6f1ff99d
+weight-journal|CI|success|2026-12-30T17:29:19Z|main|d89dc1e3
+weight-journal|CI|failure|2026-12-30T16:42:27Z|main|fc82f819
+west-african-math-rs|CI|success|2027-01-01T07:15:50Z|master|db8114c8
+west-african-math-rs|CI|success|2027-01-01T07:15:20Z|repair|d677b031
+west-african-math-rs|CI|success|2026-12-27T11:05:29Z|master|1518e4ad
+west-african-math-rs|CI|success|2026-12-27T10:15:32Z|master|dab031a3
+west-african-math-rs|CI|success|2026-12-27T08:22:50Z|master|3269c8cc
+west-african-math-rs|CI|success|2026-12-27T05:03:33Z|repair|ceb165cf
+west-african-math-rs|CI|success|2026-12-27T04:55:41Z|master|435774ea
+west-african-math-rs|CI|success|2026-12-27T04:55:14Z|master|2f435c1c
+zero-poc|think|success|2027-01-01T01:19:42Z|main|6e5b88b0
+zero-poc|think|success|2026-12-31T19:55:21Z|main|450a2e58
+zero-poc|think|success|2026-12-31T12:06:36Z|main|7c4d204c
+zero-poc|think|success|2026-12-31T03:54:36Z|main|55bd5029
+zero-poc|think|success|2026-12-30T23:40:47Z|main|c1ce2b41
+zero-poc|think|success|2026-12-30T18:06:59Z|main|02c4e919
+zero-poc|think|success|2026-12-30T10:31:54Z|main|48a64bb5
+zero-poc|think|success|2026-12-30T02:57:03Z|main|fe6df32f

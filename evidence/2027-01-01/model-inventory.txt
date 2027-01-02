@@ -1,0 +1,22 @@
+# generated 2027-01-01 by the local evidence collector
+
+NAME                       ID              SIZE     PROCESSOR    CONTEXT    RUNNER      UNTIL            
+qwen3-coder-next:latest    ca06e9e4087c    52 GB    100% GPU     16384      llamacpp    2 hours from now    
+
+NAME                           ID              SIZE      MODIFIED     
+qwen4:35b-a3b-ud-q4kxl         17bcbb848f77    36 GB     27 hours ago    
+qwen3-coder-next:latest        ca06e9e4087c    51 GB     4 days ago      
+wide4-gemma3-sft2:latest       7dc927b9ae48    2.4 GB    8 days ago      
+wide4-gemma3-sft1:latest       92b50e111b8c    2.4 GB    8 days ago      
+neon-brass-gemma-v2f:latest    00b32c57b9dc    3.3 GB    12 days ago     
+neon-brass-gemma:latest        b010090068fa    3.3 GB    13 days ago     
+qwen3.5:9b                     858794931249    6.6 GB    2 weeks ago     
+qwen3-coder:latest             46d0c884968e    18 GB     2 months ago    
+llama3.2:3b                    a80c4f17acd5    2.0 GB    2 months ago    
+
+1.4.0
+
+:8001 -> 000
+:8003 -> 000
+:8005 -> 000
+:11434 -> 200

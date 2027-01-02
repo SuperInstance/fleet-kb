@@ -1,0 +1,12 @@
+# generated 2027-01-01T18:53:46Z -- cargo publish -p flux-trace attempt 1 (dir /tmp/fluxpub/crates/flux-trace)
+    Updating crates.io index
+   Packaging flux-trace v0.1.0 (/tmp/fluxpub/crates/flux-trace)
+    Packaged 20 files, 155.8KiB (38.3KiB compressed)
+   Verifying flux-trace v0.1.0 (/tmp/fluxpub/crates/flux-trace)
+   Compiling flux-trace v0.1.0 (/tmp/fluxpub/target/package/flux-trace-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.29s
+   Uploading flux-trace v0.1.0 (/tmp/fluxpub/crates/flux-trace)
+    Uploaded flux-trace v0.1.0 to registry `crates-io`
+note: waiting for flux-trace v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published flux-trace v0.1.0 at registry `crates-io`

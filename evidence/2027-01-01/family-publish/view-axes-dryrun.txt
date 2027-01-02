@@ -1,0 +1,9 @@
+# generated 2027-01-01T16:23:23Z -- cargo publish -p view-axes --dry-run (dir /home/caseydigennaro/groksetup/view-axes)
+    Updating crates.io index
+   Packaging view-axes v0.1.0 (/home/caseydigennaro/groksetup/view-axes)
+    Packaged 12 files, 32.6KiB (9.9KiB compressed)
+   Verifying view-axes v0.1.0 (/home/caseydigennaro/groksetup/view-axes)
+   Compiling view-axes v0.1.0 (/home/caseydigennaro/groksetup/view-axes/target/package/view-axes-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.47s
+   Uploading view-axes v0.1.0 (/home/caseydigennaro/groksetup/view-axes)
+warning: aborting upload due to dry run

@@ -1,0 +1,18 @@
+# generated 2027-01-01 by the evidence collector
+
+receipts.json fetched: 10994 bytes
+  schema         qroom-public-receipts/v1
+  source_commit  c18e0ed744bdce6373bf1102e46fcd6c6faa52a4
+  file_count     61
+  total_bytes    412348
+
+checked 61 files against the receipts
+ALL PUBLISHED FILES MATCH THEIR RECEIPTS BYTE FOR BYTE
+receipts.json fetched: 10994 bytes
+  schema         qroom-public-receipts/v1
+  source_commit  c18e0ed744bdce6373bf1102e46fcd6c6faa52a4
+  file_count     61
+  total_bytes    412348
+
+checked 61 files against the receipts
+ALL PUBLISHED FILES MATCH THEIR RECEIPTS BYTE FOR BYTE

@@ -1,0 +1,35 @@
+# generated 2027-01-01 by the local evidence collector
+
+casting-call|#1|docs/m3-1-flash-capabilities|MERGEABLE|docs: a cited audit of MINIMAX_M3_1_FLASH, and what it earns
+fleet-handoff|#6|claude/project-thread-074z4b|MERGEABLE|docs-kit: the README and figure standard for every release
+PersonalLog|#143|dependabot/npm_and_yarn/playwright/test-1.66.1|MERGEABLE|chore(deps-dev): bump @playwright/test from 1.63.0 to 1.66.1
+PersonalLog|#142|dependabot/npm_and_yarn/typescript-7.1.2|MERGEABLE|chore(deps-dev): bump typescript from 5.9.3 to 7.1.2
+PersonalLog|#141|dependabot/npm_and_yarn/react-dom-19.3.1|MERGEABLE|chore(deps): bump react-dom from 19.3.0 to 19.3.1
+PersonalLog|#140|dependabot/npm_and_yarn/vitest/ui-5.1.2|MERGEABLE|chore(deps-dev): bump @vitest/ui from 4.1.10 to 5.1.2
+PersonalLog|#139|dependabot/npm_and_yarn/eslint-10.17.0|MERGEABLE|chore(deps-dev): bump eslint from 10.15.0 to 10.17.0
+PersonalLog|#138|dependabot/npm_and_yarn/fake-indexeddb-6.2.9|MERGEABLE|chore(deps-dev): bump fake-indexeddb from 6.2.5 to 6.2.9
+PersonalLog|#137|dependabot/npm_and_yarn/js-yaml-5.6.2|MERGEABLE|chore(deps): bump js-yaml from 4.3.3 to 5.6.2
+PersonalLog|#136|dependabot/npm_and_yarn/testing-library/user-event-14.6.15|MERGEABLE|chore(deps-dev): bump @testing-library/user-event from 14.6.13 to 14.6.15
+devils-seat|#1|ci/inception-gates|MERGEABLE|ci: gate devils-seat — fmt, clippy -D warnings, suite, MSRV 1.75.0
+consensus-watch|#1|ci/inception-gates|MERGEABLE|ci: gate consensus-watch — fmt, clippy -D warnings, suite, declared MSRV 1.75.0
+attempt-complete|#2|ci/inception-gates|MERGEABLE|ci: gate attempt-complete — fmt, clippy -D warnings, suite, MSRV 1.75.0
+synesis|#1|fix/ci-token-permissions|MERGEABLE|ci: grant the token scopes this workflow needs
+quilt-core-os|#5|fix/snapcraft-install-via-snap|MERGEABLE|ci: install snapcraft from the snap store, not apt
+quilt-core-os|#1|fix/npm-name-collision-v2|CONFLICTING|rename: quilt-core -> @superinstance/quilt-core
+CognitiveEngine|#101|dependabot/npm_and_yarn/typescript-eslint/parser-8.79.0|MERGEABLE|chore(deps-dev): bump @typescript-eslint/parser from 8.77.0 to 8.79.0
+kv-tier|#1|ci/inception-gates|MERGEABLE|ci: gate kv-tier — fmt, clippy -D warnings, suite, MSRV 1.74.0 (ARM runner)
+quilt-pincher|#43|fix/typescript-7.1.2-support|MERGEABLE|build(deps-dev): adopt TypeScript 7.1.2 via the npm:typescript alias (supersedes #40)
+quilt-pincher|#40|dependabot/npm_and_yarn/typescript-7.1.2|MERGEABLE|build(deps-dev): bump typescript from 5.9.3 to 7.1.2
+verdict-bind|#1|ci/inception-gates|MERGEABLE|ci: gate verdict-bind — fmt, clippy -D warnings, suite, MSRV 1.74.0
+fleet-cell|#1|ci/inception-gates|MERGEABLE|ci: gate fleet-cell — fmt, clippy -D warnings, suite, MSRV 1.74.0
+JetsonClaw1-vessel|#2|fix/flux-ast-0.2|MERGEABLE|flux-ast 0.2.0: queries see inside delegation, honest description
+JetsonClaw1-vessel|#1|fix/cocapn-cli|MERGEABLE|cocapn-cli: clamp progress, keep output to one line, drop unsourced chip ratings (0.2.0)
+AI-Writings|#98|library/v1|CONFLICTING|LIBRARY: file the whole record into one structured, readable corpus
+plato-deploy-policy|#2|fix/push-filter-glob|CONFLICTING|ci: match every branch name in the push trigger
+polln|#84|dependabot/npm_and_yarn/opentelemetry-dependencies-a0613124ef|MERGEABLE|chore(deps): Bump the opentelemetry-dependencies group across 1 directory with 4 updates
+quilt-k3s|#16|dependabot/github_actions/github-actions-640176b5ab|MERGEABLE|build(deps): bump actions/checkout from 4 to 7 in the github-actions group
+quilt-k3s|#14|fix/ci-chaos-workflow-expression|MERGEABLE|fix(ci): make chaos-ci.yml parse (GitHub rejected the whole file) and make the gauntlet reach its cluster
+quilt-jetson|#18|dependabot/github_actions/dtolnay/rust-toolchain-1.120|MERGEABLE|chore(ci): Bump dtolnay/rust-toolchain from 1.89 to 1.120
+quilt-jetson|#17|dependabot/cargo/thiserror-2.0|MERGEABLE|chore(deps): Bump thiserror from 1.0.69 to 2.0.21
+quilt-jetson|#15|dependabot/cargo/axum-0.8|MERGEABLE|chore(deps): Bump axum from 0.7.9 to 0.8.9
+quilt-jetson|#12|negative-control/guard-must-go-red|MERGEABLE|NEGATIVE CONTROL (do not merge): guard must go red when the trigger is dead

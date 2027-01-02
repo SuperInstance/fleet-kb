@@ -1,0 +1,21 @@
+# generated 2027-01-02T00:23:44Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+warning: unused variable: `addr`
+   --> crates/flux-holonomy/src/commutator.rs:129:33
+    |
+129 |             Instr::StoreConst { addr, value } => {
+    |                                 ^^^^ help: try ignoring the field: `addr: _`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `flux-holonomy` (lib) generated 1 warning (run `cargo fix --lib -p flux-holonomy` to apply 1 suggestion)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.02s
+     Running tests/false_positive_control.rs (target/debug/build/flux-holonomy/97cf982fd5741779/out/false_positive_control-97cf982fd5741779)
+
+running 4 tests
+test every_control_pair_in_the_corpus_is_silent ... ok
+test disjoint_register_writes_are_also_silent ... ok
+test the_static_filter_clears_the_provably_disjoint_pair ... ok
+test the_control_pair_has_a_zero_defect ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

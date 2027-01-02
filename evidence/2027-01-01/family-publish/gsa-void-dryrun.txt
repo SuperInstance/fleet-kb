@@ -1,0 +1,9 @@
+# generated 2027-01-01T13:50:06Z -- cargo publish -p gsa-void --dry-run (dir /home/caseydigennaro/groksetup/gsa-void)
+    Updating crates.io index
+   Packaging gsa-void v0.1.0 (/home/caseydigennaro/groksetup/gsa-void)
+    Packaged 12 files, 31.6KiB (9.6KiB compressed)
+   Verifying gsa-void v0.1.0 (/home/caseydigennaro/groksetup/gsa-void)
+   Compiling gsa-void v0.1.0 (/home/caseydigennaro/groksetup/gsa-void/target/package/gsa-void-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.40s
+   Uploading gsa-void v0.1.0 (/home/caseydigennaro/groksetup/gsa-void)
+warning: aborting upload due to dry run

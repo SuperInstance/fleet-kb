@@ -1,0 +1,9 @@
+# generated 2027-01-01T14:41:11Z -- cargo publish -p mean-refuse --dry-run (dir /home/caseydigennaro/groksetup/mean-refuse)
+    Updating crates.io index
+   Packaging mean-refuse v0.1.0 (/home/caseydigennaro/groksetup/mean-refuse)
+    Packaged 11 files, 25.0KiB (8.2KiB compressed)
+   Verifying mean-refuse v0.1.0 (/home/caseydigennaro/groksetup/mean-refuse)
+   Compiling mean-refuse v0.1.0 (/home/caseydigennaro/groksetup/mean-refuse/target/package/mean-refuse-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.42s
+   Uploading mean-refuse v0.1.0 (/home/caseydigennaro/groksetup/mean-refuse)
+warning: aborting upload due to dry run

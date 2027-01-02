@@ -1,0 +1,3 @@
+# generated 2027-01-01T21:21:21Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+crate	version	repo	sha	verdict	files	remote_sha	detail
+eval-seal	0.1.0	SuperInstance/eval-seal	711b8bd1543ca32502c108419dd7c8af50430424	TAGGED	21	711b8bd1543ca32502c108419dd7c8af50430424	21/21 published source files matched byte for byte; committed version 0.1.0; remote verified

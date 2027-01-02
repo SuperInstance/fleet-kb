@@ -1,0 +1,44 @@
+# generated 2027-01-01T18:59:41Z -- crates.io state of every crate published this session
+# source: crates.io API, User-Agent sent on every request
+# a 'license' of '(see artifact)' means the API summary left it empty -- read the tarball for the truth
+# crates checked: 32
+#
+| crate | version | created_at (UTC) | license (API summary) | repository |
+|---|---|---|---|---|
+| relam-numeric | 0.1.0 | 2027-01-01T11:34:45.835764Z | (see artifact) | https://github.com/SuperInstance/relam-rs |
+| relam-entropy | 0.1.0 | 2027-01-01T11:47:18.207344Z | (see artifact) | https://github.com/SuperInstance/relam-rs |
+| relam-transfer | 0.1.0 | 2027-01-01T11:57:33.03365Z | (see artifact) | https://github.com/SuperInstance/relam-rs |
+| relam-capacity | 0.1.0 | 2027-01-01T12:07:47.093658Z | (see artifact) | https://github.com/SuperInstance/relam-rs |
+| relam-ks | 0.1.0 | 2027-01-01T12:18:01.445384Z | (see artifact) | https://github.com/SuperInstance/relam-rs |
+| act-replay | 0.1.0 | 2027-01-01T12:38:33.763445Z | (see artifact) | https://github.com/SuperInstance/act-replay |
+| axis-echogram | 0.1.0 | 2027-01-01T11:46:29.977768Z | (see artifact) | https://github.com/SuperInstance/axis-echogram |
+| axis-sheet | 0.1.0 | 2027-01-01T12:28:20.411331Z | (see artifact) | https://github.com/SuperInstance/axis-sheet |
+| call-card | 0.1.0 | 2027-01-01T12:48:46.912946Z | (see artifact) | https://github.com/SuperInstance/call-card |
+| cell-shift | 0.1.0 | 2027-01-01T12:59:00.480712Z | (see artifact) | https://github.com/SuperInstance/cell-shift |
+| claim-kind | 0.1.0 | 2027-01-01T13:09:13.572129Z | (see artifact) | https://github.com/SuperInstance/claim-kind |
+| disagree-keep | 0.1.0 | 2027-01-01T13:19:26.772928Z | (see artifact) | https://github.com/SuperInstance/disagree-keep |
+| dual-surprise | 0.1.0 | 2027-01-01T13:29:39.868937Z | (see artifact) | https://github.com/SuperInstance/dual-surprise |
+| error-demand | 0.1.0 | 2027-01-01T13:39:53.675265Z | (see artifact) | https://github.com/SuperInstance/error-demand |
+| gsa-void | 0.1.0 | 2027-01-01T13:50:06.992222Z | (see artifact) | https://github.com/SuperInstance/gsa-void |
+| gsv-group | 0.1.0 | 2027-01-01T14:00:20.046813Z | (see artifact) | https://github.com/SuperInstance/gsv-group |
+| heading-kind | 0.1.0 | 2027-01-01T14:10:33.257613Z | (see artifact) | https://github.com/SuperInstance/heading-kind |
+| key-lines | 0.1.0 | 2027-01-01T14:20:46.4586Z | (see artifact) | https://github.com/SuperInstance/key-lines |
+| layout-receipt | 0.1.0 | 2027-01-01T14:30:59.343686Z | (see artifact) | https://github.com/SuperInstance/layout-receipt |
+| mean-refuse | 0.1.0 | 2027-01-01T14:41:12.440028Z | (see artifact) | https://github.com/SuperInstance/mean-refuse |
+| nmea-hdm | 0.1.0 | 2027-01-01T14:51:25.599561Z | (see artifact) | https://github.com/SuperInstance/nmea-hdm |
+| nmea-rot | 0.1.0 | 2027-01-01T15:01:38.885807Z | (see artifact) | https://github.com/SuperInstance/nmea-rot |
+| nmea-rsa | 0.1.0 | 2027-01-01T15:11:52.103017Z | (see artifact) | https://github.com/SuperInstance/nmea-rsa |
+| nmea-vbw | 0.1.0 | 2027-01-01T15:22:05.539785Z | (see artifact) | https://github.com/SuperInstance/nmea-vbw |
+| pass-scope | 0.1.0 | 2027-01-01T15:32:18.547553Z | (see artifact) | https://github.com/SuperInstance/pass-scope |
+| scale-sense | 0.1.0 | 2027-01-01T15:42:31.442572Z | (see artifact) | https://github.com/SuperInstance/scale-sense |
+| snap-receipt | 0.1.0 | 2027-01-01T15:52:44.279829Z | (see artifact) | https://github.com/SuperInstance/snap-receipt |
+| speed-kind | 0.1.0 | 2027-01-01T16:02:57.473095Z | (see artifact) | https://github.com/SuperInstance/speed-kind |
+| tminus-refine | 0.1.0 | 2027-01-01T16:13:10.779733Z | (see artifact) | https://github.com/SuperInstance/tminus-refine |
+| view-axes | 0.1.0 | 2027-01-01T16:23:23.923401Z | (see artifact) | https://github.com/SuperInstance/view-axes |
+| wire-letter | 0.1.0 | 2027-01-01T16:33:37.266427Z | (see artifact) | https://github.com/SuperInstance/wire-letter |
+| flux-trace | 0.1.0 | 2027-01-01T18:53:44.683301Z | (see artifact) | https://github.com/SuperInstance/flux-geometry |
+| flux-exec-sheaf | 0.1.0 | (see artifact) | Cellular sheaf on a FLUX execution graph: coboundary, sheaf Laplacian, |
+
+## Totals
+#
+- published and registry-verified: 33 of 33

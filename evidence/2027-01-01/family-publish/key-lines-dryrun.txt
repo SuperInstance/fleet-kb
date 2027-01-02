@@ -1,0 +1,9 @@
+# generated 2027-01-01T14:20:46Z -- cargo publish -p key-lines --dry-run (dir /home/caseydigennaro/groksetup/key-lines)
+    Updating crates.io index
+   Packaging key-lines v0.1.0 (/home/caseydigennaro/groksetup/key-lines)
+    Packaged 12 files, 22.9KiB (7.9KiB compressed)
+   Verifying key-lines v0.1.0 (/home/caseydigennaro/groksetup/key-lines)
+   Compiling key-lines v0.1.0 (/home/caseydigennaro/groksetup/key-lines/target/package/key-lines-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.42s
+   Uploading key-lines v0.1.0 (/home/caseydigennaro/groksetup/key-lines)
+warning: aborting upload due to dry run

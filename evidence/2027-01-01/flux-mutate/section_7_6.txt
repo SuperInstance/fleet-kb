@@ -1,0 +1,34 @@
+# generated 2027-01-02T01:17:07Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+# the five §7.6 numbers, on the SECOND corpus (seed 0x5CA1_AB1E_0000_0002)
+# captured 2027-01-02T01:16:34Z from the pushed tree at 47f1b40
+# command: cargo test -p flux-mutate --test section_7_6 -- --nocapture
+# note: the test FAILS on purpose -- §7.6.3 fires, by the design's own prediction.
+
+
+running 2 tests
+test the_labels_sound_before_the_numbers_are_read ... ok
+[1] separation: threshold 1 (zero false positives on 500 negatives), recall 452/500 = 0.904 on the positives (floor 0.80)
+    C1 caught by the commutator: 250/250; C2 caught by the sheaf: 202/250
+[2] syntax leakage: 0/250 control programs produce a non-zero defect or an H_coh above tau0 = 0, so 0.0000 (ceiling 0.05)
+[3] degeneracy: 48/250 C0/C2 pairs have identical H_coh, so 0.1920 (ceiling 0.10)
+[4] dialect FluxCoreRust: threshold 1, recall 226/250 = 0.904 (passes in the other)
+[4] dialect FluxRuntimeSystemB: threshold 1, recall 226/250 = 0.904 (passes in the other)
+[5] performance: mean 31.328 us per program end to end (decode, interpret, score) over 1000 programs, worst 86.723 us; the scoring alone averages 24.352 us (budget 50.0 us, opt-level=2)
+    restricted to the breaks still broken at the halt: 0/202 pairs identical, so 0.0000
+1 of the five §7.6 gates FIRE on this corpus:
+  §7.6.3 FIRES: the degeneracy is 0.1920, above the ceiling of 0.10
+
+thread 'the_five_falsification_numbers' (3583048) panicked at crates/flux-mutate/tests/section_7_6.rs:407:5:
+1 of the five §7.6 gates fire:
+§7.6.3 FIRES: the degeneracy is 0.1920, above the ceiling of 0.10
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test the_five_falsification_numbers ... FAILED
+
+failures:
+
+failures:
+    the_five_falsification_numbers
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+error: test failed, to rerun pass `-p flux-mutate --test section_7_6`

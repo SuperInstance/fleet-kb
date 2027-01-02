@@ -1,0 +1,27 @@
+# generated 2027-01-02T00:23:44Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.00s
+     Running tests/loop_detection.rs (target/debug/build/flux-holonomy/4f55e5132fa6d8a9/out/loop_detection-4f55e5132fa6d8a9)
+
+running 4 tests
+test a_closed_window_is_found_when_one_exists ... ok
+test the_holonomy_of_a_closed_window_measures_the_fiber ... ok
+test the_found_window_is_really_pi_closed ... ok
+test no_window_is_found_when_none_exists ... FAILED
+
+failures:
+
+---- no_window_is_found_when_none_exists stdout ----
+
+thread 'no_window_is_found_when_none_exists' (3202404) panicked at crates/flux-holonomy/tests/loop_detection.rs:93:5:
+assertion `left == right` failed
+  left: Some(Window { i: 0, j: 1 })
+ right: None
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    no_window_is_found_when_none_exists
+
+test result: FAILED. 3 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p flux-holonomy --test loop_detection`

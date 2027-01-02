@@ -1,0 +1,35 @@
+# generated 2027-01-02T00:23:44Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+warning: unreachable statement
+   --> crates/flux-holonomy/src/commutator.rs:187:5
+    |
+186 |     return Defect::zero();
+    |     --------------------- any code following this expression is unreachable
+187 |     let outcome = replay_pair(pre, a, b, limit);
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ unreachable statement
+    |
+    = note: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `flux-holonomy` (lib) generated 1 warning
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.00s
+     Running tests/aliased_store_load.rs (target/debug/build/flux-holonomy/d6e636e4b2d3e138/out/aliased_store_load-d6e636e4b2d3e138)
+
+running 3 tests
+test the_aliased_diamond_has_a_non_zero_defect ... FAILED
+test the_static_filter_refuses_to_clear_the_aliased_pair ... ok
+test the_two_orders_really_do_differ ... ok
+
+failures:
+
+---- the_aliased_diamond_has_a_non_zero_defect stdout ----
+
+thread 'the_aliased_diamond_has_a_non_zero_defect' (3187111) panicked at crates/flux-holonomy/tests/aliased_store_load.rs:53:5:
+the aliased diamond must not be silent
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    the_aliased_diamond_has_a_non_zero_defect
+
+test result: FAILED. 2 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p flux-holonomy --test aliased_store_load`

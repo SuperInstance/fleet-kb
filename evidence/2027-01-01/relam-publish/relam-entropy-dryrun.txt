@@ -1,0 +1,10 @@
+# generated 2027-01-01T11:47:17Z -- cargo publish -p relam-entropy --dry-run (dir /home/caseydigennaro/relam-rs/crates/relam-entropy)
+    Updating crates.io index
+   Packaging relam-entropy v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-entropy)
+    Updating crates.io index
+    Packaged 9 files, 81.0KiB (36.9KiB compressed)
+   Verifying relam-entropy v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-entropy)
+   Compiling relam-entropy v0.1.0 (/home/caseydigennaro/relam-rs/target/package/relam-entropy-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.47s
+   Uploading relam-entropy v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-entropy)
+warning: aborting upload due to dry run

@@ -1,0 +1,13 @@
+# generated 2027-01-01T11:57:34Z -- cargo publish -p relam-transfer attempt 1 (dir /home/caseydigennaro/relam-rs/crates/relam-transfer)
+    Updating crates.io index
+   Packaging relam-transfer v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-transfer)
+    Updating crates.io index
+    Packaged 9 files, 86.2KiB (32.0KiB compressed)
+   Verifying relam-transfer v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-transfer)
+   Compiling relam-transfer v0.1.0 (/home/caseydigennaro/relam-rs/target/package/relam-transfer-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.42s
+   Uploading relam-transfer v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-transfer)
+    Uploaded relam-transfer v0.1.0 to registry `crates-io`
+note: waiting for relam-transfer v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published relam-transfer v0.1.0 at registry `crates-io`

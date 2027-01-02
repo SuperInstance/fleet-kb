@@ -1,0 +1,49 @@
+# generated 2027-01-01T12:20:28Z -- scripts/compare-censuses.py
+# A = evidence/2027-01-01/open-pr-census-root.md
+# B = evidence/2027-01-01/open-pr-census.md
+# rows: A=82 B=60 shared=58 only_in_A=24 only_in_B=2
+#
+## Field-level disagreements on the shared rows
+#
+- title differs: 0
+- draft flag differs: 0
+- sha missing/short: 0
+- B's CI column empty: 58 of 58
+- B's column 6 holds: ['FAIL', 'PASS']
+
+## Only in A (the earlier census)
+#
+- DMLogn8n #1 — ci: grant the token scopes this workflow needs
+- OpenConstruct #5 — ci: grant the token scopes this workflow needs
+- SuperInstance-papers #19 — Paper 61: The Three-Microsecond Doorbell (resident kernels a
+- SuperInstance-papers #20 — chore(deps): Bump the opentelemetry-dependencies group acros
+- SuperInstance-papers #21 — chore(deps): Bump pdfkit from 0.20.2 to 0.21.0
+- SuperInstance-papers #22 — fix: pin typescript to the range ts-jest supports
+- Tripartite-LFM #9 — research/nightshift: root verification of all ten frozen-pro
+- ant-colony #1 — docs: explain the math, add figures and a proving-ground exa
+- conservation-action #1 — ci: use an action reference that still exists
+- decision-battery #1 — docs: explain the statistics, add figures and a proving-grou
+- fold-bout #1 — Bout 1: deterministic fold (fold.py + DESIGN.md)
+- guardc #5 — The seal must bind the obligation, not the word "placeholder
+- hermes-construct #4 — ci: grant the token scopes this workflow needs
+- hybrid-lab #1 — ci: grant the token scopes this workflow needs
+- lau-signal-processing #1 — Fix IIR and highpass design, FFT lengths, STFT, panics
+- lotka-beats #1 — Compute stability from eigenvalues
+- model-registry-archive #4 — build(deps): bump the dependencies group across 1 directory
+- open-application #1 — guardian 0.3.0: per-crate sizes work; no silent skips
+- plato-dojo #1 — ci: match every branch name in the push trigger
+- plato-engine-block-elixir #1 — ci: match every branch name in the push trigger
+- plato-engine-block-zig #1 — ci: match every branch name in the push trigger
+- plato-tutor #1 — ci: match every branch name in the push trigger
+- quilt-cloudflare #26 — deps: bump typescript from 6.0.3 to 7.1.2 in the major group
+- strategy-transfer #1 — Compare like with like in the significance test (0.2.0)
+
+## Only in B (the later census)
+#
+- qroom #15 — docs(lan): the LAN tier on Thor, and the unit fix it needed
+- relay-receipt #1 — relay-receipt: declare the repository and the declared MSRV
+
+## Totals
+#
+- shared rows with every compared field equal: 58
+- rows only in the later census (check freshness before calling them errors): 2

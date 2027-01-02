@@ -1,0 +1,13 @@
+# generated 2027-01-01T12:18:03Z -- cargo publish -p relam-ks attempt 1 (dir /home/caseydigennaro/relam-rs/crates/relam-ks)
+    Updating crates.io index
+   Packaging relam-ks v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-ks)
+    Updating crates.io index
+    Packaged 14 files, 59.1KiB (19.5KiB compressed)
+   Verifying relam-ks v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-ks)
+   Compiling relam-ks v0.1.0 (/home/caseydigennaro/relam-rs/target/package/relam-ks-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.46s
+   Uploading relam-ks v0.1.0 (/home/caseydigennaro/relam-rs/crates/relam-ks)
+    Uploaded relam-ks v0.1.0 to registry `crates-io`
+note: waiting for relam-ks v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published relam-ks v0.1.0 at registry `crates-io`

@@ -1,0 +1,23 @@
+# generated 2027-01-02T01:17:07Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+# the baselines and the plain-testing comparator, on the SECOND corpus
+# captured 2027-01-02T01:16:34Z from the pushed tree at 47f1b40
+# command: cargo test -p flux-mutate --test baselines -- --nocapture
+
+
+running 1 test
+the corpus's shape variety: 212 distinct opcode sequences, modal length 30
+the geometric layer's threshold is 1; every method's leakage below is read at that threshold
+[geometric]  separation 0.9040 at threshold 1 (452 of 500 positives), leakage 0.0000
+[load-or-sum        ] separation 0.0000 at threshold 2 (0 of 500 positives), leakage 0.8400
+[touches-memory     ] separation 0.0000 at threshold 8 (0 of 500 positives), leakage 0.8400
+[opcode-outlier     ] separation 0.0000 at threshold 1 (0 of 500 positives), leakage 0.0000
+[length-outlier     ] separation 0.0040 at threshold 15 (2 of 500 positives), leakage 0.8960
+[conserved-deviation] separation 0.5000 at threshold 1 (250 of 500 positives), leakage 0.0000
+[plain-testing]  separation 0.9040 at threshold 1 (452 of 500 positives), leakage 0.0000, mean 96.349 us per program (the geometric layer: 34.209 us)
+  TIE: the geometric layer and plain testing find the same things on this corpus (0.9040 each)
+  geometric: C1 250/250, C2 202/250 (of which 0 are the restored breaks)
+  plain-testing: C1 250/250, C2 202/250 (of which 0 are the restored breaks)
+test the_geometric_layer_beats_every_baseline ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+

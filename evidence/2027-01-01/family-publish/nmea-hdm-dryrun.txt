@@ -1,0 +1,9 @@
+# generated 2027-01-01T14:51:25Z -- cargo publish -p nmea-hdm --dry-run (dir /home/caseydigennaro/groksetup/nmea-hdm)
+    Updating crates.io index
+   Packaging nmea-hdm v0.1.0 (/home/caseydigennaro/groksetup/nmea-hdm)
+    Packaged 12 files, 32.3KiB (10.2KiB compressed)
+   Verifying nmea-hdm v0.1.0 (/home/caseydigennaro/groksetup/nmea-hdm)
+   Compiling nmea-hdm v0.1.0 (/home/caseydigennaro/groksetup/nmea-hdm/target/package/nmea-hdm-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.45s
+   Uploading nmea-hdm v0.1.0 (/home/caseydigennaro/groksetup/nmea-hdm)
+warning: aborting upload due to dry run

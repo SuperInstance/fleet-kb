@@ -1,0 +1,9 @@
+# generated 2027-01-01T15:42:30Z -- cargo publish -p scale-sense --dry-run (dir /home/caseydigennaro/groksetup/scale-sense)
+    Updating crates.io index
+   Packaging scale-sense v0.1.0 (/home/caseydigennaro/groksetup/scale-sense)
+    Packaged 12 files, 27.0KiB (8.6KiB compressed)
+   Verifying scale-sense v0.1.0 (/home/caseydigennaro/groksetup/scale-sense)
+   Compiling scale-sense v0.1.0 (/home/caseydigennaro/groksetup/scale-sense/target/package/scale-sense-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.45s
+   Uploading scale-sense v0.1.0 (/home/caseydigennaro/groksetup/scale-sense)
+warning: aborting upload due to dry run

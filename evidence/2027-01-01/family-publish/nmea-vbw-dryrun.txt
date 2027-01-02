@@ -1,0 +1,9 @@
+# generated 2027-01-01T15:22:05Z -- cargo publish -p nmea-vbw --dry-run (dir /home/caseydigennaro/groksetup/nmea-vbw)
+    Updating crates.io index
+   Packaging nmea-vbw v0.1.0 (/home/caseydigennaro/groksetup/nmea-vbw)
+    Packaged 12 files, 36.1KiB (10.6KiB compressed)
+   Verifying nmea-vbw v0.1.0 (/home/caseydigennaro/groksetup/nmea-vbw)
+   Compiling nmea-vbw v0.1.0 (/home/caseydigennaro/groksetup/nmea-vbw/target/package/nmea-vbw-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.53s
+   Uploading nmea-vbw v0.1.0 (/home/caseydigennaro/groksetup/nmea-vbw)
+warning: aborting upload due to dry run

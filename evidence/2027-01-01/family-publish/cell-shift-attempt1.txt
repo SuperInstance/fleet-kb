@@ -1,0 +1,12 @@
+# generated 2027-01-01T12:59:02Z -- cargo publish -p cell-shift attempt 1 (dir /home/caseydigennaro/groksetup/cell-shift)
+    Updating crates.io index
+   Packaging cell-shift v0.1.0 (/home/caseydigennaro/groksetup/cell-shift)
+    Packaged 15 files, 852.5KiB (229.6KiB compressed)
+   Verifying cell-shift v0.1.0 (/home/caseydigennaro/groksetup/cell-shift)
+   Compiling cell-shift v0.1.0 (/home/caseydigennaro/groksetup/cell-shift/target/package/cell-shift-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.34s
+   Uploading cell-shift v0.1.0 (/home/caseydigennaro/groksetup/cell-shift)
+    Uploaded cell-shift v0.1.0 to registry `crates-io`
+note: waiting for cell-shift v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published cell-shift v0.1.0 at registry `crates-io`

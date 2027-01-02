@@ -1,0 +1,11 @@
+# generated 2027-01-01 by the local evidence collector
+
+RESULT tape=/home/caseydigennaro/fleet-handoff/fleet-state/state.tape.jsonl
+RESULT records=224 verified=YES head_hash=71bd63a9cbdd350f61679b60a8683a9537f9b6431fe827193fd83965daf2fe22
+
+tape:     /home/caseydigennaro/fleet-handoff/fleet-state/state.tape.jsonl
+records:  224
+head:     71bd63a9cbdd350f61679b60a8683a9537f9b6431fe827193fd83965daf2fe22
+verified: YES
+
+224 /home/caseydigennaro/fleet-handoff/fleet-state/state.tape.jsonl

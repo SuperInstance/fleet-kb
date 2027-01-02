@@ -1,0 +1,9 @@
+# generated 2027-01-01T16:13:10Z -- cargo publish -p tminus-refine --dry-run (dir /home/caseydigennaro/groksetup/tminus-refine)
+    Updating crates.io index
+   Packaging tminus-refine v0.1.0 (/home/caseydigennaro/groksetup/tminus-refine)
+    Packaged 16 files, 42.5KiB (12.6KiB compressed)
+   Verifying tminus-refine v0.1.0 (/home/caseydigennaro/groksetup/tminus-refine)
+   Compiling tminus-refine v0.1.0 (/home/caseydigennaro/groksetup/tminus-refine/target/package/tminus-refine-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.49s
+   Uploading tminus-refine v0.1.0 (/home/caseydigennaro/groksetup/tminus-refine)
+warning: aborting upload due to dry run

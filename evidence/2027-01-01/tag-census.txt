@@ -1,0 +1,57 @@
+# generated 2027-01-01T19:05:45Z -- does every published fleet crate have the git tag docs.rs needs?
+# source: crates.io API for the crate + version, GitHub matching-refs API for the tags
+# a crate's docs.rs build needs the tag v<version> in its repository; cargo publish
+# (>= 1.66) no longer pushes that tag.
+# crates in scope: 76   with the tag: 45   missing it: 31
+#
+## Missing the tag (the sweep list)
+#
+| crate | published version | repository | tags the repo DOES have |
+|---|---|---|---|
+| attempt-complete | 0.1.0 | SuperInstance/attempt-complete | (none) |
+| box-state | 0.3.0 | SuperInstance/box-state | v0.1.0, v0.1.1, v0.2.0 |
+| consensus-watch | 0.3.0 | SuperInstance/consensus-watch | v0.1.0, v0.2.0 |
+| csfl-sync | 0.3.1 | SuperInstance/csfl-sync | v0.2.0, v0.3.0 |
+| determinism-cert | 0.2.0 | SuperInstance/determinism-cert | rust-v0.1.0, rust-v0.1.1, rust-v0.1.2, rust-v0.1.3 |
+| devils-seat | 0.1.0 | SuperInstance/devils-seat | (none) |
+| e-process | 0.1.4 | SuperInstance/e-process | (none) |
+| erised-exocortex | 0.1.0 | SuperInstance/erised-exocortex | (none) |
+| erised-seq | 0.1.0 | SuperInstance/erised-exocortex | (none) |
+| eval-seal | 0.1.0 | SuperInstance/eval-seal | (none) |
+| exoj | 0.2.0 | SuperInstance/exoj | v0.1.0 |
+| gguf-mmap | 0.3.1 | SuperInstance/gguf-mmap | v0.1.1, v0.1.2, v0.2.0, v0.2.1, v0.3.0 |
+| jcs-float | 0.1.0 | SuperInstance/jcs-float | (none) |
+| jev-garden | 0.1.0 | SuperInstance/jev-garden | (none) |
+| kat-coverage | 0.1.0 | SuperInstance/kat-coverage | (none) |
+| kv-tier | 0.1.0 | SuperInstance/kv-tier | (none) |
+| lau-sheaf-cohomology | 0.1.1 | SuperInstance/lau-sheaf-cohomology | (none) |
+| lau-sheaf-spectrum | 0.1.0 | SuperInstance/lau-sheaf-spectrum | (none) |
+| prereg | 0.1.2 | SuperInstance/prereg | (none) |
+| qroom-core | 0.1.0 | SuperInstance/qroom | (none) |
+| qroom-forge | 0.1.0 | SuperInstance/qroom | (none) |
+| qroom-hal | 0.1.0 | SuperInstance/qroom | (none) |
+| qroom-mcp | 0.1.0 | SuperInstance/qroom | (none) |
+| qroom-net | 0.1.0 | SuperInstance/qroom | (none) |
+| qroomd | 0.1.0 | SuperInstance/qroom | (none) |
+| sheaf-cohomology | 0.4.1 | SuperInstance/sheaf-cohomology | (none) |
+| si-conservation-enforcer | 0.2.0 | SuperInstance/conservation-enforcer-rs | v0.1.0 |
+| spasim-gpu | 0.1.1 | SuperInstance/spasim-gpu | v0.1.0 |
+| traj-divergence | 0.1.0 | SuperInstance/traj-divergence | (none) |
+| verdict-bind | 0.1.0 | SuperInstance/verdict-bind | (none) |
+| write-witness | 0.1.0 | SuperInstance/write-witness | (none) |
+
+## Notes
+#
+- Several repos HAVE tags, but not for the version that is published
+  (box-state has v0.1.0-v0.2.0, published 0.3.0; consensus-watch has up to v0.2.0,
+  published 0.3.0; csfl-sync has up to v0.3.0, published 0.3.1; gguf-mmap has up to
+  v0.3.0, published 0.3.1; exoj has v0.1.0, published 0.2.0).
+- determinism-cert uses a DIFFERENT tag convention (rust-v0.1.0 ...), published 0.2.0.
+- The qroom repository publishes SIX crates at 0.1.0 from one tree, and
+  erised-exocortex publishes two (erised-exocortex, erised-seq).
+- si-conservation-enforcer is published 0.2.0 from a repository named
+  conservation-enforcer-rs that only has v0.1.0 -- and that crate's provenance is
+  itself an open question (Q-08).
+- The published commit must be established by matching the crate's packaged file
+  list against the commit's tree, and any non-unique match must be SKIPPED, not
+  guessed.

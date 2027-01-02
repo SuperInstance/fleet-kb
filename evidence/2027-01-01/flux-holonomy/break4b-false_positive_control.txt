@@ -1,0 +1,37 @@
+# generated 2027-01-02T00:23:44Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.01s
+     Running tests/false_positive_control.rs (target/debug/build/flux-holonomy/97cf982fd5741779/out/false_positive_control-97cf982fd5741779)
+
+running 4 tests
+test the_control_pair_has_a_zero_defect ... FAILED
+test every_control_pair_in_the_corpus_is_silent ... FAILED
+test disjoint_register_writes_are_also_silent ... FAILED
+test the_static_filter_clears_the_provably_disjoint_pair ... ok
+
+failures:
+
+---- the_control_pair_has_a_zero_defect stdout ----
+
+thread 'the_control_pair_has_a_zero_defect' (3196214) panicked at crates/flux-holonomy/tests/false_positive_control.rs:48:5:
+the control pair must be silent, got Defect { coordinates: [CoordinateDelta { name: "T", delta: 0 }, CoordinateDelta { name: "F", delta: 0 }, CoordinateDelta { name: "W", delta: 0 }, CoordinateDelta { name: "O[0]", delta: 0 }], fiber: 33, fp_differences: 0 }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- every_control_pair_in_the_corpus_is_silent stdout ----
+
+thread 'every_control_pair_in_the_corpus_is_silent' (3196213) panicked at crates/flux-holonomy/tests/false_positive_control.rs:95:9:
+a control pair was not silent: Defect { coordinates: [CoordinateDelta { name: "T", delta: 0 }, CoordinateDelta { name: "F", delta: 0 }, CoordinateDelta { name: "W", delta: 0 }, CoordinateDelta { name: "O[0]", delta: 0 }], fiber: 11, fp_differences: 0 }
+
+---- disjoint_register_writes_are_also_silent stdout ----
+
+thread 'disjoint_register_writes_are_also_silent' (3196212) panicked at crates/flux-holonomy/tests/false_positive_control.rs:69:5:
+disjoint register writes must be silent
+
+
+failures:
+    disjoint_register_writes_are_also_silent
+    every_control_pair_in_the_corpus_is_silent
+    the_control_pair_has_a_zero_defect
+
+test result: FAILED. 1 passed; 3 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p flux-holonomy --test false_positive_control`

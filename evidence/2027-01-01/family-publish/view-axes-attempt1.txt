@@ -1,0 +1,12 @@
+# generated 2027-01-01T16:23:25Z -- cargo publish -p view-axes attempt 1 (dir /home/caseydigennaro/groksetup/view-axes)
+    Updating crates.io index
+   Packaging view-axes v0.1.0 (/home/caseydigennaro/groksetup/view-axes)
+    Packaged 12 files, 32.6KiB (9.9KiB compressed)
+   Verifying view-axes v0.1.0 (/home/caseydigennaro/groksetup/view-axes)
+   Compiling view-axes v0.1.0 (/home/caseydigennaro/groksetup/view-axes/target/package/view-axes-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.22s
+   Uploading view-axes v0.1.0 (/home/caseydigennaro/groksetup/view-axes)
+    Uploaded view-axes v0.1.0 to registry `crates-io`
+note: waiting for view-axes v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published view-axes v0.1.0 at registry `crates-io`

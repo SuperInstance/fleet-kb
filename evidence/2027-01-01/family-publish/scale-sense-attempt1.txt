@@ -1,0 +1,12 @@
+# generated 2027-01-01T15:42:32Z -- cargo publish -p scale-sense attempt 1 (dir /home/caseydigennaro/groksetup/scale-sense)
+    Updating crates.io index
+   Packaging scale-sense v0.1.0 (/home/caseydigennaro/groksetup/scale-sense)
+    Packaged 12 files, 27.0KiB (8.6KiB compressed)
+   Verifying scale-sense v0.1.0 (/home/caseydigennaro/groksetup/scale-sense)
+   Compiling scale-sense v0.1.0 (/home/caseydigennaro/groksetup/scale-sense/target/package/scale-sense-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.23s
+   Uploading scale-sense v0.1.0 (/home/caseydigennaro/groksetup/scale-sense)
+    Uploaded scale-sense v0.1.0 to registry `crates-io`
+note: waiting for scale-sense v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published scale-sense v0.1.0 at registry `crates-io`

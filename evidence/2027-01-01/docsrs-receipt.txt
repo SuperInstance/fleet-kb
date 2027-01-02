@@ -1,0 +1,46 @@
+# generated 2027-01-01T19:03:04Z -- docs.rs documentation receipt for every crate published this session
+# source: HTTP GET of the docs.rs page for each crate/version, User-Agent sent
+# a crate's docs.rs build needs the git tag v<version> in its repository;
+# cargo publish (>= 1.66) no longer pushes that tag, so every one of these
+# crates had NO documentation until the tags were pushed by hand.
+# crates checked: 32
+#
+| crate | docs.rs page | status |
+|---|---|---|
+| relam-numeric | https://docs.rs/relam-numeric/0.1.0/relam_numeric/ | BUILT |
+| relam-entropy | https://docs.rs/relam-entropy/0.1.0/relam_entropy/ | BUILT |
+| relam-transfer | https://docs.rs/relam-transfer/0.1.0/relam_transfer/ | BUILT |
+| relam-capacity | https://docs.rs/relam-capacity/0.1.0/relam_capacity/ | BUILT |
+| relam-ks | https://docs.rs/relam-ks/0.1.0/relam_ks/ | BUILT |
+| act-replay | https://docs.rs/act-replay/0.1.0/act_replay/ | BUILT |
+| axis-echogram | https://docs.rs/axis-echogram/0.1.0/axis_echogram/ | BUILT |
+| axis-sheet | https://docs.rs/axis-sheet/0.1.0/axis_sheet/ | BUILT |
+| call-card | https://docs.rs/call-card/0.1.0/call_card/ | BUILT |
+| cell-shift | https://docs.rs/cell-shift/0.1.0/cell_shift/ | BUILT |
+| claim-kind | https://docs.rs/claim-kind/0.1.0/claim_kind/ | BUILT |
+| disagree-keep | https://docs.rs/disagree-keep/0.1.0/disagree_keep/ | BUILT |
+| dual-surprise | https://docs.rs/dual-surprise/0.1.0/dual_surprise/ | BUILT |
+| error-demand | https://docs.rs/error-demand/0.1.0/error_demand/ | BUILT |
+| gsa-void | https://docs.rs/gsa-void/0.1.0/gsa_void/ | BUILT |
+| gsv-group | https://docs.rs/gsv-group/0.1.0/gsv_group/ | BUILT |
+| heading-kind | https://docs.rs/heading-kind/0.1.0/heading_kind/ | BUILT |
+| key-lines | https://docs.rs/key-lines/0.1.0/key_lines/ | BUILT |
+| layout-receipt | https://docs.rs/layout-receipt/0.1.0/layout_receipt/ | BUILT |
+| mean-refuse | https://docs.rs/mean-refuse/0.1.0/mean_refuse/ | BUILT |
+| nmea-hdm | https://docs.rs/nmea-hdm/0.1.0/nmea_hdm/ | BUILT |
+| nmea-rot | https://docs.rs/nmea-rot/0.1.0/nmea_rot/ | BUILT |
+| nmea-rsa | https://docs.rs/nmea-rsa/0.1.0/nmea_rsa/ | BUILT |
+| nmea-vbw | https://docs.rs/nmea-vbw/0.1.0/nmea_vbw/ | BUILT |
+| pass-scope | https://docs.rs/pass-scope/0.1.0/pass_scope/ | BUILT |
+| scale-sense | https://docs.rs/scale-sense/0.1.0/scale_sense/ | BUILT |
+| snap-receipt | https://docs.rs/snap-receipt/0.1.0/snap_receipt/ | BUILT |
+| speed-kind | https://docs.rs/speed-kind/0.1.0/speed_kind/ | BUILT |
+| tminus-refine | https://docs.rs/tminus-refine/0.1.0/tminus_refine/ | BUILT |
+| view-axes | https://docs.rs/view-axes/0.1.0/view_axes/ | BUILT |
+| wire-letter | https://docs.rs/wire-letter/0.1.0/wire_letter/ | BUILT |
+| flux-trace | https://docs.rs/flux-trace/0.1.0/flux_trace/ | BUILT |
+
+## Totals
+#
+- crates with live documentation: 32 of 32
+- crates without: 0

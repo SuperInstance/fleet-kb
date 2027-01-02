@@ -1,0 +1,9 @@
+# generated 2027-01-01T11:46:29Z -- cargo publish -p axis-echogram --dry-run (dir /home/caseydigennaro/groksetup/axis-echogram)
+    Updating crates.io index
+   Packaging axis-echogram v0.1.0 (/home/caseydigennaro/groksetup/axis-echogram)
+    Packaged 18 files, 57.0KiB (16.5KiB compressed)
+   Verifying axis-echogram v0.1.0 (/home/caseydigennaro/groksetup/axis-echogram)
+   Compiling axis-echogram v0.1.0 (/home/caseydigennaro/groksetup/axis-echogram/target/package/axis-echogram-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.32s
+   Uploading axis-echogram v0.1.0 (/home/caseydigennaro/groksetup/axis-echogram)
+warning: aborting upload due to dry run

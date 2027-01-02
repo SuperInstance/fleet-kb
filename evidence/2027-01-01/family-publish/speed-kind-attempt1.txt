@@ -1,0 +1,12 @@
+# generated 2027-01-01T16:02:59Z -- cargo publish -p speed-kind attempt 1 (dir /home/caseydigennaro/groksetup/speed-kind)
+    Updating crates.io index
+   Packaging speed-kind v0.1.0 (/home/caseydigennaro/groksetup/speed-kind)
+    Packaged 12 files, 37.5KiB (10.7KiB compressed)
+   Verifying speed-kind v0.1.0 (/home/caseydigennaro/groksetup/speed-kind)
+   Compiling speed-kind v0.1.0 (/home/caseydigennaro/groksetup/speed-kind/target/package/speed-kind-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.24s
+   Uploading speed-kind v0.1.0 (/home/caseydigennaro/groksetup/speed-kind)
+    Uploaded speed-kind v0.1.0 to registry `crates-io`
+note: waiting for speed-kind v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published speed-kind v0.1.0 at registry `crates-io`

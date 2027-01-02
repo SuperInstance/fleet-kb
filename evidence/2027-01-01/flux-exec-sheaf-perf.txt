@@ -1,0 +1,24 @@
+# generated 2027-01-01T19:33:32Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+# captured 2027-01-01
+# $ cargo test -p flux-exec-sheaf --test perf_budget -- --nocapture
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.01s
+     Running tests/perf_budget.rs (target/debug/build/flux-exec-sheaf/9fd00ae179265099/out/perf_budget-9fd00ae179265099)
+
+running 1 test
+energy path: 0.1308 us per call over 50000 calls (130.8 ns per call, total 0)
+delta0 assembly: 16.4240 us per program -- this is the offline path (the Laplacian and the cohomology); the energy path does not build a coboundary
+sheaf build: 17.8340 us per program
+test perf_budget ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s
+
+# $ cargo test -p flux-exec-sheaf --test differential -- --nocapture
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.01s
+     Running tests/differential.rs (target/debug/build/flux-exec-sheaf/6de4545b0571bb37/out/differential-6de4545b0571bb37)
+
+running 1 test
+the sweep has 63 cases
+test differential ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

@@ -1,0 +1,12 @@
+# generated 2027-01-01T15:52:45Z -- cargo publish -p snap-receipt attempt 1 (dir /home/caseydigennaro/groksetup/snap-receipt)
+    Updating crates.io index
+   Packaging snap-receipt v0.1.0 (/home/caseydigennaro/groksetup/snap-receipt)
+    Packaged 13 files, 31.5KiB (10.6KiB compressed)
+   Verifying snap-receipt v0.1.0 (/home/caseydigennaro/groksetup/snap-receipt)
+   Compiling snap-receipt v0.1.0 (/home/caseydigennaro/groksetup/snap-receipt/target/package/snap-receipt-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.25s
+   Uploading snap-receipt v0.1.0 (/home/caseydigennaro/groksetup/snap-receipt)
+    Uploaded snap-receipt v0.1.0 to registry `crates-io`
+note: waiting for snap-receipt v0.1.0 to be available at registry `crates-io`
+help: you may press ctrl-c to skip waiting; the crate should be available shortly
+   Published snap-receipt v0.1.0 at registry `crates-io`

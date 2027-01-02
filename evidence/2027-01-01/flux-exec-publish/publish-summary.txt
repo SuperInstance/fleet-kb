@@ -1,0 +1,14 @@
+# generated 2027-01-01T20:19:23Z -- publish run summary; the JSON body follows
+{
+  "generated": "2027-01-01T20:19:23Z",
+  "summary": [
+    {
+      "crate": "flux-exec-sheaf",
+      "status": "success",
+      "attempts": 1,
+      "rc": 0,
+      "registry_version": "0.1.0",
+      "verified": true
+    }
+  ]
+}

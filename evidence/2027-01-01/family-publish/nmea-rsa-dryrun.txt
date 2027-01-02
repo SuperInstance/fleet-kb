@@ -1,0 +1,9 @@
+# generated 2027-01-01T15:11:51Z -- cargo publish -p nmea-rsa --dry-run (dir /home/caseydigennaro/groksetup/nmea-rsa)
+    Updating crates.io index
+   Packaging nmea-rsa v0.1.0 (/home/caseydigennaro/groksetup/nmea-rsa)
+    Packaged 12 files, 34.3KiB (10.4KiB compressed)
+   Verifying nmea-rsa v0.1.0 (/home/caseydigennaro/groksetup/nmea-rsa)
+   Compiling nmea-rsa v0.1.0 (/home/caseydigennaro/groksetup/nmea-rsa/target/package/nmea-rsa-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.47s
+   Uploading nmea-rsa v0.1.0 (/home/caseydigennaro/groksetup/nmea-rsa)
+warning: aborting upload due to dry run

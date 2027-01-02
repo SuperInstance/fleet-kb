@@ -1,0 +1,137 @@
+# generated 2027-01-01T22:05:11Z by scripts/verify-tag-identity.py -- the fleet-wide tag identity audit
+# a git tag v<version> names a VERSION, not a CRATE: when one repository
+# publishes several crate names at the same version, only one can own the tag.
+# every row is read over the git protocol (ls-remote + shallow fetch).
+crate	version	repo	tag	verdict	tag_sha	tag_pkg_name	tag_pkg_version	tag_manifest_path	detail
+act-replay	0.1.0	act-replay	v0.1.0	MATCH	7a4e63c432393f1857339e318e931a9ea15cfbd1	act-replay	0.1.0	Cargo.toml	the tag names this crate at this version
+attempt-complete	0.1.0	attempt-complete	v0.1.0	MATCH	fc1f6f1205cd785b6f0dbabacf09d0886f1dd3ed	attempt-complete	0.1.0	Cargo.toml	the tag names this crate at this version
+axis-echogram	0.1.0	axis-echogram	v0.1.0	MATCH	8f276a4e70b2e219e8cf0a1eed613e99abfaec48	axis-echogram	0.1.0	Cargo.toml	the tag names this crate at this version
+axis-sheet	0.1.0	axis-sheet	v0.1.0	MATCH	44592fd81f40ec94154b98b85c2d04ba24640399	axis-sheet	0.1.0	Cargo.toml	the tag names this crate at this version
+box-state	0.1.0	box-state	v0.1.0	MATCH	1278ebc8402165f799545ecd5529d561d3098ef5	box-state	0.1.0	Cargo.toml	the tag names this crate at this version
+box-state	0.1.1	box-state	v0.1.1	MATCH	b38b5239b680d122411dcce0f6eaa93f9187673d	box-state	0.1.1	Cargo.toml	the tag names this crate at this version
+box-state	0.2.0	box-state	v0.2.0	MATCH	45b200bfafe662f1f84497deb326d0315035b83f	box-state	0.2.0	Cargo.toml	the tag names this crate at this version
+box-state	0.3.0	box-state	v0.3.0	MATCH	12778ec158f47887d6f8900956b011be509bdb30	box-state	0.3.0	Cargo.toml	the tag names this crate at this version
+call-card	0.1.0	call-card	v0.1.0	MATCH	12e538a4eacecca7a1d57f0067f4450e57d39b6f	call-card	0.1.0	Cargo.toml	the tag names this crate at this version
+cell-shift	0.1.0	cell-shift	v0.1.0	MATCH	071716739bcc37543d172ffcad027ac78f5326ff	cell-shift	0.1.0	Cargo.toml	the tag names this crate at this version
+claim-kind	0.1.0	claim-kind	v0.1.0	MATCH	9b781a9154f2994571dd459974968357dfb6782b	claim-kind	0.1.0	Cargo.toml	the tag names this crate at this version
+consensus-watch	0.1.0	consensus-watch	v0.1.0	MATCH	85b67e1d6678aa51dc1df1a20ddb8578c446b204	consensus-watch	0.1.0	Cargo.toml	the tag names this crate at this version
+consensus-watch	0.2.0	consensus-watch	v0.2.0	MATCH	0dcbedefa82a3986f1aef1f47e31d251a2b3be33	consensus-watch	0.2.0	Cargo.toml	the tag names this crate at this version
+consensus-watch	0.3.0	consensus-watch	v0.3.0	MATCH	bf837c8124617f1febeb6482afa99d275a168c39	consensus-watch	0.3.0	Cargo.toml	the tag names this crate at this version
+conservation-enforcer-rs	0.1.0	conservation-enforcer-rs	v0.1.0	NAME-MISMATCH	4304cc03bb1a5555bf98c0dd4066cbc054a010c7	si-conservation-enforcer	0.1.0	Cargo.toml	tag v0.1.0 points at package 'si-conservation-enforcer' 0.1.0, not 'conservation-enforcer-rs' 0.1.0
+csfl-sync	0.1.0	csfl-sync	v0.1.0	MISSING					no v0.1.0 in csfl-sync
+csfl-sync	0.1.1	csfl-sync	v0.1.1	MISSING					no v0.1.1 in csfl-sync
+csfl-sync	0.1.2	csfl-sync	v0.1.2	MISSING					no v0.1.2 in csfl-sync
+csfl-sync	0.1.3	csfl-sync	v0.1.3	MISSING					no v0.1.3 in csfl-sync
+csfl-sync	0.2.0	csfl-sync	v0.2.0	MATCH	ea916d7fe8be6678dd2b43da834baaadada0b8a9	csfl-sync		csfl-sync/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+csfl-sync	0.3.0	csfl-sync	v0.3.0	MATCH	a8aec440652328f630c593848355ac983cc74908	csfl-sync		csfl-sync/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+csfl-sync	0.3.1	csfl-sync	v0.3.1	MATCH	a55bff29fb5cef533d7b3bc19a85d19aa383236e	csfl-sync	0.3.1	Cargo.toml	the tag names this crate at this version
+determinism-cert	0.1.0	determinism-cert	v0.1.0	MATCH	997e06a99a2633137f6894ba8e49f0343ce70402	determinism-cert	0.1.0	rust/Cargo.toml	the tag names this crate at this version
+determinism-cert	0.1.1	determinism-cert	v0.1.1	MATCH	e196134c7d1ec182d72decab03a9a40021f71042	determinism-cert	0.1.1	rust/Cargo.toml	the tag names this crate at this version
+determinism-cert	0.1.2	determinism-cert	v0.1.2	MATCH	4b240b68ad8e286893455418ff21379e0e8f8f70	determinism-cert	0.1.2	rust/Cargo.toml	the tag names this crate at this version
+determinism-cert	0.1.3	determinism-cert	v0.1.3	MATCH	cecfc784531c8b65f4a99eec45dd13a8f21bb019	determinism-cert	0.1.3	rust/Cargo.toml	the tag names this crate at this version
+determinism-cert	0.1.4	determinism-cert	v0.1.4	MATCH	9d090e863eb6428d52e45dcff2cedc2e58f7f53f	determinism-cert	0.1.4	Cargo.toml	the tag names this crate at this version
+determinism-cert	0.2.0	determinism-cert	v0.2.0	MATCH	cd8884eb606e427652e14f6c668e77c05103e80c	determinism-cert	0.2.0	Cargo.toml	the tag names this crate at this version
+devils-seat	0.1.0	devils-seat	v0.1.0	MATCH	7ef40c1f16466a73ed07de3b0ed46b58870eb2c9	devils-seat	0.1.0	Cargo.toml	the tag names this crate at this version
+disagree-keep	0.1.0	disagree-keep	v0.1.0	MATCH	f9c80a98a5a342e7abaa03f3ccbfc5c9fe167702	disagree-keep	0.1.0	Cargo.toml	the tag names this crate at this version
+dual-surprise	0.1.0	dual-surprise	v0.1.0	MATCH	37fd1f645ec498f737fb714382406afde13107c6	dual-surprise	0.1.0	Cargo.toml	the tag names this crate at this version
+e-process	0.1.0	e-process	v0.1.0	MATCH	3d9bfc5d7748aa7213148319ff0d44d42857d1b3	e-process	0.1.0	Cargo.toml	the tag names this crate at this version
+e-process	0.1.1	e-process	v0.1.1	MATCH	16cc84e735fa629e4755513b965d18687f46d003	e-process	0.1.1	Cargo.toml	the tag names this crate at this version
+e-process	0.1.2	e-process	v0.1.2	MATCH	ac9921ac4b7de0575ab635e97b24ed72fdea3143	e-process	0.1.2	Cargo.toml	the tag names this crate at this version
+e-process	0.1.3	e-process	v0.1.3	MATCH	1bf16d02d1a81bd4719993ab5d93293f46231bc1	e-process	0.1.3	Cargo.toml	the tag names this crate at this version
+e-process	0.1.4	e-process	v0.1.4	MATCH	22806e24dc36c98bd104b02de01904f13bf55a71	e-process	0.1.4	Cargo.toml	the tag names this crate at this version
+erised-exocortex	0.1.0	erised-exocortex	v0.1.0	MATCH	fa4bdce32ba47166f0e7035596b918b6dd3da3d6	erised-exocortex	0.1.0	rust/crates/erised-exocortex/Cargo.toml	the tag names this crate at this version
+erised-seq	0.1.0	erised-exocortex	v0.1.0	MATCH	fa4bdce32ba47166f0e7035596b918b6dd3da3d6	erised-seq	0.1.0	rust/crates/erised-seq/Cargo.toml	the tag names this crate at this version
+error-demand	0.1.0	error-demand	v0.1.0	MATCH	1b1aa45fbae4e4f8ce245f7738c0d2f616004a60	error-demand	0.1.0	Cargo.toml	the tag names this crate at this version
+eval-seal	0.1.0	eval-seal	v0.1.0	MATCH	711b8bd1543ca32502c108419dd7c8af50430424	eval-seal	0.1.0	Cargo.toml	the tag names this crate at this version
+exoj	0.2.0	exoj	v0.2.0	MATCH	f979b1a06dbf555422685d93fdcd681f7faf4415	exoj	0.2.0	rust/crates/exoj/Cargo.toml	the tag names this crate at this version
+exoj-core	0.1.0	exoj	v0.1.0	UNREADABLE	7ef6f9e343a369d559a8574989a796de8c7c17d0				tag exists but its manifest could not be read
+expert-forge	0.1.0	expert-forge	v0.1.0	MATCH	d8e23cdad1a4fd9d6a0e5d572126f58915757cbb	expert-forge	0.1.0	Cargo.toml	the tag names this crate at this version
+expert-forge	0.2.0	expert-forge	v0.2.0	MATCH	d8872443deb51c67f132444cfbeed87f4efc6fe5	expert-forge	0.2.0	Cargo.toml	the tag names this crate at this version
+expert-forge	0.3.0	expert-forge	v0.3.0	MATCH	e3fc3112d28762c274eeb44cb4bb761b579d6200	expert-forge	0.3.0	Cargo.toml	the tag names this crate at this version
+fleet-cell	0.1.0	fleet-cell	v0.1.0	MATCH	01cd1358f824e77e97d0a53dafa81e4dc5cf1b8d	fleet-cell	0.1.0	Cargo.toml	the tag names this crate at this version
+fleet-cell	0.1.1	fleet-cell	v0.1.1	MATCH	b001b7c7ea6ba740f8ec85b3417d30db530c4e0c	fleet-cell	0.1.1	Cargo.toml	the tag names this crate at this version
+fleet-cell	0.2.0	fleet-cell	v0.2.0	MATCH	9af18335258443c953837a949276d5dc07ed28e4	fleet-cell	0.2.0	Cargo.toml	the tag names this crate at this version
+fleet-cell	0.2.1	fleet-cell	v0.2.1	MATCH	f0aecfdc19f5aae22b558a24191b12ed357b40d7	fleet-cell	0.2.1	Cargo.toml	the tag names this crate at this version
+fleet-cell	0.3.0	fleet-cell	v0.3.0	MATCH	708ab0ca2012f828603ce887606070c7f4cf6eb2	fleet-cell	0.3.0	Cargo.toml	the tag names this crate at this version
+fleet-evidence	0.1.0	fleet-evidence	v0.1.0	MATCH	06a7a5bde17fc669f6a762cde3d13553f2e842df	fleet-evidence	0.1.0	Cargo.toml	the tag names this crate at this version
+fleet-evidence	0.1.1	fleet-evidence	v0.1.1	MATCH	70f0a0fab3e788b069306ef54c9808a6a96fd4bb	fleet-evidence	0.1.1	Cargo.toml	the tag names this crate at this version
+fleet-evidence	0.1.2	fleet-evidence	v0.1.2	MATCH	d86087586f8cfdf6d9aa299a63cffb015c4545d8	fleet-evidence	0.1.2	Cargo.toml	the tag names this crate at this version
+flux-exec-sheaf	0.1.0	flux-geometry	v0.1.0	NAME-MISMATCH	591258117fe87e080d182fd874bd41dafc380d94	flux-trace		crates/flux-trace/Cargo.toml	tag v0.1.0 points at package 'flux-trace' (workspace-inherited), not 'flux-exec-sheaf' 0.1.0
+flux-trace	0.1.0	flux-geometry	v0.1.0	MATCH	591258117fe87e080d182fd874bd41dafc380d94	flux-trace		crates/flux-trace/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+fluxvm	0.1.0	flux-core	v0.1.0	MATCH	f898e2e00add1b7fe7c291b27e9ef23b52c714ba	fluxvm	0.1.0	Cargo.toml	the tag names this crate at this version
+fluxvm	0.1.1	flux-core	v0.1.1	MATCH	bf0adfe67b63bd4d1f70dd09c754c678a40da711	fluxvm	0.1.1	Cargo.toml	the tag names this crate at this version
+gguf-mmap	0.1.0	gguf-mmap	v0.1.0	MATCH	909fc06539cc6bfff406da9a70070038707adac3	gguf-mmap	0.1.0	Cargo.toml	the tag names this crate at this version
+gguf-mmap	0.1.1	gguf-mmap	v0.1.1	MATCH	2fb31b1cefb50aab3840f38806429168e571a359	gguf-mmap	0.1.1	Cargo.toml	the tag names this crate at this version
+gguf-mmap	0.1.2	gguf-mmap	v0.1.2	MATCH	195532eeec79be41202872a0d52bf254044620ba	gguf-mmap	0.1.2	Cargo.toml	the tag names this crate at this version
+gguf-mmap	0.2.0	gguf-mmap	v0.2.0	MATCH	5da28f145befe7b31db9fb8eabb073a4fd5f259c	gguf-mmap	0.2.0	Cargo.toml	the tag names this crate at this version
+gguf-mmap	0.2.1	gguf-mmap	v0.2.1	MATCH	2759f3a09ef9169c77577fa8c496057c256cb89f	gguf-mmap	0.2.1	Cargo.toml	the tag names this crate at this version
+gguf-mmap	0.3.0	gguf-mmap	v0.3.0	MATCH	2bd48e03866aa0d873103103d66f9b8b19391508	gguf-mmap	0.3.0	Cargo.toml	the tag names this crate at this version
+gguf-mmap	0.3.1	gguf-mmap	v0.3.1	MATCH	79a74659dd50ffc72f911ecb0dfa214e66b0d756	gguf-mmap	0.3.1	Cargo.toml	the tag names this crate at this version
+gsa-void	0.1.0	gsa-void	v0.1.0	MATCH	966fa505715b6c1cce3965b0f21cb3dd5510e655	gsa-void	0.1.0	Cargo.toml	the tag names this crate at this version
+gsv-group	0.1.0	gsv-group	v0.1.0	MATCH	a1dd171630fee2ca9fb1acea5feb67cd26920b33	gsv-group	0.1.0	Cargo.toml	the tag names this crate at this version
+heading-kind	0.1.0	heading-kind	v0.1.0	MATCH	89e10df2b7db7bf467d121d73fb700ae2c9f300a	heading-kind	0.1.0	Cargo.toml	the tag names this crate at this version
+jcs-float	0.1.0	jcs-float	v0.1.0	MATCH	1e5cc82c87a787f0aec31be8cdb86c9eadb4b420	jcs-float	0.1.0	Cargo.toml	the tag names this crate at this version
+jev-garden	0.1.0	jev-garden	v0.1.0	MATCH	36b700089b86a19ada0ad05068226ea0f4ae8433	jev-garden	0.1.0	rust/Cargo.toml	the tag names this crate at this version
+kat-coverage	0.1.0	kat-coverage	v0.1.0	MATCH	4ca280176f79360252762a01daa2c8c317df17b0	kat-coverage	0.1.0	Cargo.toml	the tag names this crate at this version
+key-lines	0.1.0	key-lines	v0.1.0	MATCH	2130ed6a82fcc0e7510415c1e1dccb7d286f8021	key-lines	0.1.0	Cargo.toml	the tag names this crate at this version
+kv-tier	0.1.0	kv-tier	v0.1.0	MATCH	a92f4ddb195132a34e280d38ea1540c777192a32	kv-tier	0.1.0	Cargo.toml	the tag names this crate at this version
+lau-sheaf-cohomology	0.1.0	lau-sheaf-cohomology	v0.1.0	MATCH	c0126a770c14cf9abb81e810778829d98ae188dd	lau-sheaf-cohomology	0.1.0	Cargo.toml	the tag names this crate at this version
+lau-sheaf-cohomology	0.1.1	lau-sheaf-cohomology	v0.1.1	MATCH	c9c00975c4914bd8903203169372ca8a2f96c080	lau-sheaf-cohomology	0.1.1	Cargo.toml	the tag names this crate at this version
+lau-sheaf-spectrum	0.1.0	lau-sheaf-spectrum	v0.1.0	MATCH	5712d9a3e64cce67c5aec7b854f82d8ab4592278	lau-sheaf-spectrum	0.1.0	Cargo.toml	the tag names this crate at this version
+layout-receipt	0.1.0	layout-receipt	v0.1.0	MATCH	e29642d9c8620e5de21b3fcd84e96cef51ec6ce7	layout-receipt	0.1.0	Cargo.toml	the tag names this crate at this version
+mean-refuse	0.1.0	mean-refuse	v0.1.0	MATCH	2891c8dc1375b19c03200e171e5750abba78e77b	mean-refuse	0.1.0	Cargo.toml	the tag names this crate at this version
+nmea-hdm	0.1.0	nmea-hdm	v0.1.0	MATCH	094a71c762dcccb765e431624ee272f0ce0ff703	nmea-hdm	0.1.0	Cargo.toml	the tag names this crate at this version
+nmea-rot	0.1.0	nmea-rot	v0.1.0	MATCH	63cd6cb54b6be1130221682109f104cd62b88b84	nmea-rot	0.1.0	Cargo.toml	the tag names this crate at this version
+nmea-rsa	0.1.0	nmea-rsa	v0.1.0	MATCH	be3816db19ee254160e1d84cfd3223a7eab8f760	nmea-rsa	0.1.0	Cargo.toml	the tag names this crate at this version
+nmea-vbw	0.1.0	nmea-vbw	v0.1.0	MATCH	c14cea782f22dd036c92e1495b1f823e361b45ae	nmea-vbw	0.1.0	Cargo.toml	the tag names this crate at this version
+pass-scope	0.1.0	pass-scope	v0.1.0	MATCH	bccf96df34d50525f9cbffe41ff216d436d7898c	pass-scope	0.1.0	Cargo.toml	the tag names this crate at this version
+perspect	0.1.0	perspect	v0.1.0	MATCH	f63ee69933917d9c9187488b5bfcd21d13c555d6	perspect		crates/perspect/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+perspect	0.2.0	perspect	v0.2.0	MATCH	1230467d59fa28db80b506cba845fa06e4b56c83	perspect		crates/perspect/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+perspect	0.3.0	perspect	v0.3.0	MATCH	f3bd00adc71732b9a69d462a754c04ae16bf7549	perspect	0.3.0	crates/perspect/Cargo.toml	the tag names this crate at this version
+perspect-lab	0.1.0	perspect	v0.1.0	MATCH	f63ee69933917d9c9187488b5bfcd21d13c555d6	perspect-lab		crates/perspect-lab/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+perspect-lab	0.2.0	perspect	v0.2.0	MATCH	1230467d59fa28db80b506cba845fa06e4b56c83	perspect-lab		crates/perspect-lab/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+perspect-lab	0.3.0	perspect	v0.3.0	MATCH	f3bd00adc71732b9a69d462a754c04ae16bf7549	perspect-lab		crates/perspect-lab/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+perspect-runtime	0.1.0	perspect	v0.1.0	NAME-MISMATCH	f63ee69933917d9c9187488b5bfcd21d13c555d6	perspect-lab		crates/perspect-lab/Cargo.toml	tag v0.1.0 points at package 'perspect-lab' (workspace-inherited), not 'perspect-runtime' 0.1.0
+perspect-runtime	0.1.1	perspect	v0.1.1	MATCH	e48737da907774e4b78db630f476d698d7379118	perspect-runtime	0.1.1	crates/perspect-runtime/Cargo.toml	the tag names this crate at this version
+perspect-runtime	0.2.0	perspect	v0.2.0	NAME-MISMATCH	1230467d59fa28db80b506cba845fa06e4b56c83	perspect-lab		crates/perspect-lab/Cargo.toml	tag v0.2.0 points at package 'perspect-lab' (workspace-inherited), not 'perspect-runtime' 0.2.0
+perspect-runtime	0.3.0	perspect	v0.3.0	VERSION-MISMATCH	f3bd00adc71732b9a69d462a754c04ae16bf7549	perspect-runtime	0.2.0	crates/perspect-runtime/Cargo.toml	tag v0.3.0 points at package 'perspect-runtime' version 0.2.0, not 0.3.0
+prereg	0.1.0	prereg	v0.1.0	MISSING					no v0.1.0 in prereg
+prereg	0.1.1	prereg	v0.1.1	MISSING					no v0.1.1 in prereg
+prereg	0.1.2	prereg	v0.1.2	MATCH	068b60b0cc3effecb13b25b3060cffb347e0c867	prereg	0.1.2	Cargo.toml	the tag names this crate at this version
+qroom-core	0.1.0	qroom	v0.1.0	MATCH	b9b0c102cc7e3ccca0089bfa849f545a9a6e2bcd	qroom-core		crates/qroom-core/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+qroom-forge	0.1.0	qroom	v0.1.0	MATCH	b9b0c102cc7e3ccca0089bfa849f545a9a6e2bcd	qroom-forge		crates/qroom-forge/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+qroom-hal	0.1.0	qroom	v0.1.0	MATCH	b9b0c102cc7e3ccca0089bfa849f545a9a6e2bcd	qroom-hal		crates/qroom-hal/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+qroom-mcp	0.1.0	qroom	v0.1.0	MATCH	b9b0c102cc7e3ccca0089bfa849f545a9a6e2bcd	qroom-mcp		crates/qroom-mcp/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+qroom-net	0.1.0	qroom	v0.1.0	MATCH	b9b0c102cc7e3ccca0089bfa849f545a9a6e2bcd	qroom-net		crates/qroom-net/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+qroomd	0.1.0	qroom	v0.1.0	MATCH	b9b0c102cc7e3ccca0089bfa849f545a9a6e2bcd	qroomd		crates/qroomd/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+quilt-mhs	0.2.0	quilt-mhs	v0.2.0	MATCH	c66d50cf04c89e298e61d255c62999c8baaaac68	quilt-mhs		crates/quilt-mhs/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+quilt-mhs-cli	0.2.0	quilt-mhs	v0.2.0	MATCH	c66d50cf04c89e298e61d255c62999c8baaaac68	quilt-mhs-cli		crates/quilt-mhs-cli/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+relam-capacity	0.1.0	relam-rs	v0.1.0	MATCH	966445c18931c417878d2ff6bc745844791e1d6e	relam-capacity		crates/relam-capacity/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+relam-entropy	0.1.0	relam-rs	v0.1.0	MATCH	966445c18931c417878d2ff6bc745844791e1d6e	relam-entropy		crates/relam-entropy/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+relam-ks	0.1.0	relam-rs	v0.1.0	MATCH	966445c18931c417878d2ff6bc745844791e1d6e	relam-ks		crates/relam-ks/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+relam-numeric	0.1.0	relam-rs	v0.1.0	MATCH	966445c18931c417878d2ff6bc745844791e1d6e	relam-numeric		crates/relam-numeric/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+relam-transfer	0.1.0	relam-rs	v0.1.0	MATCH	966445c18931c417878d2ff6bc745844791e1d6e	relam-transfer		crates/relam-transfer/Cargo.toml	the tag names this crate; its version is inherited from the workspace root (version.workspace = true)
+scale-sense	0.1.0	scale-sense	v0.1.0	MATCH	6b51d2e6bd7a14aff9a36358cdb32375e77064d2	scale-sense	0.1.0	Cargo.toml	the tag names this crate at this version
+sheaf-cohomology	0.1.0	sheaf-cohomology	v0.1.0	MATCH	2be303a52a57afa5ea7f68542d3bf75a1e509cd5	sheaf-cohomology	0.1.0	Cargo.toml	the tag names this crate at this version
+sheaf-cohomology	0.2.0	sheaf-cohomology	v0.2.0	MATCH	d61ac1997f7797ff7bb424291baaea9d7a12c084	sheaf-cohomology	0.2.0	Cargo.toml	the tag names this crate at this version
+sheaf-cohomology	0.3.0	sheaf-cohomology	v0.3.0	MATCH	edd82fd3e0ad722a916d3e2cc677311fb22f02a6	sheaf-cohomology	0.3.0	Cargo.toml	the tag names this crate at this version
+sheaf-cohomology	0.4.0	sheaf-cohomology	v0.4.0	MATCH	d6d5b108f207b2ddc884d504377546a8781e45cc	sheaf-cohomology	0.4.0	Cargo.toml	the tag names this crate at this version
+sheaf-cohomology	0.4.1	sheaf-cohomology	v0.4.1	MATCH	958e2d8cfb7346dd10ecfbb39246f82de9fb7fb2	sheaf-cohomology	0.4.1	Cargo.toml	the tag names this crate at this version
+si-conservation-enforcer	0.1.0	conservation-enforcer-rs	v0.1.0	MATCH	4304cc03bb1a5555bf98c0dd4066cbc054a010c7	si-conservation-enforcer	0.1.0	Cargo.toml	the tag names this crate at this version
+si-conservation-enforcer	0.1.1	conservation-enforcer-rs	v0.1.1	MATCH	89617a0883aa3b072aa81e26a5db94f94065b0ad	si-conservation-enforcer	0.1.1	Cargo.toml	the tag names this crate at this version
+si-conservation-enforcer	0.2.0	conservation-enforcer-rs	v0.2.0	MATCH	d608da9e31f6c5d7e227919b956124c002b2e9f0	si-conservation-enforcer	0.2.0	Cargo.toml	the tag names this crate at this version
+snap-receipt	0.1.0	snap-receipt	v0.1.0	MATCH	37f60100eea4371261c2f0e0deae56c6297ae12b	snap-receipt	0.1.0	Cargo.toml	the tag names this crate at this version
+spasim-gpu	0.1.0	spasim-gpu	v0.1.0	MATCH	38fce0026d4fc51071c5ba10c1899d222bec97fc	spasim-gpu	0.1.0	Cargo.toml	the tag names this crate at this version
+spasim-gpu	0.1.1	spasim-gpu	v0.1.1	MATCH	26bd6d0163188c979183e6c4def0463a1c5f1335	spasim-gpu	0.1.1	Cargo.toml	the tag names this crate at this version
+speed-kind	0.1.0	speed-kind	v0.1.0	MATCH	e904a807034ace72106f697cd435622c03748571	speed-kind	0.1.0	Cargo.toml	the tag names this crate at this version
+strip-check	0.1.0	strip-check	v0.1.0	MISSING					no v0.1.0 in strip-check
+strip-check	0.1.1	strip-check	v0.1.1	MATCH	642bcaba9d5542ea47ee890e70370e1656cebc73	strip-check	0.1.1	Cargo.toml	the tag names this crate at this version
+tminus-refine	0.1.0	tminus-refine	v0.1.0	MATCH	3d16ecb7909645d8499354413c00ef14baec9af3	tminus-refine	0.1.0	Cargo.toml	the tag names this crate at this version
+traj-divergence	0.1.0	traj-divergence	v0.1.0	MISSING					no v0.1.0 in traj-divergence
+verdict-bind	0.1.0	verdict-bind	v0.1.0	MATCH	21219af02a250044801276dfef6436b1803bd030	verdict-bind	0.1.0	Cargo.toml	the tag names this crate at this version
+view-axes	0.1.0	view-axes	v0.1.0	MATCH	2043e0c074aabe169a2361b1f489870da968c435	view-axes	0.1.0	Cargo.toml	the tag names this crate at this version
+weight-diff	0.1.0	weight-diff	v0.1.0	MATCH	6d581656aafa1377cad8b0a5d8d66acaa0568e8b	weight-diff	0.1.0	Cargo.toml	the tag names this crate at this version
+weight-diff	0.2.0	weight-diff	v0.2.0	MATCH	fc8ffc07e0bda9f338154efbc418a0694c30cca7	weight-diff	0.2.0	Cargo.toml	the tag names this crate at this version
+weight-diff	0.3.0	weight-diff	v0.3.0	MATCH	c853bd4a12cb1f0aee0ee7a233b9a3199893a367	weight-diff	0.3.0	Cargo.toml	the tag names this crate at this version
+wire-letter	0.1.0	wire-letter	v0.1.0	MATCH	ff08fc1dec793789546aa08227d0144f6a56b566	wire-letter	0.1.0	Cargo.toml	the tag names this crate at this version
+write-witness	0.1.0	write-witness	v0.1.0	MATCH	f7e5345eb4e3f1372304b68ebe07858484673c25	write-witness	0.1.0	Cargo.toml	the tag names this crate at this version
