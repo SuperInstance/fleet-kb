@@ -179,9 +179,9 @@ repair get a lane of its own, or does the repository stay red and recorded?
 
 ---
 
-## 7. REPERTORY — ANSWERED at 10:40Z on 2027-01-01 (this section was written before the answer)
+## 7. REPERTORY — ANSWERED at 19:40Z (10:40 AKST) on 2027-01-01 (this section was written before the answer)
 
-> **STATUS: ANSWERED.** Casey answered both questions at **10:40Z**; the decisions are **D-09** (the runtime
+> **STATUS: ANSWERED.** Casey answered both questions at **19:40Z (10:40 AKST)**; the decisions are **D-09** (the runtime
 > crate name is `repertoire`) and **D-10** (the heat shape: reuse `si-renyi-entropy` with two conditions,
 > and build `residency-heat` by extraction from OpenConstruct). `SuperInstance/repertory-bridge` was renamed
 > to `SuperInstance/repertoire-bridge`, PR #1 is open with 7 CI checks green, `SuperInstance/residency-heat`
