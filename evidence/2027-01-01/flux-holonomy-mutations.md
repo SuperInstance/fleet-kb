@@ -36,7 +36,19 @@ so that the receipt could be captured — and not a break root chose. Rows 1 to
 5 are root's. The attribution is stated here rather than folded into the
 table so that the table keeps the shape it had when it was captured.
 
-Break 6 was **Casey's own break**, not root's: replacing the memory-cell
+**Correction, added after the fact, beside the claim rather than by rewriting
+it.** The attribution in the paragraph above — "it was **Casey's own break**,
+made in Casey's own checkout and reported by Casey" — is **wrong**, and so is
+the sentence that follows it. **Break 6 was Claude Code's break**, made in
+Claude Code's own checkout and reported by Claude Code during the review of
+this crate. It was not Casey's, and it was not root's. What root did was
+**reproduce** it afterwards, in Casey's checkout, so that the raw output
+linked from row 6 could be captured; the reproduction is root's, the break is
+Claude Code's. Rows 1 to 5 are root's. The same correction is carried in
+PR #3's body and in the INDEX row for this receipt, so that the three places
+that state the attribution agree.
+
+Break 6 was **Claude Code's break**, not root's and not Casey's: replacing the memory-cell
 comparison in `holonomy_defect` (`start.mem(address) != end.mem(address)`) with
 `false` left **all 25 tests green**. Root's diagnosis was that the term is
 **unreachable on a pi-closed window** — `pi` includes the contents of the

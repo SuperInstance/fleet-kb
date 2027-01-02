@@ -1,3 +1,10 @@
-# generated 2027-01-02T00:49:26Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
-python fnv1a-64 over the same bytes: 0x4a3af2e7fd02abeb 5348854585652063211
-stream length: 70382 bytes
+# generated 2027-01-02T01:05:00Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+python fnv1a-64 over the same bytes: 0x198dfe1cdad6a88f 1841407222548441231
+stream length: 128258 bytes
+
+# the SECOND corpus, seed 0x5CA1_AB1E_0000_0002, 1000 programs.
+# the crate's own digest and this independent Python implementation agree.
+
+# the FIRST corpus, seed 0xF10F_5EED_0F1E_0001, is kept here for the record:
+# python fnv1a-64 over the same bytes: 0x4a3af2e7fd02abeb 5348854585652063211
+# stream length: 70382 bytes
