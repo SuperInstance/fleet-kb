@@ -176,3 +176,12 @@ tested, linted, MSRV-checked and law-checked as a whole.
   independently.
 
 **Not merged. Not published. Publishing is not authorised.**
+
+**One mis-ingest on the tape, recorded rather than papered over.** The first
+write of this lane's cell was refused (the target path had not been read in
+that session), so the ingest ran against a stale input file and carried
+**another lane's payload** under the address `lanes.flux.mutate`. The tape is
+append-only and hash-chained, so that record (seq 299) stands as written; the
+correct cell was ingested after it at **seq 300**, the tape verifies (**301
+records, verified YES**, head `64cc2960`), and the superseding record **names
+the mis-ingest in its own summary**.
