@@ -17,11 +17,29 @@ and every break was reverted afterwards (the branch tip is clean).
 | 3 | a **taken branch falls through** instead of leaving the pair | `fuel_branch` | 3 of 3 | [`break3-fuel_branch.txt`](flux-holonomy/break3-fuel_branch.txt) |
 | 4 | the fiber term sums register **values** instead of their **differences** | `false_positive_control` | 3 of 4 | [`break4b-false_positive_control.txt`](flux-holonomy/break4b-false_positive_control.txt) |
 | 5 | pi-closure compares **only the conserved total `T`** | `loop_detection` | 1 of 4 | [`break5-loop_detection.txt`](flux-holonomy/break5-loop_detection.txt) |
+| 6 | the observable-cell comparison in `holonomy_defect` replaced by `false` | `loop_detection` | 1 of 5 | [`break6-loop_detection.txt`](flux-holonomy/break6-loop_detection.txt) |
 
 And the **kill test itself**, shown to kill: the same break as #2 (the commutator
 reporting zero) drops the corpus recall to **0.000**, below the §7.6 threshold of
 0.80, and the threshold assertion fires —
 [`break2b-kill_test.txt`](flux-holonomy/break2b-kill_test.txt).
+
+## Break 6 came from outside, and it found a dead branch
+
+Break 6 was **Casey's own break**, not root's: replacing the memory-cell
+comparison in `holonomy_defect` (`start.mem(address) != end.mem(address)`) with
+`false` left **all 25 tests green**. Root's diagnosis was that the term is
+**unreachable on a pi-closed window** — `pi` includes the contents of the
+declared memory window, so two states that share a quotient share those
+contents, and the term cannot fire on a closed window. It was not merely
+untested; it was **dead code on the only input the function was written for**.
+
+The fix is a test that measures the magnitude on a deliberately **non**-closed
+pair, where the term fires: `the_fiber_term_counts_differing_observable_memory_cells`.
+With the break applied it fails (`left: 0, right: 1`); with the code restored
+it passes. The redundancy itself is now documented in `loops.rs` and in the
+README, because a term that cannot fire on a closed window is a fact about the
+design and not only about the test.
 
 ## One candidate break that was **not** discriminating
 

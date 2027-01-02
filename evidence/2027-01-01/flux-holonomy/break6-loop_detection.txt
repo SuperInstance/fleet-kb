@@ -1,3 +1,4 @@
+# generated 2027-01-02T00:28:40Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
 warning: unused variable: `address`
    --> crates/flux-holonomy/src/loops.rs:100:13
     |
