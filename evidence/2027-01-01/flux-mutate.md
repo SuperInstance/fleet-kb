@@ -17,8 +17,11 @@ is the decorative kind.
 **The critique and the detector are Claude Code's, not Casey's.** Claude Code
 reviewed the first corpus, wrote the detector that solved it, and said
 plainly that the corpus had to be rebuilt before any number could mean
-anything. Casey typed the instruction to rebuild it and to add the
-baselines. The detector is reproduced **verbatim** in
+anything. **The instruction to rebuild the corpus was Claude Code's, not
+Casey's** — Casey asked for the corpus to be hardened and for whatever came
+out to be reported, including a failure, and Claude Code issued the rebuild
+instruction, wrote the detector, and asked for the plain-testing comparator.
+The detector is reproduced **verbatim** in
 `crates/flux-mutate/tests/dumb_baseline.rs`, credited in that file's
 header, and named **`load-or-sum`** in the design, in the PR and below.
 
@@ -202,6 +205,11 @@ corpus does not ask anything of the geometry that running the program does
 not already answer**. The geometric layer is 3.7 times cheaper, and that is
 the only difference this corpus can show.
 
+**Plain testing finds the same 452 and misses the same 48.** The two methods
+detect the same 452 of the 500 positives, and both miss the same 48 — the
+restored breaks, which are invisible to a check of the conserved total at the
+halt as surely as they are invisible to the sheaf's constraint edge.
+
 ### What a program is scored on
 
 Two instruments, one number:
@@ -234,7 +242,8 @@ The **one failing test is the receipt**, not a defect in the harness: the
 test asserts the plan's §7.6.3 ceiling of 0.10, the measured degeneracy is
 0.1920, and the design says in advance that it would be. The test reports all
 five numbers before it fails, so a run that fires one gate still shows the
-other four.
+other four. **PR #4's CI is red on purpose**, and it will stay red until
+Casey decides what the corpus's degeneracy means.
 
 ### Nothing was tuned to pass
 
@@ -294,8 +303,11 @@ in the section above, with the sentence that explains them.
   a real FLUX program has these defects; it says the instruments find the
   defects that were planted in a corpus whose ground truth was re-derived
   independently.
-* **Step 1 is not called passed here.** One of the five §7.6 numbers fires,
-  and it fires by design. The fleet's decision on that is Casey's.
+* **Step 1 failed on degeneracy.** The plan says that if any one of the five
+  checks fires, Step 1 has failed, and one fired — it fires by design, and
+  the design says in advance that it would. **The Geometric Turn is paused
+  here: no sheaf hardening, no `flux-obstruction`.** The fleet's decision on
+  that is Casey's.
 
 **Not merged. Not published. Publishing is not authorised.**
 

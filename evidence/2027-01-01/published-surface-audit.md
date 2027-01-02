@@ -113,6 +113,15 @@ index on docs.rs with a populated "Crate Items" section.
 > nothing. Its published 0.1.0 bytes match that commit **35/35** with PROOF-A holding
 > (see [`tag-pin-search.md`](tag-pin-search.md)). The rest of this section stands: docs.rs still builds from the
 > registry tarball, and `eval-seal` still has zero tags while serving a complete rustdoc index.
+>
+> **A NOTE ON TIMING, ADDED AFTER THE FACT.** The repository was **created at 2027-01-01T21:54:32Z
+> (12:54:32 AKST)** — GitHub's own `created_at` for `SuperInstance/traj-divergence` says so — and it carries
+> no tags and no earlier history. **That is AFTER the 11:57 and 12:15 AKST reports** that made the claim
+> above. So the claim was **true when it was written**, and this correction is not the correction of a
+> false statement: it is a statement about a repository that came into existence afterwards. Claude Code's
+> correction, in his words: *"I was wrong about traj-divergence: its repo was created at 12:54 AKST today,
+> after your 11:57 and 12:15 reports, so your claim was true when written."* **Nothing above was
+> rewritten.**
 
 Consequence: the 9 crates listed in **D7** are *not* undocumented. The tags are still worth pushing (they are the only
 git-side provenance for older versions and they are what the "Source" link on docs.rs resolves through), but the
