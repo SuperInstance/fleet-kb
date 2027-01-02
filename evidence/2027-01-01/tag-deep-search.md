@@ -78,6 +78,12 @@ Per crate: clone, then fetch **every advertised ref** — `refs/heads/*`, `refs/
 eval-seal 2 · determinism-cert 12 · csfl-sync 9 · strip-check 2 · lau-sheaf-cohomology 16 ·
 sheaf-cohomology 19 · conservation-enforcer-rs 37 · traj-divergence 0 (no repository).
 
+> **CORRECTION (2027-01-02T00:0xZ, root).** `traj-divergence` is not *"no repository"* — the repository exists
+> (`SuperInstance/traj-divergence`, `refs/heads/main` = `d773203c3e28c73031646a39c43fa842b793b9f4`) but carries
+> **no tags**, so this search counted **0 commits** because it read the tag namespace, not because the repository
+> was absent. The published 0.1.0 bytes match that commit **35/35** with PROOF-A holding
+> (see [`tag-pin-search.md`](tag-pin-search.md)).
+
 Crates were downloaded from crates.io with `User-Agent: superinstance-fleet/1.0`. The GitHub REST API
 was **not** used (its budget is exhausted and a rate-limited response is indistinguishable from
 "absent"). Absence is established only by `git ls-remote` / `git fetch` / `git rev-list` results.

@@ -107,6 +107,13 @@ Proof from this audit: `eval-seal` 0.1.0 has **zero tags in total** (`git ls-rem
 `refs/heads/main`), and `traj-divergence`'s repository **does not exist at all** — yet both serve a complete rustdoc
 index on docs.rs with a populated "Crate Items" section.
 
+> **CORRECTION (2027-01-02T00:0xZ, root).** The claim that `traj-divergence`'s repository *does not exist at all* is
+> **wrong**. The repository exists — `SuperInstance/traj-divergence`, `refs/heads/main` =
+> `d773203c3e28c73031646a39c43fa842b793b9f4` — and it carries **no tags**, which is why the tag read above saw
+> nothing. Its published 0.1.0 bytes match that commit **35/35** with PROOF-A holding
+> (see [`tag-pin-search.md`](tag-pin-search.md)). The rest of this section stands: docs.rs still builds from the
+> registry tarball, and `eval-seal` still has zero tags while serving a complete rustdoc index.
+
 Consequence: the 9 crates listed in **D7** are *not* undocumented. The tags are still worth pushing (they are the only
 git-side provenance for older versions and they are what the "Source" link on docs.rs resolves through), but the
 severity of D7 is provenance, not documentation.
