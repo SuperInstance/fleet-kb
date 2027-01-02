@@ -17,12 +17,18 @@ is the decorative kind.
 **The critique and the detector are Claude Code's, not Casey's.** Claude Code
 reviewed the first corpus, wrote the detector that solved it, and said
 plainly that the corpus had to be rebuilt before any number could mean
-anything. **The instruction to rebuild the corpus was Claude Code's, not
-Casey's** — Casey asked for the corpus to be hardened and for whatever came
-out to be reported, including a failure, and Claude Code issued the rebuild
-instruction, wrote the detector, and asked for the plain-testing comparator.
-The detector is reproduced **verbatim** in
-`crates/flux-mutate/tests/dumb_baseline.rs`, credited in that file's
+anything. **The instruction to harden and rebuild the corpus was Claude
+Code's, not Casey's.** **CORRECTION:** an earlier version of this receipt
+said "Casey asked for the corpus to be hardened and for whatever came out to
+be reported, including a failure". That was wrong: **the instruction to
+harden and rebuild was Claude Code's too** — as were the request for the
+baselines and for the plain-testing comparator.
+
+**What Casey typed himself:** the order to build `flux-mutate` at all, with
+the labels re-derived by an independent replay harness that shares no code
+with the generator, a draft PR only, and the five §7.6 checks reported as
+they came out — including a failure. The detector is reproduced **verbatim**
+in `crates/flux-mutate/tests/dumb_baseline.rs`, credited in that file's
 header, and named **`load-or-sum`** in the design, in the PR and below.
 
 **Correction — the seed and the thresholds were NOT committed before the
