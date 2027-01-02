@@ -9,7 +9,7 @@ The pin inventory ([`tag-pin-inventory.md`](tag-pin-inventory.md)) found **eleve
 
 **The proof, per candidate:** PROOF-A (the commit's `Cargo.toml` is byte-identical to the archive's `Cargo.toml.orig`) plus every published file matching byte for byte at one directory prefix, compared by git blob id.
 
-**Verdict counts (read from the TSV, not from prose): 9 PROVEN, 5 NOT-FOUND, 14 rows.**
+**Verdict counts (read from the TSV, not from prose): 9 PROVEN, 5 NOT-FOUND, 14 rows.** The **nine** is this receipt's own total — it covers a wider set than the eleven unpinned crate-versions, and it is **not** a share of them. Of the eleven, **three** have a proven commit (`prereg` 0.1.0, `prereg` 0.1.1, `traj-divergence` 0.1.0), **five** were not found (`csfl-sync` 0.1.0–0.1.3, `strip-check` 0.1.0), and **three** are neither (partial match only): `e-process` 0.1.4, `eval-seal` 0.1.0, `quilt-mhs` 0.2.0.
 
 **File-count convention:** this receipt counts `Cargo.toml.orig` **as a published file** — hence `22/22` where the pin inventory counts 22 *source* files, and `22/23` where the one non-matching file **is** the published `Cargo.toml.orig`. The two receipts agree; the denominators differ by that one file.
 

@@ -49,7 +49,11 @@ Of the 121 pinned, **97 are pinned by the exact publish commit** the archive rec
 | `eval-seal` | 0.1.0 | eval-seal | 26/28 — `publish.log` shipped inside the crate and was then removed, so **no tag can reproduce the published bytes exactly** |
 | `quilt-mhs` | 0.2.0 | quilt-mhs | 31/32 — only `README.md` differs at both the tag and the publish commit |
 
-**Nine of the eleven have a proven commit** — see [`tag-pin-search.md`](tag-pin-search.md). Three cannot be pinned exactly: `eval-seal` 0.1.0 (a file that shipped and was removed), `e-process` 0.1.4 (the publish commit is in no commit of the repository), and `quilt-mhs` 0.2.0 (the published README was never committed in that form).
+**The eleven split three ways** (see [`tag-pin-search.md`](tag-pin-search.md)):
+
+- **three have a proven commit** — `prereg` 0.1.0 (`428430672962`), `prereg` 0.1.1 (`e8f68dd77890`), `traj-divergence` 0.1.0 (`d773203c3e28`) — and could be pinned today with one tag each, once the naming question is answered;
+- **five were not found** — `csfl-sync` 0.1.0, 0.1.1, 0.1.2, 0.1.3 and `strip-check` 0.1.0 are in no commit of any of 66 fleet repos;
+- **three are neither** — `e-process` 0.1.4 (the publish commit is in no commit of the repository), `eval-seal` 0.1.0 (a file shipped inside the crate and was then removed, so no tag can reproduce the bytes exactly) and `quilt-mhs` 0.2.0 (the published README was never committed in that form) hold a partial match only.
 
 ## OPEN QUESTION FOR CASEY — four per-crate tags were pushed, and the naming is his call
 
