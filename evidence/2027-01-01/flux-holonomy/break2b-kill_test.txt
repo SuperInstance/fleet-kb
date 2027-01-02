@@ -1,0 +1,47 @@
+# generated 2027-01-02T00:23:44Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+warning: unreachable statement
+   --> crates/flux-holonomy/src/commutator.rs:187:5
+    |
+186 |     return Defect::zero();
+    |     --------------------- any code following this expression is unreachable
+187 |     let outcome = replay_pair(pre, a, b, limit);
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ unreachable statement
+    |
+    = note: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `flux-holonomy` (lib) generated 1 warning
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.00s
+     Running tests/kill_test.rs (target/debug/build/flux-holonomy/5e095f5620a8b1f6/out/kill_test-5e095f5620a8b1f6)
+
+running 6 tests
+test separation_and_leakage_clear_the_falsification_thresholds ... FAILED
+test the_planted_class_is_not_cleared_by_the_static_filter ... ok
+test the_provably_commuting_pairs_are_cleared_by_the_static_filter ... ok
+test the_unprovable_commuting_pairs_are_silent_one_by_one ... ok
+test the_planted_defect_is_a_clean_unit_defect_for_the_fuel_pair ... FAILED
+test the_unprovable_pairs_survive_the_filter ... ok
+
+failures:
+
+---- separation_and_leakage_clear_the_falsification_thresholds stdout ----
+corpus: planted 4, detected 0, recall 0.000; control 10, false positives 0, leakage 0.000
+
+thread 'separation_and_leakage_clear_the_falsification_thresholds' (3202621) panicked at crates/flux-holonomy/tests/kill_test.rs:332:5:
+recall 0.000 is below the §7.6 threshold 0.80
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- the_planted_defect_is_a_clean_unit_defect_for_the_fuel_pair stdout ----
+
+thread 'the_planted_defect_is_a_clean_unit_defect_for_the_fuel_pair' (3202623) panicked at crates/flux-holonomy/tests/kill_test.rs:366:5:
+assertion `left == right` failed
+  left: None
+ right: Some(1)
+
+
+failures:
+    separation_and_leakage_clear_the_falsification_thresholds
+    the_planted_defect_is_a_clean_unit_defect_for_the_fuel_pair
+
+test result: FAILED. 4 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p flux-holonomy --test kill_test`
