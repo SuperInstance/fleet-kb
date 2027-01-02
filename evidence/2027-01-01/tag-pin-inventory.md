@@ -69,3 +69,5 @@ Of the 121 pinned, **97 are pinned by the exact publish commit** the archive rec
 Each is **additive**: it creates a tag name that did not exist, and **no existing tag was moved**. Each was re-proved from the published tarball immediately before the push and read back from the remote afterwards.
 
 **What Casey is being asked:** is `<crate-name>-v<version>` the fleet's convention (the one `perspect` already uses in short form — `runtime-v0.1.0` rather than `perspect-runtime-v0.1.0`)? If the convention should be something else, the four tags can be renamed or deleted; the commits they name are proven and would not move.
+
+**RESOLVED — 2027-01-02. Casey closed this: `<crate-name>-v<version>` IS the fleet's convention, and the four tags stay exactly as they are.** The decision is written down as **D-12** in [`sessions/2027-01-01/04-decisions.md`](../../sessions/2027-01-01/04-decisions.md), with the reasoning and the counter (a crate-version can be reachable by two names; the per-crate tag is the one that names the crate) beside it. This question above is kept, as written, with this answer under it: the receipts are not edited, they are answered.

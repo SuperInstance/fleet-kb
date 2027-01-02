@@ -281,6 +281,12 @@ rather than a rewrite.
   request under `SuperInstance/repertoire`. `SuperInstance/repertory-bridge` has already been
   renamed to `SuperInstance/repertoire-bridge`, old URL redirecting, PR #1 intact.
 - **Publication is still not authorised.** A free name is not a published crate.
+- **2027-01-02: the name was re-checked and stands.** Casey's short pass for a better free name
+  probed 34 candidates with a `User-Agent` (crates.io answers without one with a false absence).
+  `repertoire` is FREE on crates.io; no candidate in the musical register is free on **both**
+  registries. Three alternatives are on the table — `consort`, `antiphon`, `leitmotif` — and
+  **the recommendation does not change: `repertoire` stays** unless Casey picks one. The
+  measurement is in [`evidence/2027-01-01/crate-name-research.md`](../../evidence/2027-01-01/crate-name-research.md).
 
 ---
 
@@ -354,6 +360,52 @@ whose artifact says MIT with a LICENSE file. Read the artifact.
 
 - The verifier is a script, re-runnable against any receipt. The published-surface audit lane is
   running the same discipline across the whole roster.
+---
+
+## D-12. A published crate-version is tagged `<crate-name>-v<version>`
+
+### CLAIM
+
+**The fleet's tag convention for a crate-version is `<crate-name>-v<version>`.** It is written
+down now, and the naming question is **closed**: the four per-crate tags pushed on 2027-01-01 at
+22:28Z (`conservation-enforcer-rs-v0.1.0`, `flux-exec-sheaf-v0.1.0`, `exoj-core-v0.1.0`,
+`fluxvm-v0.1.0`) **stay exactly as they are**. They are the convention applied, not a
+workaround for it.
+
+### REASONING
+
+- A `v<version>` tag names a **version**, and in the fleet's multi-crate repositories only one
+  crate can own it. Four crate-versions had a `v<version>` tag that already pointed at another
+  crate's tree — a false statement about where a published artifact came from, invisible to a
+  200-check because the documentation was live and correct.
+- `<crate-name>-v<version>` is **namespaced by the crate it names**, so it cannot point at the
+  wrong crate's bytes. It is also **additive**: it creates a tag name that did not exist, and it
+  moves no existing tag. All four were re-proved from the published tarball immediately before
+  the push and read back from the remote afterwards.
+- This is not a new idea imposed on the fleet: `perspect` already ships `runtime-v0.1.0` in the
+  short form. Writing down the convention the fleet already uses is cheaper than inventing a
+  second one.
+- The tag names a **commit that has been proven to hold the published bytes** (PROOF-A: the
+  manifest is byte-identical to the archive's `Cargo.toml.orig` and every published file matches
+  at one directory prefix by git blob id). Changing the convention later would move **names**,
+  not proofs.
+
+### COUNTER
+
+- A crate-version is then reachable by **two names** in some repositories, and a reader has to
+  know which one docs.rs uses. The convention settles which is canonical: **the per-crate tag is
+  the one that names the crate**; a `v<version>` tag remains the repository's primary crate.
+- The convention does not repair the eleven crate-versions that **no commit holds** — those still
+  need a pin, and the naming question was never what stood between them and a tag. Closing this
+  question closes only the naming.
+
+### NEXT
+
+- The question is **closed**. `scripts/push-percrate-tags.py` writes names in this form, and
+  `scripts/audit-tag-pins.py` searches this namespace alongside `v<version>`.
+- Any crate-version that needs a tag later gets `<crate-name>-v<version>`. A rename of an
+  existing per-crate tag is a **new** tag plus a delete, and is Casey's call, not a repair.
+
 ---
 
 *Decisions are amendable. A reversal gets its own entry and points at the entry it reverses.*

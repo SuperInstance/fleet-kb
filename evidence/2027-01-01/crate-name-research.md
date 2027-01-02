@@ -663,3 +663,40 @@ The **substring `repertory`** is the search token. The **string
 
 *Amend rather than rewrite. If a later lane finds the name was changed, this
 document is superseded by a dated amendment here, not by a deletion.*
+
+---
+
+## AMENDMENT (2027-01-02) — the short pass for a better free name
+
+Casey asked for one short pass over the name: is there a **better free name** for the runtime
+crate than `repertoire`? The bar is the same as the original research — free on crates.io, and
+checked against GitHub for squatters.
+
+**Measured, with a `User-Agent` on every request** (crates.io answers without one with a false
+absence, and a parse error is UNKNOWN, never ABSENT). Thirty-four candidates were probed across
+two batches; the crates.io states were:
+
+| name | crates.io | github user |
+|---|---|---|
+| `repertoire` | **FREE** | squatted |
+| `repertory` | TAKEN | squatted |
+| `chorus`, `cadence`, `ensemble`, `overture`, `libretto`, `sonata`, `rondo`, `cantata`, `serenade`, `fugue`, `prelude`, `harmonic`-adjacent `counterpoint`, `tutti`, `maestro`, `quorum` | TAKEN | — |
+| `refrain`, `antiphon`, `leitmotif`, `consort`, `scherzo`, `gavotte`, `pastoral`, `partitura` | FREE | squatted |
+
+**No candidate in the musical register is free on both registries** — every common word in it is
+a GitHub username. That is a property of the vocabulary, not of the candidates.
+
+**At most three alternatives, and the recommendation does not change:**
+
+1. `consort` — the layers playing in concert; short, pronounceable, free on crates.io.
+2. `antiphon` — the call and response the narrator already is; the crate is a runtime that takes
+   a question and answers it from the record.
+3. `leitmotif` — the theme that recurs with a character; the crate carries one identity across
+   scenes.
+
+**`repertoire` STAYS.** It is free, it is the standard spelling of the project's own word, and
+the alternatives are a sideways move: none of them is better in the only sense that matters here,
+which is that a person reading `use repertoire::` already knows what they are getting. **The
+name is not changed unless Casey picks one of the three.**
+
+
