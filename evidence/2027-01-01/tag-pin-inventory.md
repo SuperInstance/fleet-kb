@@ -53,7 +53,7 @@ Of the 121 pinned, **97 are pinned by the exact publish commit** the archive rec
 
 ## OPEN QUESTION FOR CASEY — four per-crate tags were pushed, and the naming is his call
 
-§71 of `~/fleet-handoff/NOTES.md` recorded that **per-crate tag names are Casey's decision**, because a `v<version>` tag names a *version* and only one crate per repository can own it. On 2027-01-01 at 13:28Z, root pushed **four tags** on that reasoning — the only correct answer for those crates (a `v<version>` tag already existed and pointed at another crate's tree), but a naming convention root chose, not one Casey chose:
+§71 of `~/fleet-handoff/NOTES.md` recorded that **per-crate tag names are Casey's decision**, because a `v<version>` tag names a *version* and only one crate per repository can own it. On 2027-01-01 at 22:28Z (13:28 AKST), root pushed **four tags** on that reasoning — the only correct answer for those crates (a `v<version>` tag already existed and pointed at another crate's tree), but a naming convention root chose, not one Casey chose:
 
 | tag | repository | commit | proof |
 |---|---|---|---|

@@ -123,6 +123,13 @@ per version number can be documented.
 **Root's recommendation: per-crate versions**, applied before the next publish
 in a multi-crate repository, and recorded as a house rule.
 
+> **UPDATE (2027-01-02T00:0xZ).** The measured answer is now in: **121 of 132** published
+> crate-versions are pinned by some tag, and the fleet's own answer to the tag-naming half of this
+> question is **per-crate tags** -- `perspect` already carries `runtime-v0.1.0` / `runtime-v0.2.0` /
+> `runtime-v0.3.0` / `lab-v0.3.0`, and they hold their published bytes exactly. The version half of the
+> question still stands: `flux-geometry` and `qroom` still share one workspace version. See section 8
+> for the open naming question.
+
 ---
 
 ## 5. The CI permissions guard is not wired into anything
@@ -172,7 +179,16 @@ repair get a lane of its own, or does the repository stay red and recorded?
 
 ---
 
-## 7. REPERTORY — the two questions that are still open
+## 7. REPERTORY — ANSWERED at 10:40Z on 2027-01-01 (this section was written before the answer)
+
+> **STATUS: ANSWERED.** Casey answered both questions at **10:40Z**; the decisions are **D-09** (the runtime
+> crate name is `repertoire`) and **D-10** (the heat shape: reuse `si-renyi-entropy` with two conditions,
+> and build `residency-heat` by extraction from OpenConstruct). `SuperInstance/repertory-bridge` was renamed
+> to `SuperInstance/repertoire-bridge`, PR #1 is open with 7 CI checks green, `SuperInstance/residency-heat`
+> exists with PR #1 open and 51 tests passing, and the L1 core is ten crates with 115 tests passing. The text
+> below is kept as it was written -- the recommendation it carried was **not** the one Casey chose, and that
+> difference is the record. **Publication of any of it is still not authorised.**
+
 
 Still pending from the earlier questionnaire (`ask_7455d8642cae853993ed3128`):
 
@@ -189,7 +205,32 @@ work is not blocked. The decision still matters **before publication**.
 
 ---
 
-## 8. Still pending from earlier, unchanged
+## 8. The tag naming convention -- OPEN, and root has already pushed four tags on it
+
+**The state.** A `v<version>` tag names a **version**, not a crate, so in a repository that publishes several
+crate names only one of them can own the tag name. Measured across the 132 published crate-versions:
+**121 are pinned by some tag, 11 by none**. The fleet has **already answered the naming question once** --
+`SuperInstance/perspect` carries per-crate tags `runtime-v0.1.0`, `runtime-v0.2.0`, `runtime-v0.3.0` and
+`lab-v0.3.0`, and they hold their published bytes (17/17, 18/18, 18/18, 5/5).
+
+**What root did, and what it needs ratified.** On 2027-01-01 at **22:28Z** (13:28 AKST), root pushed
+**four per-crate tags** (`conservation-enforcer-rs-v0.1.0`, `flux-exec-sheaf-v0.1.0`, `exoj-core-v0.1.0`,
+`fluxvm-v0.1.0`), each re-proved against the published tarball immediately before the push and read back from
+the remote afterwards. Each is **additive** -- it creates a tag name that did not exist, and **no existing tag
+was moved** -- but the record says the **per-crate tag name is Casey's call**. Root chose the convention; it
+did not have the authority to.
+
+**The question:** is `<crate-name>-v<version>` the fleet's convention -- the one `perspect` already uses in
+short form (`runtime-v0.1.0`, not `perspect-runtime-v0.1.0`)? If Casey wants a different name, the four tags
+can be renamed or deleted; the commits they name are proven and would not move. **No further tag was pushed
+after 22:28Z**, and the three crate-versions that remain pinnable today (`prereg` 0.1.0, `prereg` 0.1.1,
+`traj-divergence` 0.1.0 -- all with proven commits) are waiting on this answer rather than on more work.
+
+**Receipt:** `~/fleet-kb/evidence/2027-01-01/tag-pin-inventory.md` and `tag-pin-search.md`.
+
+---
+
+## 9. Still pending from earlier, unchanged
 
 | question | why it is still open |
 |---|---|

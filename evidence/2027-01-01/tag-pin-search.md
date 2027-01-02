@@ -29,7 +29,7 @@ The pin inventory ([`tag-pin-inventory.md`](tag-pin-inventory.md)) found **eleve
 
 **`traj-divergence`'s repository DOES exist** — `refs/heads/main` = `d773203c3e28c73031646a39c43fa842b793b9f4`, and **35 of 35** published files match there with PROOF-A holding. The earlier claim, in the published-surface audit and in the tag-deep-search receipt, that its repository "does not exist at all", is **wrong**; the repository exists and simply carries **no tags**. That correction is recorded rather than deleted.
 
-**None of these nine commits carries a tag.** `prereg` 0.1.0/0.1.1 and `traj-divergence` 0.1.0 are the three crate-versions that could be pinned today with one tag each; per the open question in the pin inventory, **the naming convention is Casey's**, and root pushed no further tags.
+**Six of these nine commits already carry a tag** -- `exoj-core` 0.1.0 (`exoj-core-v0.1.0`), `perspect-runtime` 0.3.0 (`runtime-v0.3.0`), `determinism-cert` 0.1.4 and 0.2.0 (`v0.1.4`, `v0.2.0`), `csfl-sync` 0.3.1 (`v0.3.1`) and `lau-sheaf-cohomology` 0.1.0 (`v0.1.0`). **Only three carry none**: `prereg` 0.1.0, `prereg` 0.1.1 and `traj-divergence` 0.1.0 -- the three crate-versions that could be pinned today with one tag each. Per the open question in the pin inventory, **the naming convention is Casey's**, and root pushed no further tags.
 
 ## Not found — the bytes are in no commit of any fleet repository
 
