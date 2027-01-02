@@ -26,6 +26,16 @@ reporting zero) drops the corpus recall to **0.000**, below the §7.6 threshold 
 
 ## Break 6 came from outside, and it found a dead branch
 
+**A note on the provenance of break 6, added later and without changing
+anything above.** Break 6 is the only break in the table above that **root
+did not invent**: it was **Casey's own break**, made in Casey's own checkout
+and reported by Casey, and it is recorded here because it found something
+root's own breaks had not. The raw output linked from row 6 is **root's
+reproduction** of Casey's break — the same bytes, applied by root afterwards
+so that the receipt could be captured — and not a break root chose. Rows 1 to
+5 are root's. The attribution is stated here rather than folded into the
+table so that the table keeps the shape it had when it was captured.
+
 Break 6 was **Casey's own break**, not root's: replacing the memory-cell
 comparison in `holonomy_defect` (`start.mem(address) != end.mem(address)`) with
 `false` left **all 25 tests green**. Root's diagnosis was that the term is

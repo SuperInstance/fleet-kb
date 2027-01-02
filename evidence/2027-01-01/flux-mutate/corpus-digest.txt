@@ -1,0 +1,3 @@
+# generated 2027-01-02T00:49:26Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+python fnv1a-64 over the same bytes: 0x4a3af2e7fd02abeb 5348854585652063211
+stream length: 70382 bytes

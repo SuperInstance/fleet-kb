@@ -1,0 +1,17 @@
+# generated 2027-01-02T00:49:26Z -- capture header added by scripts/fix-receipt-headers.py; the capture below is untouched
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.01s
+     Running tests/section_7_6.rs (target/debug/build/flux-mutate/44d2e94602d89b71/out/section_7_6-44d2e94602d89b71)
+
+running 2 tests
+test the_labels_sound_before_the_numbers_are_read ... ok
+[1] separation: threshold 1 (zero false positives on 500 negatives), recall 500/500 = 1.000 on the positives (floor 0.80)
+    C1 caught by the commutator: 250/250; C2 caught by the sheaf: 250/250
+[2] syntax leakage: 0/250 control programs produce a non-zero defect or an H_coh above tau0 = 0, so 0.0000 (ceiling 0.05)
+[3] degeneracy: 0/250 C0/C2 pairs have identical H_coh, so 0.0000 (ceiling 0.10)
+[4] dialect FluxCoreRust: threshold 1, recall 250/250 = 1.000 (passes in the other)
+[4] dialect FluxRuntimeSystemB: threshold 1, recall 250/250 = 1.000 (passes in the other)
+[5] performance: mean 12.578 us per program end to end (decode, interpret, score) over 1000 programs, worst 69.695 us; the scoring alone averages 9.773 us (budget 50.0 us, opt-level=2)
+test the_five_falsification_numbers ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
